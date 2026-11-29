@@ -45,7 +45,19 @@ EXPRESSION = {
 }
 
 
+def planned_cgs():
+    """one key-moment CG per chapter, drafted in scripts/content/cg_plans.json (anchors = line text prefixes);
+    only chapters whose image exists on disk are tagged"""
+    out = {}
+    for p in json.loads((ROOT / 'scripts/content/cg_plans.json').read_text()):
+        url = f"/assets/story/cg/cg_{p['episode'].replace('_', '')}.jpg"
+        if (ROOT / 'client/public' / url.lstrip('/')).exists():
+            out.update({(p['episode'], a): url for a in p['anchors']})
+    return out
+
+
 def main():
+    CG.update(planned_cgs())
     d = json.loads(P.read_text())
     hits = {'cg': 0, 'expression': 0}
     for v in d['volumes']:

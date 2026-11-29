@@ -1807,7 +1807,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "effect": "heartbeat",
-              "text": "来人是个二十出头的短发女孩，发尾挑染着一抹冷冽银蓝，颈间随意挂着一副监听耳机。她随手把一张包着残片青花的牛皮纸甩在周老桌上，连眼风都带着三分漫不经心的锋利。"
+              "text": "来人是个二十出头的短发女孩，发尾挑染着一抹冷冽银蓝，颈间随意挂着一副监听耳机。她随手把一张包着残片青花的牛皮纸甩在周老桌上，连眼风都带着三分漫不经心的锋利。",
+              "cg": "/assets/story/cg/cg_ep003.jpg"
             },
             {
               "type": "dialogue",
@@ -1818,14 +1819,16 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "text": "老头，西巷口阿坤刚收进来的「明成化残片」，釉面氢氟酸做旧做得跟刷了清漆似的，拿回去砸他招牌够不够？",
-              "expression": "smile"
+              "expression": "smile",
+              "cg": "/assets/story/cg/cg_ep003.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "话音刚落，她余光扫过紫檀桌角——陆沉那部刚解封不久的旧手机正安静躺在一旁。女孩挂在耳畔的一枚微型频谱扣极轻地闪过半毫秒红点，她眉梢骤然一挑。"
+              "text": "话音刚落，她余光扫过紫檀桌角——陆沉那部刚解封不久的旧手机正安静躺在一旁。女孩挂在耳畔的一枚微型频谱扣极轻地闪过半毫秒红点，她眉梢骤然一挑。",
+              "cg": "/assets/story/cg/cg_ep003.jpg"
             },
             {
               "type": "dialogue",
@@ -1837,7 +1840,8 @@
               "activeSide": "right",
               "innerThought": "等等……刚才扫过我蓝牙频段的那截超短波握手信号，怎么跟父母实验室那本焦黑手稿里的加密报头一模一样？！这男的到底是什么来头？",
               "text": "喂，大早上穿着沈记老裁缝的新羊绒跑来喝老茶，手机里却藏着怪频段——这位新晋大老板，城南水深，走路当心别踩进别人的局里。",
-              "expression": "smile"
+              "expression": "smile",
+              "cg": "/assets/story/cg/cg_ep003.jpg"
             },
             {
               "type": "narration",
@@ -2517,13 +2521,15 @@
             {
               "type": "narration",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "几乎与跳字声严丝合缝，陆沉合拢大衣前襟，从容起身。他穿过窃窃私语的人群，径直走过僵在原地的白梦瑶与赵天宇身侧，停在了展厅经理与林小桃面前。"
+              "text": "几乎与跳字声严丝合缝，陆沉合拢大衣前襟，从容起身。他穿过窃窃私语的人群，径直走过僵在原地的白梦瑶与赵天宇身侧，停在了展厅经理与林小桃面前。",
+              "cg": "/assets/story/cg/cg_ep004.jpg"
             },
             {
               "type": "narration",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "impact",
-              "text": "指节轻抬，一张通体哑光黑、边角镌刻着苏黎世私人银行暗金徽记的金属重卡，「嗒」地一声稳稳落在林小桃怀里的真皮合同夹上。"
+              "text": "指节轻抬，一张通体哑光黑、边角镌刻着苏黎世私人银行暗金徽记的金属重卡，「嗒」地一声稳稳落在林小桃怀里的真皮合同夹上。",
+              "cg": "/assets/story/cg/cg_ep004.jpg"
             },
             {
               "type": "dialogue",
@@ -2532,7 +2538,8 @@
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
               "text": "十点三十分零二秒，意向锁单已按章失效。李经理，这台曜石黑 911 Turbo S 我现在要了——现场先刷一百万锁单款，尾款私行通道同步结清，今天直接开走。",
-              "expression": "cold"
+              "expression": "cold",
+              "cg": "/assets/story/cg/cg_ep004.jpg"
             },
             {
               "type": "dialogue",
@@ -3223,14 +3230,16 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "苏清婉没有打断王强的叫嚷，甚至连一个多余眼神都没施舍给他。她径直行至会议桌前，纤长微凉的手指直接拈起陆沉摊开的审计镜像与四层股权穿透表。"
+              "text": "苏清婉没有打断王强的叫嚷，甚至连一个多余眼神都没施舍给他。她径直行至会议桌前，纤长微凉的手指直接拈起陆沉摊开的审计镜像与四层股权穿透表。",
+              "cg": "/assets/story/cg/cg_ep005.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "十五秒。整整三页密密麻麻的数据、像素放大图与离岸持股节点，在她银边镜片后的目光里飞快掠过，没有一丝停滞。"
+              "text": "十五秒。整整三页密密麻麻的数据、像素放大图与离岸持股节点，在她银边镜片后的目光里飞快掠过，没有一丝停滞。",
+              "cg": "/assets/story/cg/cg_ep005.jpg"
             },
             {
               "type": "dialogue",
@@ -3240,7 +3249,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "文档修改时间戳 23:41、咖啡渍像素比对 99.94%，加上四层离岸代持穿透图。陆沉，这些材料是你昨夜一个人做出来的？"
+              "text": "文档修改时间戳 23:41、咖啡渍像素比对 99.94%，加上四层离岸代持穿透图。陆沉，这些材料是你昨夜一个人做出来的？",
+              "cg": "/assets/story/cg/cg_ep005.jpg"
             },
             {
               "type": "dialogue",
@@ -3770,14 +3780,16 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "both",
-              "text": "老板端来两碗热气腾腾的阳春面，青花粗瓷碗里汤色清亮，葱花浮在细滑银丝面上。陆沉把少油加溏心蛋的那碗推到苏清婉面前，顺手抽了两张干净纸巾垫在桌沿。"
+              "text": "老板端来两碗热气腾腾的阳春面，青花粗瓷碗里汤色清亮，葱花浮在细滑银丝面上。陆沉把少油加溏心蛋的那碗推到苏清婉面前，顺手抽了两张干净纸巾垫在桌沿。",
+              "cg": "/assets/story/cg/cg_ep006.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "升腾的暖雾柔和了苏清婉冷冽的眉眼。她抿了一口清汤，紧绷了一整晚的肩线终于极轻地落下来一分。"
+              "text": "升腾的暖雾柔和了苏清婉冷冽的眉眼。她抿了一口清汤，紧绷了一整晚的肩线终于极轻地落下来一分。",
+              "cg": "/assets/story/cg/cg_ep006.jpg"
             },
             {
               "type": "dialogue",
@@ -4854,13 +4866,15 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "both",
-              "text": "陆沉顺手替她拾起滑到桌脚的那页肖邦降 E 大调夜曲。就在林晚星低头道谢、抬手拢起垂落鬓发的刹那，米白色针织开衫的领口微微松开半寸——"
+              "text": "陆沉顺手替她拾起滑到桌脚的那页肖邦降 E 大调夜曲。就在林晚星低头道谢、抬手拢起垂落鬓发的刹那，米白色针织开衫的领口微微松开半寸——",
+              "cg": "/assets/story/cg/cg_ep007.jpg"
             },
             {
               "type": "narration",
               "effect": "heartbeat",
               "sprite": "/assets/characters/lin_wanxing.png",
-              "text": "一根洗得发暗的细银链从她锁骨间滑出半截，坠着半枚历经岁月摩挲的古旧长命银锁。银锁断面极不寻常，并非市面常见的祥云福字，而是七点北斗星位中末端一颗极精细的微雕星芒，边沿刻着两个古篆暗纹——「摇光」！"
+              "text": "一根洗得发暗的细银链从她锁骨间滑出半截，坠着半枚历经岁月摩挲的古旧长命银锁。银锁断面极不寻常，并非市面常见的祥云福字，而是七点北斗星位中末端一颗极精细的微雕星芒，边沿刻着两个古篆暗纹——「摇光」！",
+              "cg": "/assets/story/cg/cg_ep007.jpg"
             },
             {
               "type": "system_alert",
@@ -5649,7 +5663,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
-              "text": "陆沉学长……不对，叫您陆沉先生好像又太生分了。其实那栋老音乐楼二楼最靠东的那间小琴房，从我大一入学起，每天晚上七点到九点都是我坐的位置。"
+              "text": "陆沉学长……不对，叫您陆沉先生好像又太生分了。其实那栋老音乐楼二楼最靠东的那间小琴房，从我大一入学起，每天晚上七点到九点都是我坐的位置。",
+              "cg": "/assets/story/cg/cg_ep008.jpg"
             },
             {
               "type": "dialogue",
@@ -5661,7 +5676,8 @@
               "activeSide": "right",
               "innerThought": "家里租在城南老巷，连放一架电钢琴的空位都没有，妈妈又生着病……每次觉得撑不住的时候，只要推开那间琴房的木门按下琴键，我就觉得未来还有光。",
               "text": "前阵子听说学校要把老楼拆掉改商业街，我难过了好几个晚上，觉得自己太渺小了，什么都留不住。可是今天，您几句话就把它护下来了。",
-              "expression": "moved"
+              "expression": "moved",
+              "cg": "/assets/story/cg/cg_ep008.jpg"
             },
             {
               "type": "dialogue",
@@ -5672,14 +5688,16 @@
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "left",
               "text": "不是留不住，只是以前没遇到愿意按规矩出牌的人。好东西值得留下来，认真弹琴的人也是。",
-              "expression": "smile"
+              "expression": "smile",
+              "cg": "/assets/story/cg/cg_ep008.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
-              "text": "晚风掠过她的长发，带起一片金色的银杏叶落在肩头。陆沉抬手替她轻轻拂去，动作克制而自然。林晚星脸颊泛起一抹浅浅的绯红，垂下睫毛，从帆布袋里摸出那部贴着透明壳、边角微微磕白的旧手机。"
+              "text": "晚风掠过她的长发，带起一片金色的银杏叶落在肩头。陆沉抬手替她轻轻拂去，动作克制而自然。林晚星脸颊泛起一抹浅浅的绯红，垂下睫毛，从帆布袋里摸出那部贴着透明壳、边角微微磕白的旧手机。",
+              "cg": "/assets/story/cg/cg_ep008.jpg"
             },
             {
               "type": "dialogue",
@@ -6643,7 +6661,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/npc/lin_jie.webp",
               "activeSide": "right",
-              "text": "空气微妙地静了一拍。林姐眼波流转，既不承认也不否认，只从漆皮手包里抽出一张极简的象牙白厚卡名片，翻过背面露出一串钢笔手写的私人加密号码，轻轻推到陆沉手边。"
+              "text": "空气微妙地静了一拍。林姐眼波流转，既不承认也不否认，只从漆皮手包里抽出一张极简的象牙白厚卡名片，翻过背面露出一串钢笔手写的私人加密号码，轻轻推到陆沉手边。",
+              "cg": "/assets/story/cg/cg_ep009.jpg"
             },
             {
               "type": "dialogue",
@@ -6654,7 +6673,8 @@
               "rightSprite": "/assets/npc/lin_jie.webp",
               "activeSide": "right",
               "innerThought": "密不透风，还懂得反将我一军。不管他跟那枚摇光银锁有没有渊源，只要他在海城护着那丫头，我就必须跟他保持直连。",
-              "text": "找一件丢了二十年的旧东西，急不得。这张私人名片，陆先生收好——赵天宇输急了眼不会讲规矩，海城的水也比你以为的深得多。哪天在牌桌上遇见旧账翻涌，随时拨背面这个号。"
+              "text": "找一件丢了二十年的旧东西，急不得。这张私人名片，陆先生收好——赵天宇输急了眼不会讲规矩，海城的水也比你以为的深得多。哪天在牌桌上遇见旧账翻涌，随时拨背面这个号。",
+              "cg": "/assets/story/cg/cg_ep009.jpg"
             },
             {
               "type": "dialogue",
@@ -6665,7 +6685,8 @@
               "rightSprite": "/assets/npc/lin_jie.webp",
               "activeSide": "left",
               "text": "多谢林姐抬爱。名片我收下，至于海城的水深不深——等摸清了底，再请林姐喝茶。",
-              "expression": "smile"
+              "expression": "smile",
+              "cg": "/assets/story/cg/cg_ep009.jpg"
             },
             {
               "type": "narration",
@@ -7150,7 +7171,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "both",
-              "text": "淡淡的雪松冷香萦绕在台灯暖光下。两人肩并肩站在宽屏终端前，逐条比对城西旧盘的往来壳公司编码——随着时间轴倒退至 2016 年深秋，一条被标成灰色的封存目录悄然划过屏幕中央。"
+              "text": "淡淡的雪松冷香萦绕在台灯暖光下。两人肩并肩站在宽屏终端前，逐条比对城西旧盘的往来壳公司编码——随着时间轴倒退至 2016 年深秋，一条被标成灰色的封存目录悄然划过屏幕中央。",
+              "cg": "/assets/story/cg/cg_ep010.jpg"
             },
             {
               "type": "narration",
@@ -7158,7 +7180,8 @@
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "both",
               "effect": "flash",
-              "text": "就在页面跳过的零点五秒间，陆沉眼底掠过一道极寒的微光，口袋里的天枢终端骤然发出一声仅他能听见的低频警鸣！"
+              "text": "就在页面跳过的零点五秒间，陆沉眼底掠过一道极寒的微光，口袋里的天枢终端骤然发出一声仅他能听见的低频警鸣！",
+              "cg": "/assets/story/cg/cg_ep010.jpg"
             },
             {
               "type": "system_alert",
@@ -7947,7 +7970,8 @@
             {
               "type": "narration",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "咔哒一声脆响，江堤外侧那排工业爆闪炸出一缕青烟骤然熄灭，整条三号弯市政轮廓 LED 带瞬间亮起冷冽琥珀金折线，将盲弯弯心照得纤毫毕现！紧接着，被强行接管的车载音响里响起一声清脆敲键，一道带着微弱电流质感、既慵懒又满是戏谑的年轻女声穿透引擎嘶吼钻进耳膜——"
+              "text": "咔哒一声脆响，江堤外侧那排工业爆闪炸出一缕青烟骤然熄灭，整条三号弯市政轮廓 LED 带瞬间亮起冷冽琥珀金折线，将盲弯弯心照得纤毫毕现！紧接着，被强行接管的车载音响里响起一声清脆敲键，一道带着微弱电流质感、既慵懒又满是戏谑的年轻女声穿透引擎嘶吼钻进耳膜——",
+              "cg": "/assets/story/cg/cg_ep011.jpg"
             },
             {
               "type": "dialogue",
@@ -7955,12 +7979,14 @@
               "name": "「K」",
               "role": "未知切入信号 [SIG::K-07]",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "笨蛋大老板，欠我一杯冰美式，左前方三百米内弯盲区有油渍！"
+              "text": "笨蛋大老板，欠我一杯冰美式，左前方三百米内弯盲区有油渍！",
+              "cg": "/assets/story/cg/cg_ep011.jpg"
             },
             {
               "type": "narration",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "陆沉瞳孔微凝！果不其然，在重新亮起的市政冷光映射下，三号发夹弯最贴近弯心的内侧沥青上，正泛着一大片漆黑粘稠的油膜反光——刚才只要按常规跑法切内线，整台车必将瞬间失控甩尾！"
+              "text": "陆沉瞳孔微凝！果不其然，在重新亮起的市政冷光映射下，三号发夹弯最贴近弯心的内侧沥青上，正泛着一大片漆黑粘稠的油膜反光——刚才只要按常规跑法切内线，整台车必将瞬间失控甩尾！",
+              "cg": "/assets/story/cg/cg_ep011.jpg"
             },
             {
               "type": "dialogue",
@@ -9035,7 +9061,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "那层裹了她整整三年的冰山铠甲，在雨声与落地灯交织的短暂一息里悄然卸下。苏清婉转身走到书桌暗格前，指纹解锁保险柜，取出一个封着炭灰火漆的加密硬壳卷宗，走回窗前郑重放进陆沉手里。"
+              "text": "那层裹了她整整三年的冰山铠甲，在雨声与落地灯交织的短暂一息里悄然卸下。苏清婉转身走到书桌暗格前，指纹解锁保险柜，取出一个封着炭灰火漆的加密硬壳卷宗，走回窗前郑重放进陆沉手里。",
+              "cg": "/assets/story/cg/cg_ep012.jpg"
             },
             {
               "type": "dialogue",
@@ -9045,7 +9072,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "这是我这两年瞒着整个董事局暗中整理的——赵氏地产「城西项目」全链条法证审计副本，外加几页我二叔试图抹掉的 2016 年异常过桥索引。连我最信任的秘书都没看过。"
+              "text": "这是我这两年瞒着整个董事局暗中整理的——赵氏地产「城西项目」全链条法证审计副本，外加几页我二叔试图抹掉的 2016 年异常过桥索引。连我最信任的秘书都没看过。",
+              "cg": "/assets/story/cg/cg_ep012.jpg"
             },
             {
               "type": "dialogue",
@@ -9056,14 +9084,16 @@
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
               "text": "把它交给你，意味着从今晚起，盛世最深的软肋和我的后背，都交在你手里了。陆沉——别让我看错人。",
-              "expression": "moved"
+              "expression": "moved",
+              "cg": "/assets/story/cg/cg_ep012.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "卷宗封壳还带着保险柜金属的微凉，分量沉得惊人。陆沉手指稳稳合拢在封面上，抬头迎上她难得毫无伪装的清澈眼眸。"
+              "text": "卷宗封壳还带着保险柜金属的微凉，分量沉得惊人。陆沉手指稳稳合拢在封面上，抬头迎上她难得毫无伪装的清澈眼眸。",
+              "cg": "/assets/story/cg/cg_ep012.jpg"
             },
             {
               "type": "dialogue",
@@ -9906,7 +9936,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "both",
-              "text": "临出门前，苏清婉在陆沉身前停了半步。她微抬素手，指尖带着一点极淡的凉意，替他把西装领口微微偏斜的一角轻轻抚平。"
+              "text": "临出门前，苏清婉在陆沉身前停了半步。她微抬素手，指尖带着一点极淡的凉意，替他把西装领口微微偏斜的一角轻轻抚平。",
+              "cg": "/assets/story/cg/cg_ep013.jpg"
             },
             {
               "type": "dialogue",
@@ -9917,7 +9948,8 @@
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "right",
               "effect": "heartbeat",
-              "text": "今晚，我负责清算赵家的旧账；外滩这块地标的未来，归陆先生定价。"
+              "text": "今晚，我负责清算赵家的旧账；外滩这块地标的未来，归陆先生定价。",
+              "cg": "/assets/story/cg/cg_ep013.jpg"
             },
             {
               "type": "dialogue",
@@ -9928,7 +9960,8 @@
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "left",
               "text": "一言为定，苏总。楼上见。",
-              "expression": "smile"
+              "expression": "smile",
+              "cg": "/assets/story/cg/cg_ep013.jpg"
             },
             {
               "type": "narration",
@@ -10364,7 +10397,8 @@
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "right",
               "effect": "flash",
-              "text": "就在赵天宇得意洋洋等着主持人宣布陆沉暂停举牌资格的刹那，主厅顶部一束冷白追光猛然切下！侧幕步出一道清绝耀眼的夜金身影——盛世资本执行总裁苏清婉，提着那只红泥封签的深蓝档案袋，踩着清脆的节拍稳步登台！"
+              "text": "就在赵天宇得意洋洋等着主持人宣布陆沉暂停举牌资格的刹那，主厅顶部一束冷白追光猛然切下！侧幕步出一道清绝耀眼的夜金身影——盛世资本执行总裁苏清婉，提着那只红泥封签的深蓝档案袋，踩着清脆的节拍稳步登台！",
+              "cg": "/assets/story/cg/cg_ep014.jpg"
             },
             {
               "type": "dialogue",
@@ -10374,13 +10408,15 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "right",
-              "text": "说到资金合规与银行风控，赵少既然主动提了，那正好——由我代表盛世资本独立审计委员会，替在座三位行长省一笔大麻烦。"
+              "text": "说到资金合规与银行风控，赵少既然主动提了，那正好——由我代表盛世资本独立审计委员会，替在座三位行长省一笔大麻烦。",
+              "cg": "/assets/story/cg/cg_ep014.jpg"
             },
             {
               "type": "narration",
               "sprite": "/assets/characters/su_qingwan_gala.png",
               "effect": "impact",
-              "text": "苏清婉指尖轻点讲台遥控器！身后十米宽的巨幅 LED 屏幕瞬间切换，刺目清晰的《城西旧改项目专项法证审计报告》轰然铺满全场！七家空壳分包商的法人关联图、四千二百六十万虚增应收账款回单、以及两宗早已重复抵押给离岸保理的土地权证号，铁证如山！"
+              "text": "苏清婉指尖轻点讲台遥控器！身后十米宽的巨幅 LED 屏幕瞬间切换，刺目清晰的《城西旧改项目专项法证审计报告》轰然铺满全场！七家空壳分包商的法人关联图、四千二百六十万虚增应收账款回单、以及两宗早已重复抵押给离岸保理的土地权证号，铁证如山！",
+              "cg": "/assets/story/cg/cg_ep014.jpg"
             },
             {
               "type": "dialogue",
@@ -11299,7 +11335,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "沈琉璃冷笑着向前半步，高跟鞋轻叩地板，玫瑰香水裹着凛冽的试探逼近陆沉咫尺之间——她想看清这个男人眼里究竟藏着贪念，还是算计。"
+              "text": "沈琉璃冷笑着向前半步，高跟鞋轻叩地板，玫瑰香水裹着凛冽的试探逼近陆沉咫尺之间——她想看清这个男人眼里究竟藏着贪念，还是算计。",
+              "cg": "/assets/story/cg/cg_ep015.jpg"
             },
             {
               "type": "dialogue",
@@ -11309,7 +11346,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "你每月十五号固定往第一医院对公账户打款三十八万，宁可背着八二抽成的苛刻老约也不肯辞职，却把所有过手黑金的马甲账号记进备用机。沈小姐，你不是爱钱——你在拿自己的三年青春，换一个真相和一条命。"
+              "text": "你每月十五号固定往第一医院对公账户打款三十八万，宁可背着八二抽成的苛刻老约也不肯辞职，却把所有过手黑金的马甲账号记进备用机。沈小姐，你不是爱钱——你在拿自己的三年青春，换一个真相和一条命。",
+              "cg": "/assets/story/cg/cg_ep015.jpg"
             },
             {
               "type": "narration",
@@ -11317,7 +11355,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "effect": "heartbeat",
-              "text": "沈琉璃呼吸骤然一滞！她下意识后退半步抵住梳妆台沿，指节泛白，连向来游刃有余的呼吸节奏都乱了半拍——第一医院那笔钱，她连经纪人都瞒得死死的！"
+              "text": "沈琉璃呼吸骤然一滞！她下意识后退半步抵住梳妆台沿，指节泛白，连向来游刃有余的呼吸节奏都乱了半拍——第一医院那笔钱，她连经纪人都瞒得死死的！",
+              "cg": "/assets/story/cg/cg_ep015.jpg"
             },
             {
               "type": "dialogue",
@@ -12388,7 +12427,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "left",
-              "text": "他从陈默递来的托盘上，拿起那份昨晚曹副总拍在沈琉璃梳妆台上的「十年八二抽成卖身契」，又顺手接过一只质感冰凉的黄铜打火机。"
+              "text": "他从陈默递来的托盘上，拿起那份昨晚曹副总拍在沈琉璃梳妆台上的「十年八二抽成卖身契」，又顺手接过一只质感冰凉的黄铜打火机。",
+              "cg": "/assets/story/cg/cg_ep016.jpg"
             },
             {
               "type": "narration",
@@ -12396,7 +12436,8 @@
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "left",
               "effect": "flash",
-              "text": "「叮——」火机脆响！一簇橘金火苗腾起，陆沉当着三千现场观众与四百万直播镜头的面，亲手点燃了那份压在沈琉璃身上整整三年的卖身契一角！"
+              "text": "「叮——」火机脆响！一簇橘金火苗腾起，陆沉当着三千现场观众与四百万直播镜头的面，亲手点燃了那份压在沈琉璃身上整整三年的卖身契一角！",
+              "cg": "/assets/story/cg/cg_ep016.jpg"
             },
             {
               "type": "dialogue",
@@ -12406,7 +12447,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "left",
-              "text": "天哪！！全场沸腾了！陆沉先生竟当着全网四百五十万观众的镜头，亲手烧毁了星耀传媒那份极具争议的八二抽成旧约！！"
+              "text": "天哪！！全场沸腾了！陆沉先生竟当着全网四百五十万观众的镜头，亲手烧毁了星耀传媒那份极具争议的八二抽成旧约！！",
+              "cg": "/assets/story/cg/cg_ep016.jpg"
             },
             {
               "type": "dialogue",
@@ -12755,7 +12797,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "effect": "heartbeat",
-              "text": "话音落尾，这名曾在四百万恶意弹幕下连眼皮都没眨一下的女王，终于被迟来三年的委屈与疲惫撞破堤坝。一滴晶莹泪水顺着白皙脸颊滚落，她慌忙偏过头望向玻璃窗外，抬起袖口飞快一抹，仿佛怕被人撞破这份不合时宜的脆弱。"
+              "text": "话音落尾，这名曾在四百万恶意弹幕下连眼皮都没眨一下的女王，终于被迟来三年的委屈与疲惫撞破堤坝。一滴晶莹泪水顺着白皙脸颊滚落，她慌忙偏过头望向玻璃窗外，抬起袖口飞快一抹，仿佛怕被人撞破这份不合时宜的脆弱。",
+              "cg": "/assets/story/cg/cg_ep017.jpg"
             },
             {
               "type": "dialogue",
@@ -12766,7 +12809,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "text": "……别看我。眼影没卸干净，迷眼了而已。我发过誓的，只要哥哥还没醒，我在外头流血都不流泪。",
-              "expression": "moved"
+              "expression": "moved",
+              "cg": "/assets/story/cg/cg_ep017.jpg"
             },
             {
               "type": "thought",
@@ -13484,14 +13528,16 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "effect": "flash",
-              "text": "百年老樟木阁楼里，宣纸古画卷轴与成箱瓷片旁边，赫然支着一张拼装极客工作台！三块弧形高刷屏上瀑布般滚着加密资金节点图与暗网路由，示波器指示灯幽蓝闪烁，一旁还摆着半杯早已化掉冰块的超大杯冰美式。"
+              "text": "百年老樟木阁楼里，宣纸古画卷轴与成箱瓷片旁边，赫然支着一张拼装极客工作台！三块弧形高刷屏上瀑布般滚着加密资金节点图与暗网路由，示波器指示灯幽蓝闪烁，一旁还摆着半杯早已化掉冰块的超大杯冰美式。",
+              "cg": "/assets/story/cg/cg_ep018.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "宽大电竞椅上盘腿缩着一道利落灵动的身影——短发挑染一缕极飒的银蓝，脖颈松松挂着降噪大耳麦，宽松暗色机能外套下藏着一双狡黠透亮得惊人的眼睛。正是名震暗网的传奇白帽「K」，也是周老门下最神秘的天才鉴宝师——陆知微！"
+              "text": "宽大电竞椅上盘腿缩着一道利落灵动的身影——短发挑染一缕极飒的银蓝，脖颈松松挂着降噪大耳麦，宽松暗色机能外套下藏着一双狡黠透亮得惊人的眼睛。正是名震暗网的传奇白帽「K」，也是周老门下最神秘的天才鉴宝师——陆知微！",
+              "cg": "/assets/story/cg/cg_ep018.jpg"
             },
             {
               "type": "narration",
@@ -13499,7 +13545,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "effect": "impact",
-              "text": "门轴刚响，陆知微便如受惊的猎豹般猛地旋过椅背！她右手食指稳稳悬在一枚自定义猩红按键上方一毫米处——屏幕上瞬间弹出红色警示框：【ONE-TAP ZERO-FILL · 一键物理覆写销毁】！"
+              "text": "门轴刚响，陆知微便如受惊的猎豹般猛地旋过椅背！她右手食指稳稳悬在一枚自定义猩红按键上方一毫米处——屏幕上瞬间弹出红色警示框：【ONE-TAP ZERO-FILL · 一键物理覆写销毁】！",
+              "cg": "/assets/story/cg/cg_ep018.jpg"
             },
             {
               "type": "dialogue",
@@ -14887,7 +14934,8 @@
               "type": "narration",
               "bg": "/assets/scene/jade_stall.jpg",
               "effect": "flash",
-              "text": "「哗啦——」清水冲尽石粉的刹那，全场所有嘈杂像是被一只无形巨手瞬间掐断！十余束手电光同时扑向解石台，却在触及切面的那一刻齐齐反射出通透无瑕、深邃如碧潭的绝艳正阳绿！"
+              "text": "「哗啦——」清水冲尽石粉的刹那，全场所有嘈杂像是被一只无形巨手瞬间掐断！十余束手电光同时扑向解石台，却在触及切面的那一刻齐齐反射出通透无瑕、深邃如碧潭的绝艳正阳绿！",
+              "cg": "/assets/story/cg/cg_ep019.jpg"
             },
             {
               "type": "dialogue",
@@ -14898,7 +14946,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
               "effect": "impact",
-              "text": "起胶起莹、无绵无裂、正阳满色……天爷啊！这是老坑玻璃种帝王绿！！整整巴掌大一块明面，老朽在海城玉市摸了五十年石头，头一回在子夜鬼市亲眼见着这种神仙肉！"
+              "text": "起胶起莹、无绵无裂、正阳满色……天爷啊！这是老坑玻璃种帝王绿！！整整巴掌大一块明面，老朽在海城玉市摸了五十年石头，头一回在子夜鬼市亲眼见着这种神仙肉！",
+              "cg": "/assets/story/cg/cg_ep019.jpg"
             },
             {
               "type": "barrage",
@@ -15529,14 +15578,16 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "整整十秒，宽大的总裁室里再无人开口。窗外江面彻底暗透，陆家湾摩天大楼的霓虹次第点亮，一道冷白光柱斜切过苏清婉微红却倔强的眼尾。"
+              "text": "整整十秒，宽大的总裁室里再无人开口。窗外江面彻底暗透，陆家湾摩天大楼的霓虹次第点亮，一道冷白光柱斜切过苏清婉微红却倔强的眼尾。",
+              "cg": "/assets/story/cg/cg_ep020.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "她微微偏过头，极慢地吸了一口气，硬生生把眼眶里那层温热的雾气压了回去。再转回头看陆沉时，脸上的动摇已消失殆尽，只剩下一层比初遇那日更冷硬的寒霜。"
+              "text": "她微微偏过头，极慢地吸了一口气，硬生生把眼眶里那层温热的雾气压了回去。再转回头看陆沉时，脸上的动摇已消失殆尽，只剩下一层比初遇那日更冷硬的寒霜。",
+              "cg": "/assets/story/cg/cg_ep020.jpg"
             },
             {
               "type": "dialogue",
@@ -15547,7 +15598,8 @@
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
               "text": "陆沉，我们都是靠账本吃饭的人。今天你手里握着这十三页二点八折的交割单，我手里拿不出证明父亲清白的第十四页。信任一旦裂了缝，再绑在同一条船上，只会互相拖死。",
-              "expression": "cold"
+              "expression": "cold",
+              "cg": "/assets/story/cg/cg_ep020.jpg"
             },
             {
               "type": "narration",
@@ -16271,7 +16323,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "both",
-              "text": "陆知微手指一滑，将两份相隔十年的文件底层二进制码并排投射在弧形监控大屏上。左侧是 2016 年残卷抹除末页时残留的十六进制签章指纹，右侧则是明早八点五十分即将引爆全网的假审计生成设备码。"
+              "text": "陆知微手指一滑，将两份相隔十年的文件底层二进制码并排投射在弧形监控大屏上。左侧是 2016 年残卷抹除末页时残留的十六进制签章指纹，右侧则是明早八点五十分即将引爆全网的假审计生成设备码。",
+              "cg": "/assets/story/cg/cg_ep021.jpg"
             },
             {
               "type": "narration",
@@ -16279,7 +16332,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
               "effect": "heartbeat",
-              "text": "绿色比对进度条跳至 100%——两条幽蓝色的校验序列严丝合缝，完全重合，连一字节的偏差都没有！轰然一声，仿佛一道暗雷在陆沉脑海深处炸响！"
+              "text": "绿色比对进度条跳至 100%——两条幽蓝色的校验序列严丝合缝，完全重合，连一字节的偏差都没有！轰然一声，仿佛一道暗雷在陆沉脑海深处炸响！",
+              "cg": "/assets/story/cg/cg_ep021.jpg"
             },
             {
               "type": "dialogue",
@@ -16289,7 +16343,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
-              "text": "同一台私服、同一套内部签章密钥……这不可能巧合。苏清婉连那套后台档案密钥的最高复写权限都没有，盛世内部唯一能跨十年动用那套老密钥的，只有当年分管风控与档案库的二叔苏文渊。"
+              "text": "同一台私服、同一套内部签章密钥……这不可能巧合。苏清婉连那套后台档案密钥的最高复写权限都没有，盛世内部唯一能跨十年动用那套老密钥的，只有当年分管风控与档案库的二叔苏文渊。",
+              "cg": "/assets/story/cg/cg_ep021.jpg"
             },
             {
               "type": "dialogue",
@@ -16896,7 +16951,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "both",
-              "text": "苏清婉惊愕抬头，只见陆沉大衣肩头湿透、发梢还在滴水，大步流星跨过客厅，根本来不及多说半句废话，直接俯身一把精准攥住她正要落笔的右手腕！"
+              "text": "苏清婉惊愕抬头，只见陆沉大衣肩头湿透、发梢还在滴水，大步流星跨过客厅，根本来不及多说半句废话，直接俯身一把精准攥住她正要落笔的右手腕！",
+              "cg": "/assets/story/cg/cg_ep022.jpg"
             },
             {
               "type": "dialogue",
@@ -16907,7 +16963,8 @@
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "right",
               "effect": "shake",
-              "text": "陆沉？！你怎么进来的——放手！这份委托书零点前必须传真给托管行，你别在这时候闹脾气！"
+              "text": "陆沉？！你怎么进来的——放手！这份委托书零点前必须传真给托管行，你别在这时候闹脾气！",
+              "cg": "/assets/story/cg/cg_ep022.jpg"
             },
             {
               "type": "dialogue",
@@ -16918,14 +16975,16 @@
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "left",
               "text": "不准签。这纸卖身契一样的辞呈，今天谁敢让你签，我连托管行一起掀了！",
-              "expression": "cold"
+              "expression": "cold",
+              "cg": "/assets/story/cg/cg_ep022.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "left",
-              "text": "陆沉另一只手直接扯开防水封袋，将那份沉甸甸、完整的十四页《十年明购暗保托管密约》与陆渊亲笔绝笔信，啪地一声稳稳按在了她那份辞呈正上方！"
+              "text": "陆沉另一只手直接扯开防水封袋，将那份沉甸甸、完整的十四页《十年明购暗保托管密约》与陆渊亲笔绝笔信，啪地一声稳稳按在了她那份辞呈正上方！",
+              "cg": "/assets/story/cg/cg_ep022.jpg"
             },
             {
               "type": "system_choice",
@@ -17928,14 +17987,16 @@
               "bg": "/assets/scene/trading.jpg",
               "sceneBanner": "撬板总攻 · 09:45:00",
               "effect": "impact",
-              "text": "「轰——！」仿佛无形炮火砸落交易大厅，大屏成交明细窗口骤然变成一条狂飙的赤红瀑布！十万手、八万手、十二万手超级买单连续撞进跌停板，两亿六千万空头封单如同纸糊的城墙，在短短十七秒内被碾得灰飞烟灭！"
+              "text": "「轰——！」仿佛无形炮火砸落交易大厅，大屏成交明细窗口骤然变成一条狂飙的赤红瀑布！十万手、八万手、十二万手超级买单连续撞进跌停板，两亿六千万空头封单如同纸糊的城墙，在短短十七秒内被碾得灰飞烟灭！",
+              "cg": "/assets/story/cg/cg_ep023.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "both",
-              "text": "跌停板瞬间炸开！盛世控股的分时曲线宛如一柄出鞘金剑，自 -10%（17.82 元）拔地而起——18.40 元强平红线一跃而过！19.00 元翻红！19.35 元瞬间吞没玄岳全部空单成本区！"
+              "text": "跌停板瞬间炸开！盛世控股的分时曲线宛如一柄出鞘金剑，自 -10%（17.82 元）拔地而起——18.40 元强平红线一跃而过！19.00 元翻红！19.35 元瞬间吞没玄岳全部空单成本区！",
+              "cg": "/assets/story/cg/cg_ep023.jpg"
             },
             {
               "type": "narration",
@@ -18380,14 +18441,16 @@
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "right",
               "effect": "flash",
-              "text": "陈默从容按下遥控键。议事厅三面百寸巨幕同时亮起——第一屏，是苏文渊私人密钥删除 2016 交割原件第十四页的服务器铁证日志；第二屏，是陆知微穿透的七层离岸空头路径，最末端的受益人账号赫然连着苏文渊小舅子名下的离岸信托！"
+              "text": "陈默从容按下遥控键。议事厅三面百寸巨幕同时亮起——第一屏，是苏文渊私人密钥删除 2016 交割原件第十四页的服务器铁证日志；第二屏，是陆知微穿透的七层离岸空头路径，最末端的受益人账号赫然连着苏文渊小舅子名下的离岸信托！",
+              "cg": "/assets/story/cg/cg_ep024.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "both",
-              "text": "而最中央的第三屏，则高清投影着那份尘封十年的完整十四页《十年明购暗保托管密约》与陆渊、苏振华并排盖印的真迹！"
+              "text": "而最中央的第三屏，则高清投影着那份尘封十年的完整十四页《十年明购暗保托管密约》与陆渊、苏振华并排盖印的真迹！",
+              "cg": "/assets/story/cg/cg_ep024.jpg"
             },
             {
               "type": "dialogue",
@@ -18397,7 +18460,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "各位董事请看清第三块屏幕。2016 年盛世接管陆氏三大核心实业，是先父陆渊与苏振华先生签下的十年明购暗保托孤密约。依照密约条款，我本人不仅是这三块核心实业的最终法定权益归属人，更是盛世现阶段最大一致行动人。"
+              "text": "各位董事请看清第三块屏幕。2016 年盛世接管陆氏三大核心实业，是先父陆渊与苏振华先生签下的十年明购暗保托孤密约。依照密约条款，我本人不仅是这三块核心实业的最终法定权益归属人，更是盛世现阶段最大一致行动人。",
+              "cg": "/assets/story/cg/cg_ep024.jpg"
             },
             {
               "type": "dialogue",
@@ -19072,14 +19136,16 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
-              "text": "铜质门锁的锁舌被人用硬物暴力撬歪，锁孔里灌满了半凝固的强力快干胶。走廊地板上散落着一沓密密麻麻写满指法批注的乐谱，最上面那页《月光奏鸣曲》的封面上，赫然印着半枚沾着泥灰的鞋印。"
+              "text": "铜质门锁的锁舌被人用硬物暴力撬歪，锁孔里灌满了半凝固的强力快干胶。走廊地板上散落着一沓密密麻麻写满指法批注的乐谱，最上面那页《月光奏鸣曲》的封面上，赫然印着半枚沾着泥灰的鞋印。",
+              "cg": "/assets/story/cg/cg_ep025.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
-              "text": "林晚星正半蹲在光影交界处，一张张把散落的谱纸拢齐。她穿一件洗得极干净的米白针织衫，脊背挺得笔直，唯独捏着谱角的那截指尖泛着失血的白。"
+              "text": "林晚星正半蹲在光影交界处，一张张把散落的谱纸拢齐。她穿一件洗得极干净的米白针织衫，脊背挺得笔直，唯独捏着谱角的那截指尖泛着失血的白。",
+              "cg": "/assets/story/cg/cg_ep025.jpg"
             },
             {
               "type": "dialogue",
@@ -20372,17 +20438,20 @@
               "bg": "/assets/bg/bg_campus_ginkgo.jpg",
               "sceneBanner": "海城 · 海大音乐厅主厅 · 20:00",
               "sprite": "/assets/characters/lin_wanxing_gala.png",
-              "text": "二十点零零分，分秒不差。全场灯光渐次沉入深蓝夜幕，一束清透如月的追光精准垂落舞台中央，照亮了那架崭新如镜的九尺维也纳施坦威。"
+              "text": "二十点零零分，分秒不差。全场灯光渐次沉入深蓝夜幕，一束清透如月的追光精准垂落舞台中央，照亮了那架崭新如镜的九尺维也纳施坦威。",
+              "cg": "/assets/story/cg/cg_ep026.jpg"
             },
             {
               "type": "narration",
               "sprite": "/assets/characters/lin_wanxing_gala.png",
-              "text": "林晚星提裙步入光柱，向台下深深鞠躬。抬头的那一刹那，她的目光掠过密密麻麻的镜头与评审，精准落在第一排正中那个穿深色西装的身影上——陆沉朝她极轻地点了点头。"
+              "text": "林晚星提裙步入光柱，向台下深深鞠躬。抬头的那一刹那，她的目光掠过密密麻麻的镜头与评审，精准落在第一排正中那个穿深色西装的身影上——陆沉朝她极轻地点了点头。",
+              "cg": "/assets/story/cg/cg_ep026.jpg"
             },
             {
               "type": "narration",
               "sprite": "/assets/characters/lin_wanxing_gala.png",
-              "text": "她在琴凳上落座，颈间的「摇光」旧银锁折射出一星温润银芒。指尖轻触象牙白键，《月光奏鸣曲》第一乐章如海城深秋的银色月潮，从维也纳云杉共鸣板深处缓缓淌出。"
+              "text": "她在琴凳上落座，颈间的「摇光」旧银锁折射出一星温润银芒。指尖轻触象牙白键，《月光奏鸣曲》第一乐章如海城深秋的银色月潮，从维也纳云杉共鸣板深处缓缓淌出。",
+              "cg": "/assets/story/cg/cg_ep026.jpg"
             },
             {
               "type": "narration",
@@ -20826,7 +20895,8 @@
               "leftSprite": "/assets/characters/su_qingwan_home.png",
               "rightSprite": "/assets/characters/shen_liuli_home.png",
               "activeSide": "right",
-              "text": "沈琉璃脚步在玄关地毯上漂亮地刹住。她挑起那双勾人的狐狸眼，从左到右慢悠悠扫过：象牙真丝配 96 年波尔多的苏清婉、奶油针织配热曲奇的林晚星，以及正站在风暴正中、手里还攥着开瓶器的陆沉。"
+              "text": "沈琉璃脚步在玄关地毯上漂亮地刹住。她挑起那双勾人的狐狸眼，从左到右慢悠悠扫过：象牙真丝配 96 年波尔多的苏清婉、奶油针织配热曲奇的林晚星，以及正站在风暴正中、手里还攥着开瓶器的陆沉。",
+              "cg": "/assets/story/cg/cg_ep027.jpg"
             },
             {
               "type": "dialogue",
@@ -20837,7 +20907,8 @@
               "rightSprite": "/assets/characters/shen_liuli_home.png",
               "activeSide": "right",
               "innerThought": "好家伙，冰山总裁和海大白月光全堵在一个屋檐下了！姐姐我提着香辣蟹撞进修罗场，这时候退半步都算认输——气势必须压满，还得顺便试试某人的临场应变！",
-              "text": "哟，看来小女子今晚来得不是太早，而是太巧了呀？苏总自带波尔多，林妹妹自带饭后甜点，加上我这盒热腾腾的香辣蟹——陆大少，您这外滩一号今晚是打算开海城红颜满汉全席呢？"
+              "text": "哟，看来小女子今晚来得不是太早，而是太巧了呀？苏总自带波尔多，林妹妹自带饭后甜点，加上我这盒热腾腾的香辣蟹——陆大少，您这外滩一号今晚是打算开海城红颜满汉全席呢？",
+              "cg": "/assets/story/cg/cg_ep027.jpg"
             },
             {
               "type": "dialogue",
@@ -20847,7 +20918,8 @@
               "leftSprite": "/assets/characters/su_qingwan_home.png",
               "rightSprite": "/assets/characters/shen_liuli_home.png",
               "activeSide": "left",
-              "text": "沈小姐好兴致。只是 1996 年的玛歌古堡单宁细腻，配重油香辣蟹，未免有些暴殄天物。"
+              "text": "沈小姐好兴致。只是 1996 年的玛歌古堡单宁细腻，配重油香辣蟹，未免有些暴殄天物。",
+              "cg": "/assets/story/cg/cg_ep027.jpg"
             },
             {
               "type": "dialogue",
@@ -20857,7 +20929,8 @@
               "leftSprite": "/assets/characters/su_qingwan_home.png",
               "rightSprite": "/assets/characters/shen_liuli_home.png",
               "activeSide": "right",
-              "text": "哎呀苏总，陆大少刚打完大仗，男人嘛，光喝冷冰冰的老红酒哪够解乏，总得来点热辣够劲的才过瘾——你说对不对呀，哥哥？"
+              "text": "哎呀苏总，陆大少刚打完大仗，男人嘛，光喝冷冰冰的老红酒哪够解乏，总得来点热辣够劲的才过瘾——你说对不对呀，哥哥？",
+              "cg": "/assets/story/cg/cg_ep027.jpg"
             },
             {
               "type": "dialogue",
@@ -21964,18 +22037,21 @@
             {
               "type": "narration",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "茶亭瞬间陷入死寂。唯有崖底海浪撞碎在黑礁上的轰鸣滚滚传来。顾明泽垂下长睫，缓缓将右手伸进炭灰外袍的内袋。"
+              "text": "茶亭瞬间陷入死寂。唯有崖底海浪撞碎在黑礁上的轰鸣滚滚传来。顾明泽垂下长睫，缓缓将右手伸进炭灰外袍的内袋。",
+              "cg": "/assets/story/cg/cg_ep028.jpg"
             },
             {
               "type": "narration",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "下一秒，一抹冷冽幽微的古铜金光在雾色里骤然亮起！顾明泽修长的指间，竟缓缓转动着一枚精密绝伦的**黄铜星轨罗盘**！"
+              "text": "下一秒，一抹冷冽幽微的古铜金光在雾色里骤然亮起！顾明泽修长的指间，竟缓缓转动着一枚精密绝伦的**黄铜星轨罗盘**！",
+              "cg": "/assets/story/cg/cg_ep028.jpg"
             },
             {
               "type": "narration",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "三层同心黄铜环在他指腹间无声错位咬合，上面刻满细密到近乎神迹的二十八宿星纬刻度——那套几何算法与陆沉手机里的天枢全息星图、以及口袋里那枚「天权星轨铜符」，竟出自同一个母模！罗盘正中磁针座下，两个阳文篆字寒光凛冽：**「天玑」**！"
+              "text": "三层同心黄铜环在他指腹间无声错位咬合，上面刻满细密到近乎神迹的二十八宿星纬刻度——那套几何算法与陆沉手机里的天枢全息星图、以及口袋里那枚「天权星轨铜符」，竟出自同一个母模！罗盘正中磁针座下，两个阳文篆字寒光凛冽：**「天玑」**！",
+              "cg": "/assets/story/cg/cg_ep028.jpg"
             },
             {
               "type": "system_alert",
@@ -22847,14 +22923,16 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "both",
-              "text": "暗库彻底安静下来。那个平日里永远毒舌、永远酷飒、在鬼市和暗网游刃有余的天才少女，所有硬撑了十年的尖刺与防线，终于在这一秒轰然崩塌。"
+              "text": "暗库彻底安静下来。那个平日里永远毒舌、永远酷飒、在鬼市和暗网游刃有余的天才少女，所有硬撑了十年的尖刺与防线，终于在这一秒轰然崩塌。",
+              "cg": "/assets/story/cg/cg_ep029.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "both",
-              "text": "陆知微没有嚎啕大哭，只是怀里死死抱着那三册泛着烟灰味的密码本，双肩剧烈颤抖着，像是耗尽了所有力气，额头缓缓抵进陆沉的肩窝。滚烫而无声的泪水迅速浸湿了他深黑的羊毛大衣肩头。"
+              "text": "陆知微没有嚎啕大哭，只是怀里死死抱着那三册泛着烟灰味的密码本，双肩剧烈颤抖着，像是耗尽了所有力气，额头缓缓抵进陆沉的肩窝。滚烫而无声的泪水迅速浸湿了他深黑的羊毛大衣肩头。",
+              "cg": "/assets/story/cg/cg_ep029.jpg"
             },
             {
               "type": "dialogue",
@@ -22865,7 +22943,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "text": "陆沉……我是不是很没用啊……明明都当了十年的 K 了，怎么看到妈妈的字，一下就撑不住了……",
-              "expression": "moved"
+              "expression": "moved",
+              "cg": "/assets/story/cg/cg_ep029.jpg"
             },
             {
               "type": "thought",
@@ -23627,7 +23706,8 @@
               "activeSide": "left",
               "effect": "heartbeat",
               "text": "沈琉璃，抬头听好——**从今晚起，你再也不必拿自己当筹码。**",
-              "expression": "cold"
+              "expression": "cold",
+              "cg": "/assets/story/cg/cg_ep030.jpg"
             },
             {
               "type": "dialogue",
@@ -23638,7 +23718,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
               "text": "我在星耀盛典替你烧掉那张卖身契，是因为你值得这世上最体面、最自由的活法，不是为了换你去公海给自己签第二张卖命契！",
-              "expression": "moved"
+              "expression": "moved",
+              "cg": "/assets/story/cg/cg_ep030.jpg"
             },
             {
               "type": "dialogue",
@@ -23648,7 +23729,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "你哥的公道要讨，07 号包厢的真凶要揪，顾明泽的星耀号要掀——每一笔账我都陪你算到底。但只要我陆沉还站在这里一天，就绝轮不到你把自己送上案板去当诱饵！"
+              "text": "你哥的公道要讨，07 号包厢的真凶要揪，顾明泽的星耀号要掀——每一笔账我都陪你算到底。但只要我陆沉还站在这里一天，就绝轮不到你把自己送上案板去当诱饵！",
+              "cg": "/assets/story/cg/cg_ep030.jpg"
             },
             {
               "type": "narration",
@@ -24305,7 +24387,8 @@
               "sceneBanner": "海城外海 · 星耀号船尾航道 · 20:38",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "shake",
-              "text": "二十分钟后，百亿邮轮刚刚驶离防波堤外缘。漆黑浪谷中，两道冷白艇灯骤然劈开白沫，一艘通体哑光黑的 42 尺双涡轮拦截艇如离弦之箭切入邮轮尾流，稳稳并靠在船尾贵宾水密舱外！"
+              "text": "二十分钟后，百亿邮轮刚刚驶离防波堤外缘。漆黑浪谷中，两道冷白艇灯骤然劈开白沫，一艘通体哑光黑的 42 尺双涡轮拦截艇如离弦之箭切入邮轮尾流，稳稳并靠在船尾贵宾水密舱外！",
+              "cg": "/assets/story/cg/cg_ep031.jpg"
             },
             {
               "type": "narration",
@@ -24313,7 +24396,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "both",
-              "text": "咸涩浪花拍在防风挡玻璃上碎成万点银星。三层甲板栏杆边原本端着酒杯看夜景的宾客齐齐惊呼俯身，起初还以为是海警突击登临检查，直到看清艇首迎风而立的那道挺拔身影与一袭绯金裙摆。"
+              "text": "咸涩浪花拍在防风挡玻璃上碎成万点银星。三层甲板栏杆边原本端着酒杯看夜景的宾客齐齐惊呼俯身，起初还以为是海警突击登临检查，直到看清艇首迎风而立的那道挺拔身影与一袭绯金裙摆。",
+              "cg": "/assets/story/cg/cg_ep031.jpg"
             },
             {
               "type": "dialogue",
@@ -24323,7 +24407,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
-              "text": "（扶着被海风吹散的酒红长发，仰头望向十层楼高的船尾灯火，笑得畅快淋漓）这辈子走过那么多红毯，还是跟着陆老板乘快艇劈浪砸场子最过瘾！"
+              "text": "（扶着被海风吹散的酒红长发，仰头望向十层楼高的船尾灯火，笑得畅快淋漓）这辈子走过那么多红毯，还是跟着陆老板乘快艇劈浪砸场子最过瘾！",
+              "cg": "/assets/story/cg/cg_ep031.jpg"
             },
             {
               "type": "narration",
@@ -25373,7 +25458,8 @@
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
               "effect": "flash",
-              "text": "就在这一瞬，十二分钟黑窗恰好期满！顶层吊灯轰然大亮，金色光芒重新洒满绯绒大厅；彭博离岸行情屏跳出刺眼快讯——【顾氏关联苏黎世空头遭盛世联合头寸强平，单夜亏损逾三亿】！"
+              "text": "就在这一瞬，十二分钟黑窗恰好期满！顶层吊灯轰然大亮，金色光芒重新洒满绯绒大厅；彭博离岸行情屏跳出刺眼快讯——【顾氏关联苏黎世空头遭盛世联合头寸强平，单夜亏损逾三亿】！",
+              "cg": "/assets/story/cg/cg_ep032.jpg"
             },
             {
               "type": "narration",
@@ -25381,7 +25467,8 @@
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
               "effect": "impact",
-              "text": "几乎同时，红木大门再度推开。沈琉璃一袭绯金战裙款款步入，高跟鞋敲出脆响，将刚刚截获的加密黑匣重重搁在陆沉面前的暗拍权证旁！陈默押着面如死灰的灰道账房紧随其后。"
+              "text": "几乎同时，红木大门再度推开。沈琉璃一袭绯金战裙款款步入，高跟鞋敲出脆响，将刚刚截获的加密黑匣重重搁在陆沉面前的暗拍权证旁！陈默押着面如死灰的灰道账房紧随其后。",
+              "cg": "/assets/story/cg/cg_ep032.jpg"
             },
             {
               "type": "dialogue",
@@ -25391,7 +25478,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
-              "text": "顾少，不止牌桌和期货哦——你藏在底舱那只洗钱账房的黑匣子，我顺路替裴小姐和海城经侦一并收好了。三年前撞伤我哥那笔离岸汇款的原始指令，明天就能见光。"
+              "text": "顾少，不止牌桌和期货哦——你藏在底舱那只洗钱账房的黑匣子，我顺路替裴小姐和海城经侦一并收好了。三年前撞伤我哥那笔离岸汇款的原始指令，明天就能见光。",
+              "cg": "/assets/story/cg/cg_ep032.jpg"
             },
             {
               "type": "barrage",
@@ -26042,7 +26130,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "right",
-              "text": "面对歇斯底里的林思语，林晚星没有提高半分声调。她松开陆沉的手，独自向前迈出三步，站在全场百余道目光正中央，纤细脊背挺得笔直如松。"
+              "text": "面对歇斯底里的林思语，林晚星没有提高半分声调。她松开陆沉的手，独自向前迈出三步，站在全场百余道目光正中央，纤细脊背挺得笔直如松。",
+              "cg": "/assets/story/cg/cg_ep033.jpg"
             },
             {
               "type": "narration",
@@ -26050,7 +26139,8 @@
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "right",
               "effect": "flash",
-              "text": "她亲手解下颈间陪伴自己二十一年的旧银锁，按林姐昨晚传授的大房祖传暗簧手法指尖一旋——「咔哒！」一声清脆机括轻响，银锁竟沿星轨暗纹一分为二，露出内层精雕细琢的【北斗第七枢 · 摇光互保金印】！"
+              "text": "她亲手解下颈间陪伴自己二十一年的旧银锁，按林姐昨晚传授的大房祖传暗簧手法指尖一旋——「咔哒！」一声清脆机括轻响，银锁竟沿星轨暗纹一分为二，露出内层精雕细琢的【北斗第七枢 · 摇光互保金印】！",
+              "cg": "/assets/story/cg/cg_ep033.jpg"
             },
             {
               "type": "narration",
@@ -26058,7 +26148,8 @@
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "right",
               "effect": "impact",
-              "text": "下一秒，林晚星扬手将解开的「摇光银锁」与厚重钢印 DNA 司法鉴定书，干脆利落地「啪」一声拍在主桌洁白桌布正中央！水晶酒杯震得叮当作响！"
+              "text": "下一秒，林晚星扬手将解开的「摇光银锁」与厚重钢印 DNA 司法鉴定书，干脆利落地「啪」一声拍在主桌洁白桌布正中央！水晶酒杯震得叮当作响！",
+              "cg": "/assets/story/cg/cg_ep033.jpg"
             },
             {
               "type": "dialogue",
@@ -26812,7 +26903,8 @@
               "type": "narration",
               "bg": "/assets/items/prop_peak_manor.jpg",
               "sceneBanner": "半山夜宴 · 实时清算大屏 · 三线合围断流",
-              "text": "清算大屏上，顾明泽的三条过桥资金通道才刚刚跑到 60% 验资进度，第一声刺耳的警报便猛然炸响全厅！"
+              "text": "清算大屏上，顾明泽的三条过桥资金通道才刚刚跑到 60% 验资进度，第一声刺耳的警报便猛然炸响全厅！",
+              "cg": "/assets/story/cg/cg_ep034.jpg"
             },
             {
               "type": "narration",
@@ -26820,7 +26912,8 @@
               "rightSprite": "/assets/npc/lin_jie.webp",
               "activeSide": "both",
               "effect": "impact",
-              "text": "【嘀——警报！第一通道 · 京城十二亿信用互保额度：已遭授信主权方「京城林氏大房」永久撤销！资金冻结！】大屏第一栏轰然由绿转血红！"
+              "text": "【嘀——警报！第一通道 · 京城十二亿信用互保额度：已遭授信主权方「京城林氏大房」永久撤销！资金冻结！】大屏第一栏轰然由绿转血红！",
+              "cg": "/assets/story/cg/cg_ep034.jpg"
             },
             {
               "type": "dialogue",
@@ -26830,7 +26923,8 @@
               "leftSprite": "/assets/characters/lin_wanxing_gala.png",
               "rightSprite": "/assets/npc/lin_jie.webp",
               "activeSide": "left",
-              "text": "顾少，京城林氏大房的摇光互保印昨夜已经易主。林家二房偷盖的旧保函，总行刚刚正式作废了——这十二亿，您借不走。"
+              "text": "顾少，京城林氏大房的摇光互保印昨夜已经易主。林家二房偷盖的旧保函，总行刚刚正式作废了——这十二亿，您借不走。",
+              "cg": "/assets/story/cg/cg_ep034.jpg"
             },
             {
               "type": "dialogue",
@@ -27292,14 +27386,16 @@
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "right",
               "effect": "heartbeat",
-              "text": "一直静立书架阴影中的陈默，缓缓迈步走到台灯昏黄的光晕下。他摘下白手套，生平第一次在陆沉面前解开笔挺西装的内襟扣子，从紧贴心口的位置，郑重取出一枚被体温捂得发亮的银钛合金主钥。"
+              "text": "一直静立书架阴影中的陈默，缓缓迈步走到台灯昏黄的光晕下。他摘下白手套，生平第一次在陆沉面前解开笔挺西装的内襟扣子，从紧贴心口的位置，郑重取出一枚被体温捂得发亮的银钛合金主钥。",
+              "cg": "/assets/story/cg/cg_ep035.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "right",
-              "text": "钥匙柄端极深地刻着一行细小编号：【00-WATCHMAN · 2016.10.27】。"
+              "text": "钥匙柄端极深地刻着一行细小编号：【00-WATCHMAN · 2016.10.27】。",
+              "cg": "/assets/story/cg/cg_ep035.jpg"
             },
             {
               "type": "dialogue",
@@ -27311,7 +27407,8 @@
               "activeSide": "right",
               "innerThought": "十年了……三千六百五十个日夜。看你在城南淋雨、看你啃冷馒头、看你被人扔两百块钱在泥水里，我都只能硬逼自己站在暗处不许露头。老陆总，小少爷如今真的长成顶天立地的执局人了。",
               "text": "先生，知微小姐，这把钥匙我贴身藏了整整十年，连睡觉都不敢离身半寸。",
-              "expression": "moved"
+              "expression": "moved",
+              "cg": "/assets/story/cg/cg_ep035.jpg"
             },
             {
               "type": "dialogue",
@@ -28314,14 +28411,16 @@
               "leftSprite": "/assets/characters/su_qingwan.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "both",
-              "text": "落地玻璃廊桥沐浴在温柔朝霞之中。最先映入眼帘的是并肩而立的苏清婉与林晚星——没有修罗场里的针锋相对，此刻只有经历过大风大浪之后的默契与温柔牵挂。"
+              "text": "落地玻璃廊桥沐浴在温柔朝霞之中。最先映入眼帘的是并肩而立的苏清婉与林晚星——没有修罗场里的针锋相对，此刻只有经历过大风大浪之后的默契与温柔牵挂。",
+              "cg": "/assets/story/cg/cg_ep036.jpg"
             },
             {
               "type": "narration",
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "苏清婉穿一件剪裁利落的驼色羊绒大衣，长发松松挽起，手里竟提着一只极讲究的保温食盒——隔着盖子仿佛还能闻见城南老巷清晨刚出锅的猪油葱花阳春面香气。"
+              "text": "苏清婉穿一件剪裁利落的驼色羊绒大衣，长发松松挽起，手里竟提着一只极讲究的保温食盒——隔着盖子仿佛还能闻见城南老巷清晨刚出锅的猪油葱花阳春面香气。",
+              "cg": "/assets/story/cg/cg_ep036.jpg"
             },
             {
               "type": "dialogue",
@@ -28333,7 +28432,8 @@
               "activeSide": "right",
               "innerThought": "平时开几十亿并购会都不曾慌乱，可真看着飞机停在跑道上要载他去京城，心里还是空了一小块……别说太煽情的话，替他把海城后方守得滴水不漏，就是我最好的情书。",
               "text": "就知道你熬了一夜没吃早饭。城南巷口老摊今早第一锅热阳春面，顺路让司机去拎的，上飞机趁热吃。盛世和海城港有我在，绝不会让你北上时分半分心——京城要是缺百亿级机构子弹，发个定位，我连夜飞过去。",
-              "expression": "smile"
+              "expression": "smile",
+              "cg": "/assets/story/cg/cg_ep036.jpg"
             },
             {
               "type": "dialogue",

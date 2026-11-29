@@ -184,7 +184,7 @@ scripts/demo/             试玩版录制与打包
 - **记得你的选择**：`state.stories.chosen` 是读过章节里选过的所有选项 id。节点可写 `ifChosen: [optionId…]`（任一选过才出现）或 `unlessChosen`；回扣台词放在后续章节，不改主线走向。脚本：`scripts/content/story_callbacks.py`（10 组，幂等）。与红颜相关的选择还会写进她的长期记忆（`npc_memories`），私聊时能提起。
 - **亲自上场**：节点 `{ type: 'minigame', id, game: 'race'|'live'|'stock', title, text, rewardPoints, affectionHeroine?, winNodes, loseNodes }`。玩家可以「亲自上场」（以剧情模式打开对应小玩法：不花钱、不发钱）或「交给天枢推演」；赢/输/跳过都接回主线，第一次赢下给一次 `rewardPoints`。服务端 `storyBeatFor()` 校验节点存在且该章已可读。脚本：`scripts/content/story_beats.py`（第 11/16/23 幕）。新增剧情演出时，小玩法的 start 接口要支持 `body.story`，结算里走 `settleStoryBeat()`。
 - **画面**：纯旁白时人物后退变暗、背景缓慢推移；换场景有一声轻柔的过场音；音乐按场景自动切换（红颜说话 → 暧昧，天枢/冲击 → 紧张，其余 → 舒缓，节点可用 `mood` 强制）。
-- **CG 与表情**：节点 `cg` 显示整幅插画（`assets/story/cg/`，1024×1536，人物隐藏）；节点 `expression` 把说话人的基础立绘换成 `<id>_<expression>.png`（目前只有苏清婉 smile/cold/moved，可用表情写在 `VisualNovelTheater.tsx` 的 `EXPRESSIONS`）。都用 `scripts/assets/gen_image_ref.py` 以现有立绘作参考图生成，表情图与原图逐像素对齐。打标脚本：`scripts/content/story_visuals.py`。
+- **CG 与表情**：节点 `cg` 显示整幅插画（`assets/story/cg/cg_ep0XX.jpg`，1024×1536，人物隐藏），每章一张关键时刻 CG，计划写在 `scripts/content/cg_plans.json`（episode / characters / outfits / scene / anchors=台词开头），`python3 scripts/assets/gen_story_cgs.py [ep_0XX]` 以立绘作参考图生成（已存在的跳过），再跑 `scripts/content/story_visuals.py` 按 anchors 打标。节点 `expression` 把说话人的基础立绘换成 `<id>_<expression>.png`：主角、五位红颜、陈默、白梦瑶用 smile/cold/moved，赵天宇用 smug/angry/panic（清单在 `VisualNovelTheater.tsx` 的 `EXPRESSIONS`；礼服/居家等换装立绘不换表情）。表情图用 `scripts/assets/gen_expressions.py` 生成并与原图逐像素对齐；打标用 `scripts/content/tag_expressions.py --apply PLAN.json`（只标情绪明确的台词，约三到四成，中性台词保持基础立绘）。
 - **前情提要**：距上次读完一幕超过 12 小时再开下一幕，开场卡附上上一幕的结尾提要（`state.stories.lastCompletedAt`）。
 - 自测：`node scripts/qa/story_beats.test.mjs`（剧情演出门槛、不花钱、首胜奖励一次、取向/回扣数据完整）。
 
