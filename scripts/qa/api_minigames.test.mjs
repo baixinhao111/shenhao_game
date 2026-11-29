@@ -69,9 +69,9 @@ console.log('== jade');
 {
   const c0 = await cash(u);
   let r = await u.api('/mg/jade/start', { tier: 2 });
-  ok(r.ok && r.session.cells.length === 600, 'jade start');
+  ok(r.ok && r.session.cells === '?'.repeat(600) && r.session.grade === null, 'jade start hides the stone (layout and grade)');
   ok((await cash(u)) === c0 - 300000 * K, 'jade cost deducted');
-  const id = r.session.id; const cells = r.session.cells;
+  const id = r.session.id;
   ok(r.offers.length === 3 && r.offers.every((o) => o.offer > 0), 'initial offers');
   let mask = '0'.repeat(600);
   r = await u.api('/mg/jade/appraise', { id, mask: '01' });
@@ -80,6 +80,7 @@ console.log('== jade');
   mask = Array.from({ length: 600 }, (_, i) => (Math.floor(i / 30) >= 8 && Math.floor(i / 30) < 12 ? '1' : '0')).join('');
   r = await u.api('/mg/jade/appraise', { id, mask });
   ok(r.ok && r.revealed === 20, 'appraise revealed% = ' + r.revealed);
+  ok(r.ok && [...r.cells].every((c, i) => (mask[i] === '1' ? c !== '?' : c === '?')), 'appraise reveals exactly the scratched cells');
   // un-reveal attempt must not lower revealed
   r = await u.api('/mg/jade/appraise', { id, mask: '0'.repeat(600) });
   ok(r.ok && r.revealed === 20, 'mask is monotonic');
@@ -93,6 +94,8 @@ console.log('== jade');
   const c1 = await cash(u);
   r = await u.api('/mg/jade/sell', { id, mask: full, buyer: best.id });
   ok(r.ok && r.result.payout === best.offer, 'sold at quoted offer');
+  const cells = r.result.cells || '';
+  ok(cells.length === 600 && !cells.includes('?'), 'full stone shown after the sale');
   ok((await cash(u)) === c1 + best.offer, 'payout credited');
   console.log('   grade', r.result.grade, 'payout', r.result.payout, 'true', r.result.trueValue, 'jade cells', [...cells].filter((c) => c === 'j').length);
   r = await u.api('/mg/jade/sell', { id, mask: full, buyer: 'zhou' });
@@ -104,8 +107,9 @@ console.log('== jade');
   ok(r2.ok, 'second start');
   const c3 = await cash(u);
   ok(c3 > c2 - 50000, 'abandoned stone auto-sold (cash ' + (c3 - c2) + ')');
+  const peek = await u.api('/mg/jade/appraise', { id: r2.session.id, mask: full });
   r = await u.api('/mg/jade/collect', { id: r2.session.id, mask: full });
-  ok(r2.session.grade === 'imperial' ? r.ok || /展柜/.test(r.error) : !r.ok, 'collect only for imperial: ' + (r.error || 'ok'));
+  ok(peek.grade === 'imperial' ? r.ok || /展柜/.test(r.error) : !r.ok, 'collect only for imperial: ' + (r.error || 'ok'));
 }
 
 // ---------- stocks ----------
@@ -115,32 +119,42 @@ console.log('== stocks');
   const s = q.quotes[0];
   const c0 = await cash(u);
   let r = await u.api('/mg/stock/open', { stockId: s.id, direction: 'long', amount: 300000 * K });
-  ok(r.ok && r.session.path.length === 41, 'stock open');
+  ok(r.ok && r.session.path.length === 1 && r.session.totalTicks === 40, 'stock open reveals only the opening price' + (r.ok ? '' : ' (' + r.error + ')'));
+  ok(r.ok && r.session.newsAt === undefined && r.session.newsText === undefined, 'news point is not sent at open');
   const id = r.session.id;
+  r = await u.api('/mg/stock/poll', { id });
+  ok(r.ok && r.path.length === r.tick + 1 && r.tick <= 1, 'poll reveals only elapsed ticks');
   r = await u.api('/mg/stock/close', { id, tick: 40 });
   ok(r.ok && r.result.tick <= 2, 'cannot close in the future (tick ' + r.result?.tick + ')');
-  ok((await cash(u)) === c0 - 300000 * K + r.result.payout, 'stock payout consistent');
+  ok((await cash(u)) === c0 - 300000 * K + r.result.payout, 'stock payout consistent (fee ' + r.result?.fee + ')');
   r = await u.api('/mg/stock/open', { stockId: s.id, direction: 'short', amount: 100000 * K });
+  const id2 = r.session.id;
   await sleep(3200);
-  r = await u.api('/mg/stock/close', { id: r.session.id, tick: 4 });
-  ok(r.ok && r.result.tick === 4, 'close at elapsed tick');
+  r = await u.api('/mg/stock/close', { id: id2, tick: 1 });
+  ok(r.ok && r.result.tick >= 4, 'close ignores a backdated tick and settles at the server tick (' + r.result?.tick + ')');
 }
 
 // ---------- race ----------
 console.log('== race');
 {
   let r = await u.api('/mg/race/start', { stake: 100000 * K });
-  ok(r.ok && r.session.segments.length === 4, 'race start');
+  ok(r.ok && r.session.segments.length === 4 && r.session.segments.every((g) => g.center > 0), 'race start (server picks zone centers)');
   let f = await u.api('/mg/race/finish', { id: r.session.id, hits: [1, 1, 1, 1] });
-  ok(f.ok && f.result.win === false && f.result.accs.every((a) => a === 0), 'instant finish counts as zero');
+  ok(f.ok && f.result.win === false && f.result.accs.every((a) => a === 0), 'self-reported accuracy is ignored');
+  // a perfect tap = the moment the needle first sweeps through the zone center: center / speed seconds
+  const perfectTaps = (sess) => sess.segments.map((g) => Math.max(130, Math.round((g.center / g.speed) * 1000)));
+  r = await u.api('/mg/race/start', { stake: 100000 * K });
+  f = await u.api('/mg/race/finish', { id: r.session.id, taps: perfectTaps(r.session) });
+  ok(f.ok && f.result.accs.every((a) => a === 0), 'taps claiming more time than has passed score zero');
+  r = await u.api('/mg/race/start', { stake: 100000 * K });
+  await sleep(8200);
+  f = await u.api('/mg/race/finish', { id: r.session.id, taps: perfectTaps(r.session) });
+  ok(f.ok && f.result.accs.every((a) => a >= 0.95), 'server judges real taps (' + f.result?.accs + ')');
+  ok(f.ok && (f.result.payout === 0 || f.result.payout === 185000 * K), 'perfect run pays 0 or 1.85x (road luck): ' + f.result?.payout);
   r = await u.api('/mg/race/start', { stake: 100000 * K });
   await sleep(4200);
-  f = await u.api('/mg/race/finish', { id: r.session.id, hits: [1, 1, 1, 1] });
-  ok(f.ok && f.result.win && f.result.perfect && f.result.payout === 280000 * K, 'perfect run pays 2.8x');
-  r = await u.api('/mg/race/start', { stake: 100000 * K });
-  await sleep(4200);
-  f = await u.api('/mg/race/finish', { id: r.session.id, hits: [5, -2, 'x', 0.5] });
-  ok(f.ok && f.result.accs.join(',') === '1,0,0,0.5', 'hits clamped: ' + f.result.accs);
+  f = await u.api('/mg/race/finish', { id: r.session.id, taps: [5, 99999, 'x', null] });
+  ok(f.ok && f.result.accs.every((a) => a === 0), 'out-of-range taps score zero: ' + f.result?.accs);
 }
 
 // ---------- angel ----------
@@ -150,15 +164,14 @@ console.log('== angel');
   ok(r.ok && r.session.pitches.length === 3 && r.session.pitches.every((p) => p.fact === null), 'angel start hides facts');
   const id = r.session.id;
   r = await u.api('/mg/angel/ask', { id, index: 0 });
-  ok(r.ok && r.pitch.fact && r.questions === 1, 'ask reveals fact');
+  ok(r.ok && r.pitch.fact && r.questions === 0, 'ask reveals fact');
   r = await u.api('/mg/angel/ask', { id, index: 0 });
   ok(!r.ok, 'cannot ask same twice');
   r = await u.api('/mg/angel/ask', { id, index: 1 });
-  r = await u.api('/mg/angel/ask', { id, index: 2 });
-  ok(!r.ok && /用完/.test(r.error), 'only two questions');
+  ok(!r.ok && /用完/.test(r.error), 'only one question');
   const p0 = await pts(u);
   r = await u.api('/mg/angel/hint', { id });
-  ok(r.ok && /天枢判定/.test(r.hint) && (await pts(u)) === p0 - 15, 'hint costs 15 pts');
+  ok(r.ok && /天枢判定/.test(r.hint) && /水分/.test(r.hint) && (await pts(u)) === p0 - 15, 'hint costs 15 pts and only names the fake');
   const c0 = await cash(u);
   r = await u.api('/mg/angel/invest', { id, index: 1, amount: 500000 * K });
   ok(r.ok && (await cash(u)) === c0 - 500000 * K + r.result.payout, 'invest payout consistent (' + r.result.type + ' x' + r.result.mult + ')');

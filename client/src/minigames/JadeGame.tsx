@@ -50,8 +50,11 @@ interface JadeSession {
   id: string;
   tier: number;
   cost: number;
+  /** only what is under scratched skin ('?' = still hidden); the server fills it in as you scratch */
   cells: string;
-  grade: string;
+  /** null until jade has actually shown */
+  grade: string | null;
+  canCollect?: boolean;
   visionCost: number;
 }
 
@@ -64,7 +67,7 @@ function loadImg(src: string): Promise<HTMLImageElement> {
   });
 }
 
-function drawInterior(canvas: HTMLCanvasElement, cells: string, grade: string, tex: Record<string, HTMLImageElement>) {
+function drawInterior(canvas: HTMLCanvasElement, cells: string, grade: string | null, tex: Record<string, HTMLImageElement>) {
   const dpr = canvas.width / CW;
   const ctx = canvas.getContext('2d')!;
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -96,7 +99,7 @@ function drawInterior(canvas: HTMLCanvasElement, cells: string, grade: string, t
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.globalAlpha = 1;
   };
-  layer('j', tex[grade] || tex.waxy, 1);
+  layer('j', (grade && tex[grade]) || tex.waxy, 1);
   layer('s', tex.stain, 0.9);
 
   // cracks: one polyline per crack, through the centre of each row's run of crack cells
@@ -181,6 +184,8 @@ export const JadeGame: React.FC = () => {
   const stakeScale = useStakeScale();
   const [phase, setPhase] = useState<'pick' | 'scratch' | 'done'>('pick');
   const [session, setSession] = useState<JadeSession | null>(null);
+  const sessionRef = useRef<JadeSession | null>(null);
+  sessionRef.current = session;
   const [offers, setOffers] = useState<Offer[]>([]);
   const [prevOffers, setPrevOffers] = useState<Record<string, number>>({});
   const [verdict, setVerdict] = useState<{ label: string; tone: string }>({ label: '原石未开', tone: 'neutral' });
@@ -220,12 +225,21 @@ export const JadeGame: React.FC = () => {
     };
   }, []);
 
+  const sessionId = session?.id;
   const paint = useCallback(() => {
     const tex = texRef.current;
-    if (!tex || !session || !interiorRef.current || !skinRef.current) return;
-    drawInterior(interiorRef.current, session.cells, session.grade, tex);
+    const cur = sessionRef.current;
+    if (!tex || !cur || !interiorRef.current || !skinRef.current) return;
+    drawInterior(interiorRef.current, cur.cells, cur.grade, tex);
     drawSkin(skinRef.current, tex.skin);
-  }, [session]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [sessionId]);
+
+  // newly revealed cells arrive with each appraisal: repaint only the interior under the skin
+  useEffect(() => {
+    const tex = texRef.current;
+    if (tex && session && interiorRef.current) drawInterior(interiorRef.current, session.cells, session.grade, tex);
+  }, [session?.cells, session?.grade]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (phase !== 'scratch' || !session) return;
@@ -236,12 +250,16 @@ export const JadeGame: React.FC = () => {
       }
     }, 50);
     return () => clearInterval(id);
-  }, [phase, session, paint]);
+  }, [phase, sessionId, paint]);
 
   const maskString = () => Array.from(maskRef.current, (v) => (v ? '1' : '0')).join('');
 
   const applyQuote = useCallback(
-    (res: { offers: Offer[]; verdict: { label: string; tone: string }; revealed?: number }) => {
+    (res: { offers: Offer[]; verdict: { label: string; tone: string }; revealed?: number; cells?: string; grade?: string | null; canCollect?: boolean }) => {
+      // what the server has revealed under the scratched skin: redraw the interior with it
+      if (typeof res.cells === 'string') {
+        setSession((cur) => (cur ? { ...cur, cells: res.cells!, grade: res.grade ?? cur.grade, canCollect: res.canCollect } : cur));
+      }
       setPrevOffers(Object.fromEntries(offersRef.current.map((o) => [o.id, o.offer])));
       offersRef.current = res.offers;
       setOffers(res.offers);
@@ -410,6 +428,8 @@ export const JadeGame: React.FC = () => {
     }
     const r = res.result;
     setResult(r);
+    // reveal the whole stone now that the deal is done
+    if (typeof r.cells === 'string') setSession((cur) => (cur ? { ...cur, cells: r.cells, grade: r.grade } : cur));
     setPhase('done');
     const el = buyerRefs.current[r.buyer.id];
     const rect = el?.getBoundingClientRect();
@@ -430,19 +450,8 @@ export const JadeGame: React.FC = () => {
   };
 
   const topOffer = useMemo(() => offers.reduce((a, b) => (b.offer > (a?.offer ?? 0) ? b : a), offers[0]), [offers]);
-  const jadeExposed = useMemo(() => {
-    if (!session) return 0;
-    let total = 0;
-    let seen = 0;
-    for (let i = 0; i < N; i++) {
-      if (session.cells[i] !== 'j') continue;
-      total++;
-      if (maskRef.current[i]) seen++;
-    }
-    return total ? seen / total : 0;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [session, revealed]);
-  const canCollect = session?.grade === 'imperial' && jadeExposed >= 0.5;
+  // the server decides (it alone knows how much jade the stone holds)
+  const canCollect = Boolean(session?.canCollect);
   const line = (LINES[revealed === 0 ? 'start' : verdict.tone] || LINES.neutral)[lineIdx % 2] || LINES.start[0];
 
   return (
@@ -567,7 +576,7 @@ export const JadeGame: React.FC = () => {
                       : 'bg-black/50 text-[#B3B6C2] border border-white/15'
                 }`}
               >
-                {phase === 'done' ? `开出：${result?.gradeName || GRADE_NAME[session.grade]}` : verdict.label}
+                {phase === 'done' ? `开出：${result?.gradeName || GRADE_NAME[session.grade || '']}` : verdict.label}
               </span>
               <span className="font-num text-[12px] text-[#B3B6C2]">已擦开 {phase === 'done' ? 100 : revealed}%</span>
             </div>

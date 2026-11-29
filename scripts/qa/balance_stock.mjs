@@ -55,7 +55,8 @@ function simOne({ leverage, insightLevel, strategy }) {
       }
     }
   }
-  return { ret: val(exitTick) / STAKE, liq };
+  // 1% commission on notional, charged at close (STOCK_FEE_RATE in server/src/minigames.ts)
+  return { ret: Math.max(0, val(exitTick) - STAKE * leverage * 0.01) / STAKE, liq };
 }
 
 for (const lev of [2, 3, 5]) {

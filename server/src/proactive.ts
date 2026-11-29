@@ -43,12 +43,24 @@ function getUnlockedHeroineIds(userId: number): string[] {
   return rows.map((r) => r.heroine_id);
 }
 
+/** a heroine who messaged within this window steps aside for the next one in line */
+const PROACTIVE_ROTATE_MS = 2 * 60 * 60 * 1000;
+
+/**
+ * Who reaches out: the most relevant unlocked heroine (preferredOrder) who hasn't messaged recently;
+ * if everyone has, whoever has been quiet the longest. Before this, the first unlocked one in the list
+ * (almost always 苏清婉) answered every event and the others rarely spoke up.
+ */
 function pickFirstUnlocked(userId: number, preferredOrder: string[]): string | null {
-  const unlocked = new Set(getUnlockedHeroineIds(userId));
-  for (const id of preferredOrder) {
-    if (unlocked.has(id)) return id;
-  }
-  return unlocked.size > 0 ? [...unlocked][0] : null;
+  const unlocked = getUnlockedHeroineIds(userId);
+  if (!unlocked.length) return null;
+  const order = [...preferredOrder.filter((id) => unlocked.includes(id)), ...unlocked.filter((id) => !preferredOrder.includes(id))];
+  const cdMap = parseKv<Record<string, number>>(userId, KV_PROACTIVE_CD, {});
+  const last = (id: string) => Number(cdMap[`__h_${id}`] || 0);
+  const now = Date.now();
+  const fresh = order.find((id) => now - last(id) > PROACTIVE_ROTATE_MS);
+  if (fresh) return fresh;
+  return order.reduce((a, b) => (last(b) < last(a) ? b : a), order[0]);
 }
 
 export function pushHeroineProactiveMessage(

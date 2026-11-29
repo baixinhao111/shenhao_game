@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import compression from 'compression';
 import cors from 'cors';
 import express from 'express';
 import { config } from './config.js';
@@ -27,6 +28,8 @@ async function main() {
 
   const app = express();
   app.use(cors());
+  // gzip JSON and the built client: /state carries the whole story script (~0.75MB raw → ~0.2MB)
+  app.use(compression({ threshold: 1024 }));
   app.use(express.json({ limit: '1mb' }));
 
   app.get('/api/health', (_req, res) => {

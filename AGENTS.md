@@ -10,6 +10,7 @@
 - **可读性下限**：正文 ≥ 12px、辅助 ≥ 10px，次要文字不暗于 `#8C90A0`；跨 Tab 跳进地图用 `openSpot`/`openHome`，返回走 `mapBack()`（DEV_GUIDE §5.8）。
 - **经济只走 `server/src/economy.ts`**（`spend*OrThrow` / `grant`），购买只走 `server/src/purchases.ts`。不要手写 `UPDATE player_state SET cash`。
 - **小玩法** = `server/src/minigames.ts` 会话（start → act → finish），先扣钱的必须 `ledgerOpen` 记账；前端用 `client/src/minigames/Stage.tsx` 外壳并在 `MinigameHost.tsx` 注册。期望回报 0.9–1.1×，用 `scripts/qa/balance_*.mjs` 模拟验证。
+- **小玩法防作弊**：结果相关的隐藏信息只在玩家看到时下发；结算按服务端时钟；命中率等由服务端根据原始输入计算，客户端不能自报；按「脚本帧级完美」算期望，上限约 1.2×（DEV_GUIDE §7.2）。
 - **UI 视觉「海城夜金」**：颜色/组件类只用 `client/src/design.css` 里的；入口、资源、奖励用彩绘 `<GameIcon>`，lucide 只用于返回/关闭等微控件；冰蓝只给天枢，玫瑰色只给红颜。
 - **少用框**：图出血渐隐、节点连线、发丝线分隔、光台陈列、`route-tab` 文字页签优先；不要把每一项都装进圆角卡片（DEV_GUIDE §5.3.1）。
 - **地图两层**：大地图点区域 → 区域小地图（`views/map/DistrictMap.tsx`），地点写在 `haicheng.json` 的 `spots`（玩法/约会/闲逛/商行/物业/产业/打卡）。新资产要放进某个 `showroom` 的 `stock`，新物业/产业要有地图点；改完跑 `node scripts/qa/check_content.mjs`（DEV_GUIDE §9.1）。

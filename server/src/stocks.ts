@@ -368,7 +368,7 @@ export function getOrCreateUserStockTip(userId: number): UserStockTip {
 }
 
 export function getStockTipAccuracy(insightLevel: number): number {
-  return Math.min(0.82, 0.64 + Math.max(0, insightLevel) * 0.036);
+  return Math.min(0.72, 0.6 + Math.max(0, insightLevel) * 0.025);
 }
 
 /** Build the complete live market board payload for GET /minigame/stocks (and after scan/close). */

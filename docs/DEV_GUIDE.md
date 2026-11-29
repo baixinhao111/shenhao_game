@@ -250,12 +250,17 @@ POST /api/mg/<game>/finish  结算：closeSession()（自动销账）→ grant()
 
 | 玩法 | 区域 coreMinigame | 关键机制 | 平衡目标 |
 |---|---|---|---|
-| 赌石 jade | jade_gambling | 擦石掩码（30×20 格）→ 三买家实时报价；色皮诱饵、裂纹压价；天枢透视热力图；帝王绿可收藏（补齐鬼市三件套） | 全擦开期望 ≈1.0×，过早出手略亏（`JADE_SCALE` 按档位） |
-| 股市 stock | stock_market | 3× 杠杆、40 tick×0.75s 价格路径、突发新闻冲击、爆仓线 | 天枢内参准确率 72%+洞察 |
-| 竞速 race | street_race | 4 段计时指针，马力决定判定区宽度 | 全完美 ×2.8，胜 ×2.2 |
-| 打榜 live | livestream_pk | 30s 拔河；双倍时刻（嘉年华×2）、反偷塔（绝杀×1.6）；预算用不完退回 | 会用时机 ≈99% 胜，开局梭哈 ≈43% |
-| 天使 angel | angel_invest | 3 份 BP，2 次追问揭示真相，天枢判定 | 注水 0.2–0.5×，稳健 1.5–2.3×，潜力 3.5–6.5× |
+| 赌石 jade | jade_gambling | 擦石掩码（30×20 格）→ 三买家实时报价；色皮诱饵、裂纹压价；天枢透视热力图；帝王绿可收藏（补齐鬼市三件套）。**石头内部只按已擦开的格子下发**（`jadeVisible`），成交后才给整块 | 全擦开期望 ≈1.0×，过早出手略亏（`balance_jade.mjs`） |
+| 股市 stock | stock_market | 实时行情（`stocks.ts`，6 只股每 2s 跳动）+ 天枢内参（45s 轮换，可花积分定向研判）；2/3/5× 杠杆、40 tick×0.75s、突发新闻、爆仓线、名义本金 1% 手续费；**价格逐跳下发**（`/mg/stock/poll`），平仓按服务端时钟结算 | 盲买 ≈0.96–0.98×，跟内参 + 异动预警最高 ≈1.09×（`balance_stock.mjs`） |
+| 竞速 race | street_race | 4 段计时指针，马力决定判定区宽度；甜区位置由服务端给，客户端只报每段点击时刻（ms），**命中率由服务端算**；双方各有一份隐藏「路况运气」 | 平均 ≈0.8×、好手 ≈0.95×、高手 ≈1.1×、帧级完美 ≈1.2×；胜 ×1.65、全完美 ×1.85（`balance_race.mjs`） |
+| 打榜 live | livestream_pk | 30s 拔河；双倍时刻（嘉年华×2）、反偷塔（绝杀×1.6）；预算用不完退回 | 是花钱换好感的玩法，不产出现金；会用时机 ≈99% 胜，开局梭哈 ≈43% |
+| 天使 angel | angel_invest | 3 份 BP（`content/angel_pitches.json`）：必有一家注水、一家稳健，第三家 30% 是潜力股；**只能追问 1 次**；天枢判定只点出注水那家 | 盲投 ≈0.75×、追问 ≈1.02×、追问+判定 ≈1.10×（`balance_angel.mjs`） |
 | 公海 cruise | cruise_event | 21 点，天枢透视暗牌，每日 5 手，勋章兑换 | 筹码 30 万/手 |
+
+**防作弊三原则**（这三条都踩过坑）：
+1. 结果相关的隐藏信息（未来价格、石头内部、底牌类型）只在玩家「看到」时下发，别为了动画方便整段发给客户端。
+2. 结算时刻以服务端时钟为准，客户端报的 tick / 时间只作参考或校验，绝不能用来回溯到更好的那一刻。
+3. 技巧判定（命中率、准度）由服务端根据原始输入（点击时刻）计算，客户端不能自报分数；并且按「脚本帧级完美」算一遍期望，保证上限不超过约 1.2×。
 
 ### 7.3 新增一个小玩法（检查清单）
 
@@ -299,6 +304,11 @@ POST /api/mg/<game>/finish  结算：closeSession()（自动销账）→ grant()
 
 - **主线**：`content/stories/stories.json`，卷对象可带 `"cover"`（卷封面）。节点类型见 `useGameStore.ts` 的 `VNNode`。剧情选项奖励走 `reward` 字段，由服务端结算。
 - **区域**：`content/maps/haicheng.json`（坐标 x/y 为大地图百分比、`unlockTier`、`bg`、`interactions` 赴约/闲逛、`localMap` 小地图插画、`spots` 小地图地点，见 §9.1）。
+- **天使项目**：`content/angel_pitches.json`（project / pitch / claims / facts.gem|solid|hype），少于 3 条时回退到代码内置池。
+- **顶奢私宴**：`content/luxury_theaters.json`，按 `assetIds` 中任一资产解锁，每天每场结算一次奖励（`server/src/luxury.ts`）。
+- **排面加成**（`luxury.ts`）：座驾马力 / 游艇海岛公务机 / 名表字画 / 佩戴称号，会给约会加开场台词与好感积分、给谈判降底价（上限 6%）和加耐心。目前按资产 id 写在代码里，新增顶奢资产时记得同步。
+- **红颜主动私信**（`server/src/proactive.ts`）：股票大赚、赌石见绿、打榜获胜、谈判成交、收购产业、买顶奢、主线里程碑时由相关红颜发微信。人选＝最相关且 2 小时内没发过的那位（都发过则轮到最久没发的），同一人 3 分钟内不连发，未读数进 `heroines[].unreadCount`。
+- **剧情设定**：长线人物与时间线见 `docs/STORY_BIBLE.md`，改剧本前先读。
 - **红颜**：`content/heroines/heroines.json` + 立绘 + 首页戳一戳兜底台词（`HomeView.tsx` 的 `LOCAL_POKE_FALLBACKS`）+ 谈判助攻（§8）+ 剧情页 `HEROINE_CARD_BG`（`HeroinesView.tsx`）。
 - **资产/套装**：`content/assets_catalog.json`。注意每个资产都要有获取途径（商店、剧情 `unlockAsset`、赌石收藏、活动兑换），否则套装永远集不齐。
 - 改完内容：GM 后台「热重载剧本配置」即可，无需重启。
@@ -353,6 +363,9 @@ npm start                  # 启动后另开终端：
 node scripts/qa/api_minigames.test.mjs          # 小玩法+谈判接口测试（约 1 分钟，含 26s PK 等待）
 node scripts/qa/balance_jade.mjs                # 赌石期望回报（需先 build server）
 node scripts/qa/balance_live.mjs                # 打榜各打法胜率
+node scripts/qa/balance_stock.mjs               # 股市各策略期望（含杠杆、内参、预警、手续费；需先 build server）
+node scripts/qa/balance_race.mjs                # 竞速按技术水平的期望（RACE="胜,完美,运气权重,技术权重" 可试参数）
+node scripts/qa/balance_angel.mjs               # 天使投资各策略期望（精确枚举）
 node scripts/qa/balance_progress.mjs --suggest  # 身价成长曲线 + 每幕门槛建议（改经济/剧情奖励/门槛后必跑）
 node scripts/qa/scenes.playwright.cjs out_dir jade,stock,race,angel,cruise,deal,live   # 浏览器实玩并截图
 node scripts/qa/map_assets.playwright.cjs out_dir   # 各区小地图、地点抽屉、产业三页、私宅与「返回产业」截图
@@ -366,7 +379,9 @@ node scripts/qa/check_content.mjs                   # 小地图地点引用、�
 
 ## 13. 已知事项 / 待办
 
-- 股票价格路径整段下发给客户端（为了流畅渲染），懂开发者工具的玩家可以提前看到；如需防作弊改为分段下发。赌石石头内部布局同理。
+- 股票（逐跳下发）、赌石（按擦开下发）、竞速（服务端判定）、天使（信息量收紧）已在 2026-11 修掉「能直接刷钱」的漏洞（§7.2 防作弊三原则）。21 点、打榜仍信任客户端的点击时间序列，但都不产出净现金，影响有限。
+- 服务端开了 gzip（`compression`），`/state` 约 1.3MB → 0.4MB。剧本还会继续变长，下一步可以按卷懒加载。
+- 页面渲染出错时 `App.tsx` 的错误边界只对「新版本把旧分包换掉」显示「资源已更新」，其他错误会显示错误信息并打到控制台。
 - 会话在内存中，只能单进程运行（§4.7）。
 - demo 版缺新玩法 mock（§10），也没有小地图打卡 `/map/visit`。
 - 早期资产里有真实品牌名与车标（保时捷/法拉利/布加迪/湾流，911 图上有车标），与 §6.2「不用真实品牌」冲突，需要改名并重出图。

@@ -64,7 +64,12 @@ interface StockSession {
   leverage: number;
   tickMs: number;
   preHistory?: number[];
+  /** prices revealed so far (the server streams one tick at a time through /mg/stock/poll) */
   path: number[];
+  totalTicks: number;
+  /** commission charged at close */
+  fee?: number;
+  /** -1 until the breaking news has actually happened */
   newsAt: number;
   newsText?: string;
   alertCost?: number;
@@ -190,18 +195,28 @@ export const StockGame: React.FC = () => {
   const valueAt = (s: StockSession, t: number) => {
     const d = s.direction === 'long' ? 1 : -1;
     const cap = s.stake * (1 + s.leverage);
-    return Math.min(cap, Math.max(0, s.stake * (1 + s.leverage * d * (s.path[t] / s.path[0] - 1))));
+    const p = s.path[Math.min(t, s.path.length - 1)];
+    return Math.min(cap, Math.max(0, s.stake * (1 + s.leverage * d * (p / s.path[0] - 1))));
   };
 
   const close = async (t: number) => {
     if (!session || closingRef.current) return;
     closingRef.current = true;
+    // the server settles at its own clock; tick is informational only
     const res = await call<any>('/mg/stock/close', { id: session.id, tick: t });
     if (!res) {
       closingRef.current = false;
       return;
     }
     setResult(res.result);
+    // the settled tick can be one ahead of what we had drawn: make sure that price exists in the chart
+    setSession((cur) => {
+      if (!cur) return cur;
+      const path = [...cur.path];
+      if (path.length <= res.result.tick) path[res.result.tick] = res.result.price;
+      for (let i = 0; i < path.length; i++) if (path[i] === undefined) path[i] = res.result.price;
+      return { ...cur, path };
+    });
     setTick(res.result.tick);
     if (res.market) applyMarket(res.market);
     const rect = pnlRef.current?.getBoundingClientRect();
@@ -209,24 +224,43 @@ export const StockGame: React.FC = () => {
     else playLose();
   };
 
-  // Live K-line ticker during an open trade
+  // Live K-line: the server reveals one tick at a time (the future path never reaches the client)
+  const sessionId = session?.id;
+  const tickMs = session?.tickMs || 750;
   useEffect(() => {
-    if (!session || result) return;
-    const id = setInterval(() => {
-      setTick((t) => {
-        const next = Math.min(session.path.length - 1, t + 1);
-        playTick();
-        if (next === session.newsAt) playSystemPing();
-        return next;
-      });
-    }, session.tickMs);
-    return () => clearInterval(id);
-  }, [session, result]);
+    if (!sessionId || result) return;
+    let alive = true;
+    const pull = async () => {
+      try {
+        const r = await apiRequest<any>('/mg/stock/poll', { body: { id: sessionId } });
+        if (!alive || closingRef.current) return;
+        setSession((cur) => {
+          if (!cur || cur.id !== sessionId || r.path.length <= cur.path.length) return cur;
+          return { ...cur, path: r.path, ...(r.news ? { newsAt: r.news.at, newsText: r.news.text } : {}) };
+        });
+        setTick((t) => {
+          const next = r.tick;
+          if (next > t) {
+            playTick();
+            if (r.news && next >= r.news.at && t < r.news.at) playSystemPing();
+          }
+          return Math.max(t, next);
+        });
+      } catch {
+        /* session already settled (e.g. closed elsewhere) */
+      }
+    };
+    const id = setInterval(pull, tickMs);
+    return () => {
+      alive = false;
+      clearInterval(id);
+    };
+  }, [sessionId, tickMs, result]);
 
   // Auto close at closing bell or liquidation
   useEffect(() => {
     if (!session || result || closingRef.current) return;
-    if (tick >= session.path.length - 1 || valueAt(session, tick) <= session.stake * 0.2) void close(tick);
+    if (tick >= session.totalTicks || valueAt(session, tick) <= session.stake * 0.2) void close(tick);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [tick, session, result]);
 
@@ -259,7 +293,7 @@ export const StockGame: React.FC = () => {
     setResult(null);
     setAlertInfo(null);
     setTick(0);
-    setSession(res.session);
+    setSession({ ...res.session, newsAt: -1 });
   };
 
   // Build seamless K-line geometry: 6 dimmed pre-entry context candles + live post-entry candles
@@ -269,7 +303,7 @@ export const StockGame: React.FC = () => {
     // Ensure pre-history smoothly meets path[0]
     const pre = rawPre.length >= 2 ? [...rawPre.slice(0, -1), session.path[0]] : [session.path[0]];
     const preSteps = Math.max(0, pre.length - 1);
-    const totalSlots = preSteps + session.path.length;
+    const totalSlots = preSteps + session.totalTicks + 1;
     const seen = [...pre, ...session.path.slice(1, tick + 1)];
     const minSeen = Math.min(...seen);
     const maxSeen = Math.max(...seen);
@@ -289,13 +323,14 @@ export const StockGame: React.FC = () => {
   const value = session ? valueAt(session, tick) : 0;
   const pnl = session ? value - session.stake : 0;
   const pnlPct = session ? (pnl / session.stake) * 100 : 0;
-  const shock = session ? session.path[session.newsAt] - session.path[session.newsAt - 1] : 0;
+  const newsKnown = Boolean(session && session.newsAt >= 1 && session.path.length > session.newsAt);
+  const shock = session && newsKnown ? session.path[session.newsAt] - session.path[session.newsAt - 1] : 0;
   const newsText = session?.newsText || (shock >= 0 ? '突发：主力资金大单扫货，盘面急拉！' : '突发：盘口大单砸盘，短线跳水！');
 
   const selectedQuote = quotes.find((q) => q.id === pick) || null;
   const isSelectedTipped = Boolean(selectedQuote && tipMeta && tipMeta.stockId === selectedQuote.id);
   const sysPoints = Number(state?.player?.sysPoints || 0);
-  const canAlert = Boolean(session && !result && !alertInfo && tick < session.newsAt);
+  const canAlert = Boolean(session && !result && !alertInfo && !newsKnown);
 
   return (
     <Stage
@@ -401,13 +436,13 @@ export const StockGame: React.FC = () => {
                     <div className="flex items-center gap-1.5">
                       <span className="font-editorial font-black text-[13.5px] text-[#ECE6DA] truncate">{q.name}</span>
                       {isTip && (
-                        <span className="px-1 py-[0.5px] rounded-sm text-[9.5px] font-bold bg-[#052333] border border-[#63E6F2]/55 text-[#9AF4FB] shrink-0">
+                        <span className="px-1 py-[0.5px] rounded-sm text-[10.5px] font-bold bg-[#052333] border border-[#63E6F2]/55 text-[#9AF4FB] shrink-0">
                           内参
                         </span>
                       )}
                       {q.storyTag && (
                         <span
-                          className={`px-1 py-[0.5px] rounded-sm text-[9.5px] font-bold shrink-0 border ${
+                          className={`px-1 py-[0.5px] rounded-sm text-[10.5px] font-bold shrink-0 border ${
                             isBearTag
                               ? 'bg-[#2C0E18]/85 border-[#FF5C7A]/45 text-[#FF8FA6]'
                               : 'bg-[#0C241E]/85 border-[#3FD69A]/45 text-[#7BE0A8]'
@@ -503,7 +538,7 @@ export const StockGame: React.FC = () => {
                     }`}
                   >
                     <span className="font-num text-[11.5px]">{lv.label}</span>
-                    <span className="text-[9px] mt-0.5 opacity-85">{lv.tag}</span>
+                    <span className="text-[10px] mt-0.5 opacity-85">{lv.tag}</span>
                   </button>
                 ))}
               </div>
@@ -536,10 +571,11 @@ export const StockGame: React.FC = () => {
                   {session.direction === 'long' ? '做多' : '做空'} ×{session.leverage}
                 </span>
                 <span className="text-[#8C90A0]"> · 本金 {formatMoney(session.stake)}</span>
+                {session.fee ? <span className="text-[#8C90A0]"> · 手续费 {formatMoney(session.fee)}</span> : null}
               </div>
             </div>
             <div ref={pnlRef} className="text-right">
-              <div className="font-num text-[11px] text-[#8C90A0]">现价 ¥{session.path[tick].toFixed(2)}</div>
+              <div className="font-num text-[11px] text-[#8C90A0]">现价 ¥{session.path[Math.min(tick, session.path.length - 1)].toFixed(2)}</div>
               <motion.div
                 key={Math.round(pnl / 1000)}
                 initial={{ scale: 1.07 }}
@@ -567,7 +603,7 @@ export const StockGame: React.FC = () => {
                 <span className="font-num text-[#B3B6C2]">
                   {result
                     ? `爆仓价 ¥${chart.liqPrice.toFixed(2)}`
-                    : `爆仓 ¥${chart.liqPrice.toFixed(2)} · 剩 ${Math.max(0, Math.ceil(((session.path.length - 1 - tick) * session.tickMs) / 1000))}s`}
+                    : `爆仓 ¥${chart.liqPrice.toFixed(2)} · 剩 ${Math.max(0, Math.ceil(((session.totalTicks - tick) * session.tickMs) / 1000))}s`}
                 </span>
               </div>
 
@@ -721,7 +757,7 @@ export const StockGame: React.FC = () => {
             </div>
 
             <AnimatePresence>
-              {!result && tick >= session.newsAt && tick < session.newsAt + 5 && (
+              {!result && newsKnown && tick >= session.newsAt && tick < session.newsAt + 5 && (
                 <motion.div
                   initial={{ opacity: 0, y: -8 }}
                   animate={{ opacity: 1, y: 0 }}
@@ -737,7 +773,7 @@ export const StockGame: React.FC = () => {
           {!result ? (
             <div className="px-4 pb-4 space-y-2.5">
               <div className="h-1.5 rounded-full bg-white/10 overflow-hidden">
-                <div className="h-full bg-gradient-to-r from-[#9C8660] to-[#EADBB8]" style={{ width: `${(tick / (session.path.length - 1)) * 100}%` }} />
+                <div className="h-full bg-gradient-to-r from-[#9C8660] to-[#EADBB8]" style={{ width: `${(tick / session.totalTicks) * 100}%` }} />
               </div>
               <Speech
                 who="天枢"
@@ -782,7 +818,7 @@ export const StockGame: React.FC = () => {
               win={result.profit >= 0}
               title={result.liquidated ? '爆仓离场' : result.profit >= 0 ? '止盈离场' : '止损离场'}
               amount={result.profit}
-              line={`平仓价 ¥${Number(result.price).toFixed(2)} · 天枢积分 +28 · 内参已刷新`}
+              line={`平仓价 ¥${Number(result.price).toFixed(2)}${result.fee ? ` · 手续费 ${formatMoney(result.fee)}` : ''} · 天枢积分 +28`}
               formatAmount={formatMoney}
               primary={{
                 label: '再开一单',

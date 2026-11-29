@@ -377,6 +377,23 @@ function mergeMask(s: Session, incoming: unknown): string {
   return out;
 }
 
+/**
+ * What the client may see of the stone: only cells under scratched skin ('?' elsewhere), the grade only once
+ * jade has actually shown, and whether the imperial-green collect is allowed. Sending the full layout and grade
+ * at start (as before) let a player know a stone was rock before scratching it.
+ */
+function jadeVisible(s: Session) {
+  const { stone, mask } = s.data as { stone: Stone; mask: string };
+  let cells = '';
+  for (let i = 0; i < JADE_N; i++) cells += mask[i] === '1' ? stone.cells[i] : '?';
+  const n = revealCounts(stone, mask);
+  return {
+    cells,
+    grade: n.j > 0 ? stone.grade : null,
+    canCollect: stone.grade === 'imperial' && n.j >= stone.jadeTotal * 0.5,
+  };
+}
+
 function settleJade(s: Session, mask: string, buyerId: BuyerId) {
   s.data.mask = mask;
   const offers = jadeOffers(s);
@@ -403,6 +420,8 @@ function settleJade(s: Session, mask: string, buyerId: BuyerId) {
     profit: buyer.offer - cost,
     grade: stone.grade,
     gradeName: GRADE_NAME[stone.grade],
+    // the deal is done: show what was really inside
+    cells: stone.cells,
     trueValue: stoneTrueValue(stone, cost),
     unlockedHeroine,
   };
@@ -415,6 +434,9 @@ function settleJade(s: Session, mask: string, buyerId: BuyerId) {
 const STOCK_TICKS = 40;
 const STOCK_TICK_MS = 750;
 const STOCK_STAKES = [100000, 300000, 1000000] as const;
+/** commission on notional (stake × leverage), charged at close: keeps high-leverage + 预警 play near 1.1× */
+export const STOCK_FEE_RATE = 0.01;
+const stockFee = (d: any) => Math.round(d.stake * Number(d.leverage || 3) * STOCK_FEE_RATE);
 
 export { getCurrentStockQuotes };
 
@@ -430,17 +452,34 @@ function liquidationTick(d: any): number {
   return -1;
 }
 
-function settleStock(s: Session, tick: number) {
+/** the tick the market has actually reached for this session (server clock, never the client's word) */
+function stockElapsedTick(s: Session): number {
+  return clamp(Math.floor((Date.now() - s.createdAt) / STOCK_TICK_MS), 0, s.data.path.length - 1);
+}
+
+/** what the client may see right now: prices up to the elapsed tick, and the news only once it has broken */
+function stockReveal(s: Session) {
   const d = s.data;
-  const last = d.path.length - 1;
-  // never settle at a price from the future: clamp to the elapsed tick
-  const elapsedTick = Math.floor((Date.now() - s.createdAt) / STOCK_TICK_MS);
-  const t0 = clamp(Math.floor(Number(tick) || 0), 0, last);
-  let t = Math.min(t0, elapsedTick + 1);
+  const t = stockElapsedTick(s);
+  return {
+    tick: t,
+    path: d.path.slice(0, t + 1),
+    news: t >= d.shockAt ? { at: d.shockAt, text: d.newsText } : null,
+  };
+}
+
+/**
+ * Settles at the server's elapsed tick. The client's tick is ignored on purpose: trusting it let a player
+ * wait for the bell and then "close" at the best tick already seen (retroactive selling at the peak).
+ */
+function settleStock(s: Session, _clientTick?: unknown) {
+  const d = s.data;
+  let t = stockElapsedTick(s);
   const liq = liquidationTick(d);
   const liquidated = liq >= 0 && liq <= t;
   if (liquidated) t = liq;
-  const payout = Math.round(stockValue(d, t));
+  const fee = stockFee(d);
+  const payout = Math.max(0, Math.round(stockValue(d, t) - fee));
   closeSession(s);
   grant(s.userId, payout, 28);
   if (payout > d.stake) incrementAchievementStat(s.userId, 'stockWins', 1);
@@ -456,7 +495,7 @@ function settleStock(s: Session, tick: number) {
   // Feed closing move back into the live market & rotate TianShu insider tip immediately for the next round!
   applySessionFeedbackToMarket(d.stockId, d.path[0], d.path[t]);
   rotateUserStockTip(s.userId, d.stockId);
-  return { tick: t, price: d.path[t], payout, profit: payout - d.stake, liquidated };
+  return { tick: t, price: d.path[t], payout, fee, profit: payout - d.stake, liquidated };
 }
 
 // ======================================================================
@@ -471,22 +510,58 @@ const RACE_SEGMENTS = [
   { name: '氮气冲刺', weight: 1.6 },
 ];
 const RACE_MIN_MS = 4000;
+/** client shows a 900 ms 「准备」 beat before each gauge and gives up after 3.2 s (RaceGame.tsx) */
+const RACE_INTRO_MS = 900;
+const RACE_SEG_TIMEOUT_MS = 3200;
+const RACE_MIN_TAP_MS = 120;
+/** score weights: driving / car / road luck. Tuned with scripts/qa/balance_race.mjs */
+const RACE_W = { perf: 0.38, power: 0.12, luck: 0.5 };
+const RACE_PAYOUT = { win: 1.65, perfect: 1.85 };
 
-function raceScore(accs: number[], power: number): number {
+function raceScore(accs: number[], power: number, luck: number): number {
   const sumW = RACE_SEGMENTS.reduce((a, b) => a + b.weight, 0);
   const perf = RACE_SEGMENTS.reduce((a, seg, i) => a + seg.weight * clamp(accs[i] ?? 0, 0, 1), 0) / sumW;
-  return perf * 0.75 + (clamp(power, 0, 120) / 100) * 0.25;
+  return perf * RACE_W.perf + (clamp(power, 0, 120) / 100) * RACE_W.power + clamp(luck, 0, 1) * RACE_W.luck;
 }
 
-function settleRace(s: Session, hits: unknown) {
+/** same curve as judge() in RaceGame.tsx: 0.75–1 inside the zone, falling off outside */
+function raceJudge(needle: number, center: number, zone: number): number {
+  const half = zone / 2;
+  const dist = Math.abs(needle - center);
+  if (dist <= half) return 0.75 + 0.25 * (1 - dist / half);
+  return Math.max(0, 0.75 - (dist - half) * 3);
+}
+
+/**
+ * Accuracy is computed here from when the player tapped in each segment (ms after the gauge started);
+ * the client never reports its own accuracy. Taps that are impossible in real time score 0.
+ */
+function raceAccuracies(s: Session, taps: unknown): number[] {
   const d = s.data;
-  const tooFast = Date.now() - s.createdAt < RACE_MIN_MS;
-  const accs = RACE_SEGMENTS.map((_, i) => (tooFast || !Array.isArray(hits) ? 0 : clamp(Number(hits[i]) || 0, 0, 1)));
-  const playerScore = raceScore(accs, d.power);
-  const oppScore = raceScore(d.oppSeg, d.oppPower);
+  if (!Array.isArray(taps)) return RACE_SEGMENTS.map(() => 0);
+  const ms = RACE_SEGMENTS.map((_, i) => {
+    const v = Number(taps[i]);
+    return Number.isFinite(v) && v >= RACE_MIN_TAP_MS && v <= RACE_SEG_TIMEOUT_MS ? v : null;
+  });
+  const claimed = ms.reduce<number>((a, v) => a + (v ?? RACE_SEG_TIMEOUT_MS), 0) + RACE_SEGMENTS.length * RACE_INTRO_MS;
+  const elapsed = Date.now() - s.createdAt;
+  if (elapsed < RACE_MIN_MS || claimed > elapsed + 1500) return RACE_SEGMENTS.map(() => 0);
+  return ms.map((v, i) => {
+    if (v === null) return 0;
+    const phase = ((v / 1000) * d.segments[i].speed) % 2;
+    const needle = phase < 1 ? phase : 2 - phase;
+    return Number(raceJudge(needle, d.segments[i].center, d.segments[i].zone).toFixed(3));
+  });
+}
+
+function settleRace(s: Session, taps: unknown) {
+  const d = s.data;
+  const accs = raceAccuracies(s, taps);
+  const playerScore = raceScore(accs, d.power, d.luck);
+  const oppScore = raceScore(d.oppSeg, d.oppPower, d.oppLuck);
   const win = playerScore > oppScore;
   const perfect = win && accs.every((a) => a >= 0.9);
-  const payout = win ? Math.round(d.stake * (perfect ? 2.8 : 2.2)) : 0;
+  const payout = win ? Math.round(d.stake * (perfect ? RACE_PAYOUT.perfect : RACE_PAYOUT.win)) : 0;
   closeSession(s);
   grant(s.userId, payout, win ? 40 : 10);
   if (win) incrementAchievementStat(s.userId, 'raceWins', 1);
@@ -652,14 +727,20 @@ const PITCH_POOL = [
   },
 ];
 const FOUNDER_NAMES = ['周屿', '林可', '许知远', '唐果', '韩松', '叶澜', '顾北', '沈言', '程一', '陆明轩', '苏禾', '姜黎', '方渡', '江晚'];
-const ANGEL_MULT: Record<PitchType, [number, number]> = { gem: [3.5, 6.5], solid: [1.5, 2.3], hype: [0.2, 0.5] };
+/**
+ * Tuned with scripts/qa/balance_angel.mjs: blind ≈0.75×, one question ≈1.02×, question + 天枢判定 ≈1.10×.
+ * (The old 45% gem ×5 / solid ×1.9 with two questions let a player deduce every card: ≈3.3× per round.)
+ */
+const ANGEL_MULT: Record<PitchType, [number, number]> = { gem: [1.4, 2.0], solid: [0.75, 1.05], hype: [0.05, 0.35] };
+const ANGEL_GEM_CHANCE = 0.3;
+const ANGEL_QUESTIONS = 1;
 
 function generatePitches() {
   const loaded = getContent().angelPitches;
   const pool = Array.isArray(loaded) && loaded.length >= 3 ? loaded : PITCH_POOL;
   const projects = [...pool].sort(() => Math.random() - 0.5).slice(0, 3);
   const names = [...FOUNDER_NAMES].sort(() => Math.random() - 0.5);
-  const types: PitchType[] = [Math.random() < 0.45 ? 'gem' : 'solid', 'solid', 'hype'].sort(() => Math.random() - 0.5) as PitchType[];
+  const types: PitchType[] = [Math.random() < ANGEL_GEM_CHANCE ? 'gem' : 'solid', 'solid', 'hype'].sort(() => Math.random() - 0.5) as PitchType[];
   return projects.map((p, i) => ({ founder: names[i], ...p, type: types[i] }));
 }
 
@@ -814,8 +895,8 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
           cost,
           cols: JADE_COLS,
           rows: JADE_ROWS,
-          cells: stone.cells,
-          grade: stone.grade,
+          // nothing is visible before scratching; /mg/jade/appraise reveals cells under the scratched skin
+          ...jadeVisible(s),
           visionCost: insight >= 3 ? 0 : 15,
         },
         offers: jadeOffers(s),
@@ -835,6 +916,7 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
         offers: jadeOffers(s),
         verdict: jadeVerdict(s),
         revealed: Math.round((mask.split('').filter((c) => c === '1').length / JADE_N) * 100),
+        ...jadeVisible(s),
       };
     }, { withState: false }),
   );
@@ -976,10 +1058,11 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
           direction: dir === 1 ? 'long' : 'short',
           leverage,
           tickMs: STOCK_TICK_MS,
+          totalTicks: STOCK_TICKS,
+          fee: Math.round(stake * leverage * STOCK_FEE_RATE),
           preHistory,
-          path: gen.path,
-          newsAt: gen.shockAt,
-          newsText: gen.newsText,
+          // only the opening price: the rest is revealed tick by tick through /mg/stock/poll
+          path: gen.path.slice(0, 1),
           alertCost,
         },
       };
@@ -1016,6 +1099,15 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
   );
 
   router.post(
+    '/mg/stock/poll',
+    auth,
+    handle((userId, body) => {
+      const s = getSession(userId, body.id, 'stock');
+      return stockReveal(s);
+    }),
+  );
+
+  router.post(
     '/mg/stock/close',
     auth,
     handle((userId, body) => {
@@ -1042,14 +1134,17 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
       const power = car?.racePower || 10;
       const level = raceStakes.indexOf(stake);
       const oppPower = clamp(Math.round(power + rand(-15, 20) + level * 8), 20, 110);
-      const oppMean = clamp(rand(0.5, 0.8) + level * 0.04, 0, 0.95);
+      const oppMean = clamp(rand(0.55, 0.85) + level * 0.03, 0, 0.95);
       const oppSeg = RACE_SEGMENTS.map(() => Number(clamp(oppMean + rand(-0.15, 0.15), 0.2, 1).toFixed(3)));
       const segments = RACE_SEGMENTS.map((seg, i) => ({
         name: seg.name,
         zone: Number(clamp(0.1 + power / 650 - i * 0.01, 0.08, 0.3).toFixed(3)),
         speed: Number((0.7 + i * 0.18 + level * 0.15).toFixed(2)),
+        // the target zone's position is the server's, so accuracy can be judged here
+        center: Number(rand(0.3, 0.7).toFixed(3)),
       }));
-      const s = openSession(userId, 'race', { stake, power, oppPower, oppSeg });
+      // road luck (traffic, lights, a bad gear change) for both drivers: hidden until the result
+      const s = openSession(userId, 'race', { stake, power, oppPower, oppSeg, segments, luck: Math.random(), oppLuck: Math.random() });
       ledgerOpen(userId, 'race', stake);
       return {
         session: {
@@ -1069,7 +1164,7 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
     auth,
     handle((userId, body) => {
       const s = getSession(userId, body.id, 'race');
-      return { result: settleRace(s, body.hits) };
+      return { result: settleRace(s, body.taps) };
     }),
   );
 
@@ -1124,12 +1219,12 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
     handle((userId) => {
       spendEnergyOrThrow(userId, 6);
       const pitches = generatePitches();
-      const s = openSession(userId, 'angel', { pitches, asked: {}, questions: 2, hint: null });
+      const s = openSession(userId, 'angel', { pitches, asked: {}, questions: ANGEL_QUESTIONS, hint: null });
       return {
         session: {
           id: s.id,
           pitches: pitches.map((p, i) => publicPitch(p, i, {})),
-          questions: 2,
+          questions: ANGEL_QUESTIONS,
           amounts: scaled(ANGEL_AMOUNTS, stakeScaleOf(userId)),
           hintCost: 15,
         },
@@ -1159,12 +1254,9 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
       if (s.data.hint) throw new Error('天枢已经给过判断了');
       spendSysPointsOrThrow(userId, 15);
       const pitches: any[] = s.data.pitches;
-      const gem = pitches.findIndex((p) => p.type === 'gem');
+      // only ever exposes the fake: naming the gem as well made 追问 + 判定 a perfect-information pick
       const hype = pitches.findIndex((p) => p.type === 'hype');
-      const hint =
-        gem >= 0 && Math.random() < 0.5
-          ? `天枢判定：${pitches[gem].founder} 的项目潜力远超估值。`
-          : `天枢判定：${pitches[hype].founder} 的数据存在严重水分。`;
+      const hint = `天枢判定：${pitches[hype].founder} 的数据存在严重水分。`;
       s.data.hint = hint;
       return { hint };
     }),
@@ -1190,7 +1282,9 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
         p.type === 'gem'
           ? `三个月后：「${p.project}」完成新一轮融资，估值翻了数倍，${p.founder}在发布会上第一个感谢了你。`
           : p.type === 'solid'
-            ? `三个月后：「${p.project}」稳步盈利，按约定给你分了红。`
+            ? mult >= 1
+              ? `三个月后：「${p.project}」稳步盈利，按约定给你分了红。`
+              : `三个月后：「${p.project}」经营平稳但扩张偏慢，你按约定退出，小亏一点。`
             : `三个月后：「${p.project}」数据造假被曝光，项目停摆，只追回了一点残值。`;
       return {
         result: {

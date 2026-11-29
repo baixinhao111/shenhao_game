@@ -27,18 +27,22 @@ const ViewFallback: React.FC = () => (
 
 class ChunkErrorBoundary extends React.Component<
   { children: React.ReactNode },
-  { hasError: boolean; message: string }
+  { hasError: boolean; message: string; isChunk: boolean }
 > {
   constructor(props: { children: React.ReactNode }) {
     super(props);
-    this.state = { hasError: false, message: '' };
+    this.state = { hasError: false, message: '', isChunk: false };
   }
   static getDerivedStateFromError(error: Error) {
-    return { hasError: true, message: error?.message || '页面模块加载失败' };
+    const message = String(error?.message || '');
+    // only a failed lazy-chunk load means 「a new build replaced the files」; anything else is a real bug
+    const isChunk = /dynamically imported module|importing a module script|loading chunk|failed to fetch/i.test(message);
+    return { hasError: true, message: message || '未知错误', isChunk };
   }
-  componentDidCatch(error: Error) {
-    const msg = String(error?.message || '');
-    const isChunkError = /dynamically imported module|importing a module script|loading chunk|failed to fetch/i.test(msg);
+  componentDidCatch(error: Error, info: React.ErrorInfo) {
+    // keep real crashes visible in the console instead of hiding them behind the update screen
+    console.error('[天枢] 界面渲染出错', error, info?.componentStack);
+    const isChunkError = this.state.isChunk;
     if (isChunkError && typeof window !== 'undefined') {
       try {
         const key = 'tianshu_chunk_reload_at';
@@ -53,6 +57,18 @@ class ChunkErrorBoundary extends React.Component<
     }
   }
   render() {
+    if (this.state.hasError && !this.state.isChunk) {
+      return (
+        <div className="absolute inset-0 z-50 bg-[#05070D]/96 flex flex-col items-center justify-center gap-4 px-6 text-center">
+          <div className="font-editorial text-[18px] font-black text-[#EADBB8]">界面出了点问题</div>
+          <p className="text-[12px] text-[#9EA4B5] leading-relaxed">进度都保存在服务器上，刷新后即可继续。如果反复出现，请把下面这行发给我们。</p>
+          <p className="text-[11px] text-[#8C90A0] font-num break-all max-w-[300px]">{this.state.message.slice(0, 160)}</p>
+          <button onClick={() => window.location.reload()} className="btn-champagne px-6 py-2.5 text-[13px] font-editorial">
+            刷新
+          </button>
+        </div>
+      );
+    }
     if (this.state.hasError) {
       return (
         <div className="absolute inset-0 z-50 bg-[#05070D]/96 flex flex-col items-center justify-center gap-4 px-6 text-center">

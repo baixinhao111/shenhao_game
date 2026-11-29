@@ -21,7 +21,7 @@ interface RaceSession {
   stake: number;
   car: { name: string; image: string; power: number };
   opponent: { name: string; car: string; power: number };
-  segments: Array<{ name: string; zone: number; speed: number }>;
+  segments: Array<{ name: string; zone: number; speed: number; center: number }>;
   oppSeg: number[];
 }
 
@@ -39,6 +39,8 @@ export const RaceGame: React.FC = () => {
   const [session, setSession] = useState<RaceSession | null>(null);
   const [seg, setSeg] = useState(0);
   const [hits, setHits] = useState<number[]>([]);
+  /** ms after each gauge started when the player tapped (null = missed); the server judges accuracy from these */
+  const tapsRef = useRef<Array<number | null>>([]);
   const [needle, setNeedle] = useState(0);
   const [zoneCenter, setZoneCenter] = useState(0.5);
   const [flash, setFlash] = useState<{ text: string; tone: string } | null>(null);
@@ -72,15 +74,16 @@ export const RaceGame: React.FC = () => {
     if (!res) return;
     setSession(res.session);
     setHits([]);
+    tapsRef.current = [];
     setSeg(0);
     setResult(null);
-    beginSegment();
+    beginSegment(res.session, 0);
   };
 
-  const beginSegment = () => {
+  const beginSegment = (sess: RaceSession, index: number) => {
     lockedRef.current = true;
     setIntro(true);
-    setZoneCenter(0.3 + Math.random() * 0.4);
+    setZoneCenter(sess.segments[index]?.center ?? 0.5);
     later(() => {
       setIntro(false);
       lockedRef.current = false;
@@ -97,7 +100,7 @@ export const RaceGame: React.FC = () => {
         const t = (now - segStartRef.current) / 1000;
         const phase = (t * speed) % 2;
         setNeedle(phase < 1 ? phase : 2 - phase);
-        if (now - segStartRef.current > SEG_TIMEOUT) commit(0);
+        if (now - segStartRef.current > SEG_TIMEOUT) commit(0, null);
       }
       rafRef.current = requestAnimationFrame(loop);
     };
@@ -106,9 +109,10 @@ export const RaceGame: React.FC = () => {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [session, seg, result]);
 
-  const commit = (acc: number) => {
+  const commit = (acc: number, tapMs: number | null) => {
     if (!session || lockedRef.current) return;
     lockedRef.current = true;
+    tapsRef.current = [...tapsRef.current, tapMs];
     const nextHits = [...hits, acc];
     setHits(nextHits);
     if (acc >= 0.9) {
@@ -123,20 +127,22 @@ export const RaceGame: React.FC = () => {
     }
     later(() => setFlash(null), 700);
     if (nextHits.length >= session.segments.length) {
-      later(() => void finish(nextHits), 800);
+      later(() => void finish(), 800);
     } else {
       later(() => {
         setSeg((s) => s + 1);
-        beginSegment();
+        beginSegment(session, nextHits.length);
       }, 800);
     }
   };
 
-  const finish = async (h: number[]) => {
+  const finish = async () => {
     if (!session) return;
-    const res = await call<any>('/mg/race/finish', { id: session.id, hits: h });
+    const res = await call<any>('/mg/race/finish', { id: session.id, taps: tapsRef.current });
     if (!res) return;
     setResult(res.result);
+    // show the server's judgement (it is the one that counts)
+    if (Array.isArray(res.result.accs)) setHits(res.result.accs);
     if (res.result.win) {
       const r = bannerRef.current?.getBoundingClientRect();
       flyReward(res.result.payout, r ? { x: r.left + r.width / 2, y: r.top + r.height / 2 } : undefined);
@@ -145,7 +151,7 @@ export const RaceGame: React.FC = () => {
 
   const tapGauge = () => {
     if (!session || lockedRef.current || result) return;
-    commit(judge(needle, zoneCenter, session.segments[seg].zone));
+    commit(judge(needle, zoneCenter, session.segments[seg].zone), Math.round(performance.now() - segStartRef.current));
   };
 
   const leaveArmedRef = useRef(0);
@@ -157,7 +163,7 @@ export const RaceGame: React.FC = () => {
         return;
       }
       clearTimers();
-      await finish([...hits, ...Array(Math.max(0, session.segments.length - hits.length)).fill(0)]);
+      await finish();
     }
     clearTimers();
     closeMinigame();
@@ -179,8 +185,9 @@ export const RaceGame: React.FC = () => {
         title: '外滩午夜竞速指南',
         subtitle: '四段黄金换挡 + 顶奢座驾马力双重压制',
         tips: [
-          { label: '四段黄金换挡', desc: '指针滑入金色甜区时点击屏幕，越靠近中心评分越高；四段全部达到「完美」时奖金倍率跃升至 2.8×！' },
-          { label: '顶级座驾优势', desc: '座驾马力不仅直接计入 25% 冲线总分，还会拓宽完美判定区——换上 911 / SF90 / 布加迪 Chiron 能轻松碾压赵天宇。' },
+          { label: '四段黄金换挡', desc: '指针滑入金色甜区时点击屏幕，越靠近中心评分越高；赢下比赛拿回彩头 ×1.65，四段全部「完美」再升到 ×1.85。' },
+          { label: '顶级座驾优势', desc: '座驾马力计入冲线总分，还会拓宽完美判定区，换上更快的车胜算明显更高。' },
+          { label: '路况有变数', desc: '红绿灯、车流和一次换挡失误都可能左右胜负，技术最好也不是稳赢，量力下注。' },
         ],
       }}
     >
@@ -357,7 +364,7 @@ export const RaceGame: React.FC = () => {
                 win={result.win}
                 title={result.win ? `甩开${session.opponent.name}` : `${session.opponent.name}领先冲线`}
                 amount={result.profit}
-                line={result.win ? (result.perfect ? '四段全部完美，彩头 ×2.8！' : '彩头 ×2.2 已入账') : '升级座驾马力，判定区会更宽。'}
+                line={result.win ? (result.perfect ? '四段全部完美，彩头 ×1.85！' : '彩头 ×1.65 已入账') : '升级座驾马力，判定区会更宽。'}
                 formatAmount={formatMoney}
                 primary={{
                   label: '再来一局',
