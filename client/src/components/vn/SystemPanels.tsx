@@ -185,6 +185,24 @@ interface NarrativeChoiceProps extends ChoiceProps {
  * 非天枢抉择面板：用于序章天枢未唤醒前，以及产业经营事件小剧场。
  * 烟熏玻璃 + 香槟金角标，无天枢标识、无冰蓝全息、无「叮」特效。
  */
+/** 锋 / 谋 / 情: the stance an option takes. Rose belongs to heroines, cyan to 天枢, champagne to money. */
+export const STANCE: Record<string, { zh: string; hint: string; tone: string }> = {
+  edge: { zh: '锋', hint: '强势', tone: 'text-[var(--champagne)] border-[#D9C49A]/50' },
+  wit: { zh: '谋', hint: '布局', tone: 'text-[#9AF4FB] border-[#63E6F2]/45' },
+  heart: { zh: '情', hint: '护人', tone: 'text-[#FFB3C6] border-[#F0789A]/50' },
+};
+
+export const StanceTag: React.FC<{ stance?: string; className?: string }> = ({ stance, className = '' }) => {
+  const st = stance ? STANCE[stance] : null;
+  if (!st) return null;
+  return (
+    <span className={`inline-flex items-center gap-1 text-[10.5px] tracking-[0.2em] ${st.tone.split(' ')[0]} ${className}`}>
+      <span className={`w-[16px] h-[16px] rounded-full border flex items-center justify-center font-editorial font-black text-[10px] tracking-normal ${st.tone}`}>{st.zh}</span>
+      {st.hint}
+    </span>
+  );
+};
+
 export const NarrativeChoicePanel: React.FC<NarrativeChoiceProps> = ({
   node,
   disabled,
@@ -271,6 +289,7 @@ export const NarrativeChoicePanel: React.FC<NarrativeChoiceProps> = ({
                       )}
                     </span>
                   )}
+                  {!showBizMeta && <StanceTag stance={opt.stance} className="mb-1" />}
                   <span className="block text-[14px] font-editorial font-bold text-[#F3EFE6] leading-[1.6]">{opt.label}</span>
                   {showBizMeta && (
                     <span className="flex flex-wrap items-center gap-x-2.5 gap-y-0.5 mt-1 text-[11px]">
@@ -330,6 +349,7 @@ export const SystemChoicePanel: React.FC<ChoiceProps> = ({ node, disabled, isUna
               >
                 <span className="holo-option-key">{String.fromCharCode(65 + idx)}</span>
                 <span className="flex-1 min-w-0 pt-[1px]">
+                  <StanceTag stance={opt.stance} className="mb-1" />
                   <span className="block text-[14px] font-editorial font-bold text-[#F4FDFF] leading-[1.6]">{opt.label}</span>
                   {poor && (
                     <span className="block text-[10.5px] text-[#FF8FA6] mt-0.5">

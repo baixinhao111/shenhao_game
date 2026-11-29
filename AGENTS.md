@@ -15,6 +15,7 @@
 - **少用框**：图出血渐隐、节点连线、发丝线分隔、光台陈列、`route-tab` 文字页签优先；不要把每一项都装进圆角卡片（DEV_GUIDE §5.3.1）。
 - **地图两层**：大地图点区域 → 区域小地图（`views/map/DistrictMap.tsx`），地点写在 `haicheng.json` 的 `spots`（玩法/约会/闲逛/商行/物业/产业/打卡）。新资产要放进某个 `showroom` 的 `stock`，新物业/产业要有地图点；改完跑 `node scripts/qa/check_content.mjs`（DEV_GUIDE §9.1）。
 - **剧情里的天枢居中出场**：`system_alert`/`system_choice` 用 `components/vn/SystemPanels.tsx` 的全息面板，对白区是无边框渐隐带（DEV_GUIDE §5.6），不要退回卡片式对话框。
+- **主线选择要有分量**：选项写 `stance`（锋/谋/情）并按取向给奖励；回扣台词用 `ifChosen`；剧情里的大场面可加 `type: 'minigame'` 的「亲自上场」节点（剧情模式不花钱、首胜给一次积分）。规则见 DEV_GUIDE §5.6.1，改完跑 `node scripts/qa/story_beats.test.mjs`。
 - **大时刻分段演出**：≥5 倍暴击走 `Ceremonies.tsx` 的 `CritShow`，阶层晋升由 `applyServerState` 自动触发 `TierUpShow`；新状态一律经 `applyServerState` 写入，别直接 `set({ state })`，否则会漏掉晋升演出。
 - **不弹居中结果卡**：结果在场景内演出 + 底部 `ResultStrip`；收钱用 `flyReward()` 金币飞入；全屏演出只给 ≥5 倍暴击等大时刻；`notifyTop` 不用于「到账」。
 - **美术资产**用 Seedream 5.5（`scripts/assets/gen_image.py`），图标必须 3×3 整表生成保持风格统一，规格与 prompt 模板见 DEV_GUIDE §6。不用真实品牌/真实人物/其他游戏素材。

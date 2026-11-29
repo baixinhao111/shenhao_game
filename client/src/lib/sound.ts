@@ -229,3 +229,30 @@ export function playFanfare(): void {
   [523.25, 659.25, 783.99, 1046.5, 1567.98].forEach((f) => playTone(f, 0.62, 1.1, 'sine', 0.09));
   vibrate([40, 40, 40, 40, 120]);
 }
+
+// Soft airy whoosh when the story cuts to a new scene (filtered noise sweep)
+export function playSceneShift(): void {
+  const ctx = getCtx();
+  if (!ctx) return;
+  const len = Math.floor(ctx.sampleRate * 0.6);
+  const buf = ctx.createBuffer(1, len, ctx.sampleRate);
+  const data = buf.getChannelData(0);
+  for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / len);
+  const src = ctx.createBufferSource();
+  src.buffer = buf;
+  const bp = ctx.createBiquadFilter();
+  bp.type = 'bandpass';
+  bp.Q.value = 0.9;
+  const now = ctx.currentTime;
+  bp.frequency.setValueAtTime(380, now);
+  bp.frequency.exponentialRampToValueAtTime(1500, now + 0.5);
+  const g = ctx.createGain();
+  g.gain.setValueAtTime(0.0001, now);
+  g.gain.exponentialRampToValueAtTime(0.05, now + 0.12);
+  g.gain.exponentialRampToValueAtTime(0.0001, now + 0.58);
+  src.connect(bp);
+  bp.connect(g);
+  g.connect(ctx.destination);
+  src.start(now);
+  src.stop(now + 0.6);
+}

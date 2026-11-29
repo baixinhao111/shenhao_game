@@ -51,10 +51,14 @@ export interface BarragePayload {
   lines: string[];
 }
 
+export type StoryStance = 'edge' | 'wit' | 'heart';
+
 export interface VNChoiceOption {
   id: string;
   label: string;
   tag?: string;
+  /** 锋 edge / 谋 wit / 情 heart: how 陆沉 handles it (shown on the option; the reward leans that way) */
+  stance?: StoryStance;
   kind?: 'standard' | 'heroine' | 'tianshu';
   cost?: { cash?: number };
   cashCost?: number;
@@ -86,7 +90,14 @@ export interface VNChoiceOption {
 }
 
 export interface VNNode {
-  type: 'narration' | 'thought' | 'dialogue' | 'system_alert' | 'barrage' | 'system_choice';
+  type: 'narration' | 'thought' | 'dialogue' | 'system_alert' | 'barrage' | 'system_choice' | 'minigame';
+  /** minigame node: which scene to play for real (story mode: no stake) */
+  game?: 'race' | 'live' | 'stock';
+  rewardPoints?: number;
+  affectionHeroine?: string;
+  /** minigame node: lines after a win / after a loss or skip (both rejoin the main plot) */
+  winNodes?: VNNode[];
+  loseNodes?: VNNode[];
   id?: string;
   speaker?: string;
   name?: string;
@@ -105,6 +116,16 @@ export interface VNNode {
   style?: 'mock' | 'gold';
   lines?: string[];
   options?: VNChoiceOption[];
+  /** callback lines: shown only if one of these option ids was picked (any chapter so far) */
+  ifChosen?: string[];
+  /** …or only if none of these was picked */
+  unlessChosen?: string[];
+  /** a full-bleed illustration (CG) behind this line */
+  cg?: string;
+  /** expression variant of the speaker's sprite, e.g. 'smile' → su_qingwan_smile.png */
+  expression?: string;
+  /** music mood override for this stretch of the scene */
+  mood?: 'lounge' | 'romance' | 'tension';
 }
 
 export interface MiniStoryPayload {
@@ -220,6 +241,11 @@ interface GameStore {
   showError: (msg: string) => void;
   openMinigame: (kind: MinigameKind) => void;
   closeMinigame: () => void;
+  /** a 「亲自上场」 beat from the main story: the minigame runs in story mode and reports back */
+  storyBeat: { id: string; game: 'race' | 'live' | 'stock'; title: string; result: null | { win: boolean; rewardPoints: number; firstWin: boolean } } | null;
+  startStoryBeat: (beat: { id: string; game: 'race' | 'live' | 'stock'; title: string }) => void;
+  finishStoryBeat: (result: { win: boolean; rewardPoints: number; firstWin: boolean }) => void;
+  clearStoryBeat: () => void;
   openDeal: (target: DealTarget) => void;
   closeDeal: () => void;
   /** Coins fly from a screen point (client coords) into the cash/points capsule. */
@@ -268,6 +294,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
   barrage: null,
   errorToast: null,
   activeMinigame: null,
+  storyBeat: null,
   activeDeal: null,
   rewardFx: [],
 
@@ -325,6 +352,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
       barrage: null,
       errorToast: null,
       activeMinigame: null,
+      storyBeat: null,
       activeDeal: null,
       rewardFx: [],
     });
@@ -362,6 +390,7 @@ export const useGameStore = create<GameStore>((set, get) => ({
       barrage: null,
       errorToast: null,
       activeMinigame: null,
+      storyBeat: null,
       activeDeal: null,
       rewardFx: [],
     });
@@ -562,6 +591,9 @@ export const useGameStore = create<GameStore>((set, get) => ({
 
   openMinigame: (kind) => set({ activeMinigame: kind, showProfile: false }),
   closeMinigame: () => set({ activeMinigame: null }),
+  startStoryBeat: (beat) => set({ storyBeat: { ...beat, result: null }, activeMinigame: beat.game, showProfile: false }),
+  finishStoryBeat: (result) => set((st) => (st.storyBeat ? { storyBeat: { ...st.storyBeat, result } } : {})),
+  clearStoryBeat: () => set({ storyBeat: null }),
   openDeal: (target) => set({ activeDeal: target, showProfile: false }),
   closeDeal: () => set({ activeDeal: null }),
 

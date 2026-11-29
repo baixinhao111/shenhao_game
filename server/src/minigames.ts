@@ -170,6 +170,76 @@ function finishCommon(userId: number): void {
   incrementDailyTask(userId, 'task_minigame', 1);
 }
 
+// ======================================================================
+// 剧情亲自上场（story beats）：主线里的 { type: 'minigame', id, game } 节点
+// 不花钱、不发钱；第一次赢下这一段给一次天枢积分（+ 可选好感），输了剧情照常往下走。
+// ======================================================================
+
+const KV_STORY_BEATS = 'story_beats_won';
+
+function findBeat(nodes: any[], id: string): any | null {
+  for (const n of nodes || []) {
+    if (n?.type === 'minigame' && n.id === id) return n;
+    for (const o of n?.options || []) {
+      const hit = findBeat(o?.branchNodes, id);
+      if (hit) return hit;
+    }
+  }
+  return null;
+}
+
+/** body.story → the beat it names, checked against the script and the player's progress; null when not a story run */
+function storyBeatFor(userId: number, raw: unknown, kind: Kind): any | null {
+  if (raw === undefined || raw === null || raw === '') return null;
+  const id = String(raw);
+  const content = getContent();
+  const eps = content.stories.volumes.flatMap((v: any) => v.episodes);
+  const ep = eps.find((e: any) => findBeat(e.nodes, id));
+  const beat = ep ? findBeat(ep.nodes, id) : null;
+  if (!beat || beat.game !== kind) throw new Error('这段剧情演出不存在');
+  const done = (epId: string) => Boolean(queryOne('SELECT 1 AS x FROM player_progress WHERE user_id = ? AND episode_id = ?', [userId, epId]));
+  if (!done(ep.episodeId)) {
+    if (ep.requireEpisode && !done(ep.requireEpisode)) throw new Error('还没读到这一幕');
+    if (ep.requireNetWorth && computePortfolioAndTier(userId).netWorth < ep.requireNetWorth) throw new Error('还没读到这一幕');
+  }
+  return { ...beat, episodeId: ep.episodeId };
+}
+
+/** close a story-mode session: nothing staked, nothing paid; the first win of each beat earns its bonus */
+function settleStoryBeat(s: Session, win: boolean) {
+  const d = s.data;
+  closeSession(s);
+  const won = parseKvList(s.userId, KV_STORY_BEATS);
+  const firstWin = win && !won.includes(d.story);
+  let rewardPoints = 0;
+  let affectionGain = 0;
+  if (firstWin) {
+    rewardPoints = Math.max(0, Math.min(120, Number(d.storyReward || 40)));
+    grant(s.userId, 0, rewardPoints);
+    if (d.storyHeroine) {
+      const row = queryOne<any>('SELECT unlocked FROM player_heroines WHERE user_id = ? AND heroine_id = ?', [s.userId, d.storyHeroine]);
+      if (row?.unlocked) {
+        affectionGain = 6;
+        execute('UPDATE player_heroines SET affection = affection + ? WHERE user_id = ? AND heroine_id = ?', [affectionGain, s.userId, d.storyHeroine]);
+      }
+    }
+    setPlayerKv(s.userId, KV_STORY_BEATS, JSON.stringify([...won, d.story]));
+  }
+  return { story: true, win, firstWin, rewardPoints, affectionGain, alreadyWon: win && !firstWin };
+}
+
+function parseKvList(userId: number, key: string): string[] {
+  try {
+    const v = JSON.parse(getPlayerKv(userId, key) || '[]');
+    return Array.isArray(v) ? v : [];
+  } catch {
+    return [];
+  }
+}
+
+/** session fields that mark a story run */
+const storyData = (beat: any) => ({ story: beat.id, storyReward: beat.rewardPoints, storyHeroine: beat.affectionHeroine || null });
+
 /** 当前阶层的档位倍率（content/maps/haicheng.json 的 tiers[].stakeScale） */
 function stakeScaleOf(userId: number): number {
   return Number((computePortfolioAndTier(userId).tierInfo as any).stakeScale || 1);
@@ -478,6 +548,10 @@ function settleStock(s: Session, _clientTick?: unknown) {
   const liq = liquidationTick(d);
   const liquidated = liq >= 0 && liq <= t;
   if (liquidated) t = liq;
+  if (d.story) {
+    const value = Math.round(stockValue(d, t));
+    return { ...settleStoryBeat(s, value > d.stake), tick: t, price: d.path[t], payout: 0, fee: 0, profit: value - d.stake, liquidated };
+  }
   const fee = stockFee(d);
   const payout = Math.max(0, Math.round(stockValue(d, t) - fee));
   closeSession(s);
@@ -561,6 +635,7 @@ function settleRace(s: Session, taps: unknown) {
   const oppScore = raceScore(d.oppSeg, d.oppPower, d.oppLuck);
   const win = playerScore > oppScore;
   const perfect = win && accs.every((a) => a >= 0.9);
+  if (d.story) return { ...settleStoryBeat(s, win), perfect, playerScore, oppScore, accs, payout: 0, profit: 0 };
   const payout = win ? Math.round(d.stake * (perfect ? RACE_PAYOUT.perfect : RACE_PAYOUT.win)) : 0;
   closeSession(s);
   grant(s.userId, payout, win ? 40 : 10);
@@ -635,6 +710,7 @@ function settleLive(s: Session, rawActions: unknown, auto = false) {
   const refund = d.budget - spent;
   const finalBar = simulateLive(d, actions);
   const win = finalBar > 50;
+  if (d.story) return { ...settleStoryBeat(s, win), finalBar, spent: 0, refund: 0, newlyUnlocked: false, crit: null };
   closeSession(s);
   if (refund > 0) grant(s.userId, refund);
   const crit = spent > 0 ? rollCritCashback(s.userId, spent) : null;
@@ -1012,16 +1088,20 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
     '/mg/stock/open',
     auth,
     handle((userId, body) => {
-      const stake = choice(body.amount, scaled(STOCK_STAKES, stakeScaleOf(userId)), '投入金额');
+      const beat = storyBeatFor(userId, body.story, 'stock');
+      // a story run trades a notional position: nothing is spent, profit is only for the scene
+      const stake = beat ? scaled(STOCK_STAKES, stakeScaleOf(userId))[1] : choice(body.amount, scaled(STOCK_STAKES, stakeScaleOf(userId)), '投入金额');
       const leverage = body.leverage === undefined ? 3 : choice(body.leverage, STOCK_LEVERAGES, '杠杆倍数');
       const dir = body.direction === 'short' ? -1 : body.direction === 'long' ? 1 : 0;
       if (!dir) throw new Error('请选择做多或做空');
       const quote = getCurrentStockQuotes(userId).find((q) => q.id === body.stockId);
       if (!quote) throw new Error('股票不存在');
-      assertEnergySufficient(userId, 6);
-      assertCashSufficient(userId, stake);
-      spendEnergyOrThrow(userId, 6);
-      spendCashOrThrow(userId, stake);
+      if (!beat) {
+        assertEnergySufficient(userId, 6);
+        assertCashSufficient(userId, stake);
+        spendEnergyOrThrow(userId, 6);
+        spendCashOrThrow(userId, stake);
+      }
       const insight = insightOf(userId);
       const activeTip = getOrCreateUserStockTip(userId);
       const gen = generateStockSessionPath({
@@ -1045,8 +1125,9 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
         shockDir: gen.shockDir,
         newsText: gen.newsText,
         alerted: false,
+        ...(beat ? storyData(beat) : {}),
       });
-      ledgerOpen(userId, 'stock', stake);
+      if (!beat) ledgerOpen(userId, 'stock', stake);
       return {
         session: {
           id: s.id,
@@ -1059,7 +1140,7 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
           leverage,
           tickMs: STOCK_TICK_MS,
           totalTicks: STOCK_TICKS,
-          fee: Math.round(stake * leverage * STOCK_FEE_RATE),
+          fee: beat ? 0 : Math.round(stake * leverage * STOCK_FEE_RATE),
           preHistory,
           // only the opening price: the rest is revealed tick by tick through /mg/stock/poll
           path: gen.path.slice(0, 1),
@@ -1123,16 +1204,19 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
     auth,
     handle((userId, body) => {
       const raceStakes = scaled(RACE_STAKES, stakeScaleOf(userId));
-      const stake = choice(body.stake, raceStakes, '彩头');
-      assertEnergySufficient(userId, 7);
-      assertCashSufficient(userId, stake);
-      spendEnergyOrThrow(userId, 7);
-      spendCashOrThrow(userId, stake);
+      const beat = storyBeatFor(userId, body.story, 'race');
+      const stake = beat ? 0 : choice(body.stake, raceStakes, '彩头');
+      if (!beat) {
+        assertEnergySufficient(userId, 7);
+        assertCashSufficient(userId, stake);
+        spendEnergyOrThrow(userId, 7);
+        spendCashOrThrow(userId, stake);
+      }
       const content = getContent();
       const st = queryOne<any>('SELECT equipped_car_id FROM player_state WHERE user_id = ?', [userId]);
       const car = content.assetsCatalog.assets.find((a: any) => a.id === st?.equipped_car_id);
       const power = car?.racePower || 10;
-      const level = raceStakes.indexOf(stake);
+      const level = beat ? 0 : raceStakes.indexOf(stake);
       const oppPower = clamp(Math.round(power + rand(-15, 20) + level * 8), 20, 110);
       const oppMean = clamp(rand(0.55, 0.85) + level * 0.03, 0, 0.95);
       const oppSeg = RACE_SEGMENTS.map(() => Number(clamp(oppMean + rand(-0.15, 0.15), 0.2, 1).toFixed(3)));
@@ -1144,8 +1228,17 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
         center: Number(rand(0.3, 0.7).toFixed(3)),
       }));
       // road luck (traffic, lights, a bad gear change) for both drivers: hidden until the result
-      const s = openSession(userId, 'race', { stake, power, oppPower, oppSeg, segments, luck: Math.random(), oppLuck: Math.random() });
-      ledgerOpen(userId, 'race', stake);
+      const s = openSession(userId, 'race', {
+        stake,
+        power,
+        oppPower,
+        oppSeg,
+        segments,
+        luck: Math.random(),
+        oppLuck: Math.random(),
+        ...(beat ? storyData(beat) : {}),
+      });
+      if (!beat) ledgerOpen(userId, 'race', stake);
       return {
         session: {
           id: s.id,
@@ -1173,18 +1266,22 @@ export function registerMinigameRoutes(router: Router, auth: Auth): void {
     '/mg/live/start',
     auth,
     handle((userId, body) => {
-      const budget = choice(body.budget, scaled(LIVE_BUDGETS, stakeScaleOf(userId)), '打赏预算');
-      assertEnergySufficient(userId, 8);
-      assertCashSufficient(userId, budget);
-      spendEnergyOrThrow(userId, 8);
-      spendCashOrThrow(userId, budget);
+      const beat = storyBeatFor(userId, body.story, 'live');
+      // a story run plays with a notional budget: nothing is spent or refunded
+      const budget = beat ? scaled(LIVE_BUDGETS, stakeScaleOf(userId))[1] : choice(body.budget, scaled(LIVE_BUDGETS, stakeScaleOf(userId)), '打赏预算');
+      if (!beat) {
+        assertEnergySufficient(userId, 8);
+        assertCashSufficient(userId, budget);
+        spendEnergyOrThrow(userId, 8);
+        spendCashOrThrow(userId, budget);
+      }
       const opp: Array<{ t: number; power: number }> = [];
       for (let t = 1.2; t < 25; t += rand(1.6, 2.4)) opp.push({ t: Number(t.toFixed(2)), power: randInt(6, 9) });
       const spikeAt = Number(rand(25.5, 27.5).toFixed(2));
       opp.push({ t: spikeAt, power: randInt(60, 72) });
       const doubleAt = Number(rand(14, 20).toFixed(2));
-      const s = openSession(userId, 'live', { budget, opp, spikeAt, doubleAt });
-      ledgerOpen(userId, 'live', budget);
+      const s = openSession(userId, 'live', { budget, opp, spikeAt, doubleAt, ...(beat ? storyData(beat) : {}) });
+      if (!beat) ledgerOpen(userId, 'live', budget);
       return {
         session: {
           id: s.id,

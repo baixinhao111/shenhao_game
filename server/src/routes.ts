@@ -1032,6 +1032,25 @@ export function createApiRouter(): Router {
       // Trigger proactive heroine WeChat on canon milestone episodes
       triggerMilestoneReactions(userId, 'story_milestone', { episodeId });
 
+      // Choices she was part of become her long-term memory, so private chats can bring them up
+      const choiceRecap = selectedOpts.map((o: any) => ({
+        id: String(o?.id || ''),
+        label: String(o?.label || ''),
+        stance: o?.stance || null,
+      }));
+      for (const o of selectedOpts) {
+        const h = o?.reward?.affectionHeroine;
+        if (!h || !o?.label) continue;
+        const known = queryOne<any>('SELECT unlocked FROM player_heroines WHERE user_id = ? AND heroine_id = ?', [userId, h]);
+        if (!known?.unlocked) continue;
+        execute('INSERT INTO npc_memories (user_id, heroine_id, summary, created_at) VALUES (?, ?, ?, ?)', [
+          userId,
+          h,
+          `主线《${ep.title}》里，他选择了：${String(o.label).slice(0, 60)}`,
+          Date.now(),
+        ]);
+      }
+
       res.json({
         success: true,
         critResult,
@@ -1044,6 +1063,7 @@ export function createApiRouter(): Router {
           unlockedAssets,
           unlockedHeroines,
         },
+        choices: choiceRecap,
         cliffhanger: ep.cliffhanger || '',
         resultText: resultTexts.join(' ') || '本节剧情推进完成！',
         reactionText: resultTexts[resultTexts.length - 1] || '本节剧情推进完成！',

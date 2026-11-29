@@ -177,6 +177,17 @@ scripts/demo/             试玩版录制与打包
 - 系统文案用 `renderSysText()` 渲染：`【实体】` 加粗、金额/百分比/倍数用数字字体金色。写剧本时把关键实体包在 `【】` 里即可。
 - 键盘：空格/回车推进，Esc 关闭天枢面板或回顾。
 
+#### 5.6.1 让选择有分量、让剧情会演（2026-11）
+
+- **取向 stance**：每个主线选项带 `stance`：`edge` 锋（强势）/ `wit` 谋（布局）/ `heart` 情（护人），选项上显示小标。原本两个选项奖励完全相同的，按取向倾斜：锋多给钱、谋多给积分、情给本幕已结识红颜好感（未结识的红颜不能加，服务端会顺带解锁她）。脚本：`scripts/content/story_stances.py`（幂等）。新写选项时直接写好 `stance` 并按这个规则给奖励。
+- **选后反馈**：选完在场景顶部浮出「取向 + 好感/积分/资金」，结算页列出「本幕抉择」和累计行事风格（`state.stories.stance`）。
+- **记得你的选择**：`state.stories.chosen` 是读过章节里选过的所有选项 id。节点可写 `ifChosen: [optionId…]`（任一选过才出现）或 `unlessChosen`；回扣台词放在后续章节，不改主线走向。脚本：`scripts/content/story_callbacks.py`（10 组，幂等）。与红颜相关的选择还会写进她的长期记忆（`npc_memories`），私聊时能提起。
+- **亲自上场**：节点 `{ type: 'minigame', id, game: 'race'|'live'|'stock', title, text, rewardPoints, affectionHeroine?, winNodes, loseNodes }`。玩家可以「亲自上场」（以剧情模式打开对应小玩法：不花钱、不发钱）或「交给天枢推演」；赢/输/跳过都接回主线，第一次赢下给一次 `rewardPoints`。服务端 `storyBeatFor()` 校验节点存在且该章已可读。脚本：`scripts/content/story_beats.py`（第 11/16/23 幕）。新增剧情演出时，小玩法的 start 接口要支持 `body.story`，结算里走 `settleStoryBeat()`。
+- **画面**：纯旁白时人物后退变暗、背景缓慢推移；换场景有一声轻柔的过场音；音乐按场景自动切换（红颜说话 → 暧昧，天枢/冲击 → 紧张，其余 → 舒缓，节点可用 `mood` 强制）。
+- **CG 与表情**：节点 `cg` 显示整幅插画（`assets/story/cg/`，1024×1536，人物隐藏）；节点 `expression` 把说话人的基础立绘换成 `<id>_<expression>.png`（目前只有苏清婉 smile/cold/moved，可用表情写在 `VisualNovelTheater.tsx` 的 `EXPRESSIONS`）。都用 `scripts/assets/gen_image_ref.py` 以现有立绘作参考图生成，表情图与原图逐像素对齐。打标脚本：`scripts/content/story_visuals.py`。
+- **前情提要**：距上次读完一幕超过 12 小时再开下一幕，开场卡附上上一幕的结尾提要（`state.stories.lastCompletedAt`）。
+- 自测：`node scripts/qa/story_beats.test.mjs`（剧情演出门槛、不花钱、首胜奖励一次、取向/回扣数据完整）。
+
 ### 5.7 天枢配色约束
 
 冰蓝 `#63E6F2` 和 `holo-*` 类只给天枢（系统提示、系统选项、宿主面板、天枢按钮）。剧情里其他人的东西一律金色/玫瑰色。
@@ -371,6 +382,7 @@ node scripts/qa/scenes.playwright.cjs out_dir jade,stock,race,angel,cruise,deal,
 node scripts/qa/map_assets.playwright.cjs out_dir   # 各区小地图、地点抽屉、产业三页、私宅与「返回产业」截图
 # 两个浏览器脚本都用本地默认 GM 口令注册（ADMIN_SECRET），投资卡住时给自己发邮件补钱，以便到达阶层 3
 node scripts/qa/check_content.mjs                   # 小地图地点引用、每件资产/物业/产业都有出处
+node scripts/qa/story_beats.test.mjs                # 剧情「亲自上场」、选项取向、回扣台词
 ```
 
 - 截图检查（412×852）：文字是否压在人物脸上/看不清、按钮是否被底栏挡住、金币是否飞向资金栏、结果条是否完整。

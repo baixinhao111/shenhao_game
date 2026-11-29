@@ -132,9 +132,12 @@ export function App() {
     }
     if (activeMinigame) {
       setBgmMood('arcade');
-    } else if (activeDeal || activeStoryEpisodeId) {
+    } else if (activeStoryEpisodeId || activeMiniStory) {
+      // VisualNovelTheater picks the mood scene by scene
+      return;
+    } else if (activeDeal) {
       setBgmMood('tension');
-    } else if (activeMiniStory || activeChatHeroineId || activeTab === 'heroines') {
+    } else if (activeChatHeroineId || activeTab === 'heroines') {
       setBgmMood('romance');
     } else {
       setBgmMood('lounge');

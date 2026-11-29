@@ -21,15 +21,17 @@ import {
   playCoinBurst,
   playHeartbeat,
   playImpactSlap,
+  playSceneShift,
   playSystemPing,
   playTap,
 } from '../lib/sound';
+import { setBgmMood, type BgmMood } from '../lib/bgm';
 import { useGameStore, type VNChoiceOption, type VNNode } from '../store/useGameStore';
 import { AnimatedNumber } from './AnimatedNumber';
 import { Atmosphere, EdgeLabel, Watermark } from './Atmosphere';
 import { PortraitAvatar } from './PortraitAvatar';
 import { GameIcon, OrnateCorners, type GameIconName } from './GameIcon';
-import { NarrativeChoicePanel, renderSysText, SystemAlertPanel, SystemChoicePanel, TianshuStatusPanel, TianshuSummonButton } from './vn/SystemPanels';
+import { NarrativeChoicePanel, renderSysText, STANCE, StanceTag, SystemAlertPanel, SystemChoicePanel, TianshuStatusPanel, TianshuSummonButton } from './vn/SystemPanels';
 
 export interface VNSettlementData {
   mode: 'main' | 'date' | 'home' | 'stroll' | 'bond' | 'shura' | 'biz_event' | 'luxury';
@@ -62,6 +64,9 @@ export interface VNSettlementData {
   nextEpisodeUnlocked?: boolean;
   nextEpisodeLockReason?: string | null;
   alreadyCompleted?: boolean;
+  /** main chapters: what was chosen this time, and the running 锋/谋/情 tally */
+  choices?: Array<{ label: string; stance?: string | null }>;
+  stanceTally?: { edge: number; wit: number; heart: number };
 }
 
 export interface VisualNovelScript {
@@ -75,6 +80,8 @@ export interface VisualNovelScript {
   nodes: VNNode[];
   cliffhanger?: string;
   alreadyCompleted?: boolean;
+  /** 前情提要: shown on the opening card when the player comes back after a while */
+  recap?: { title: string; text: string };
 }
 
 export interface VisualNovelTheaterProps {
@@ -186,7 +193,35 @@ interface StageSprites {
   dimSingle?: boolean;
 }
 
+/** expression variants that exist on disk: /assets/characters/<id>_<expression>.png */
+const EXPRESSIONS: Record<string, string[]> = {
+  su_qingwan: ['smile', 'cold', 'moved'],
+};
+
+/** swap the speaker's base sprite for the line's expression variant (outfit sprites are left alone) */
+function withExpression(src: string | undefined, node: VNNode): string | undefined {
+  if (!src || !node.expression || !node.speaker) return src;
+  if (!EXPRESSIONS[node.speaker]?.includes(node.expression)) return src;
+  const base = `/assets/characters/${node.speaker}.png`;
+  return src === base ? `/assets/characters/${node.speaker}_${node.expression}.png` : src;
+}
+
+/** expression variants share their base sprite's key, so switching faces doesn't re-run the enter animation */
+const spriteKey = (src?: string) => (src || '').replace(/_(smile|cold|moved)\.png$/, '.png');
+
 function resolveStageSprites(queue: VNNode[], idx: number): StageSprites {
+  const raw = resolveStageSpritesRaw(queue, idx);
+  const cur = queue[idx];
+  if (!cur?.expression) return raw;
+  return {
+    ...raw,
+    left: withExpression(raw.left, cur),
+    right: withExpression(raw.right, cur),
+    single: withExpression(raw.single, cur),
+  };
+}
+
+function resolveStageSpritesRaw(queue: VNNode[], idx: number): StageSprites {
   const cur = queue[idx];
   if (!cur) return { dual: false };
 
@@ -240,6 +275,33 @@ function resolveStageSprites(queue: VNNode[], idx: number): StageSprites {
   return { dual: false };
 }
 
+const HEROINE_IDS = new Set(['su_qingwan', 'lin_wanxing', 'shen_liuli', 'lu_zhiwei']);
+
+/** music follows the scene: a heroine talking → romance; 天枢 alerts / impacts nearby → tension; else lounge */
+function moodAt(queue: VNNode[], idx: number): BgmMood {
+  for (let i = idx; i >= Math.max(0, idx - 6); i -= 1) if (queue[i]?.mood) return queue[i].mood as BgmMood;
+  let heroine = 0;
+  let tense = 0;
+  for (let i = Math.max(0, idx - 3); i <= idx; i += 1) {
+    const n = queue[i];
+    if (!n) continue;
+    if (n.speaker && HEROINE_IDS.has(n.speaker)) heroine += 1;
+    if (n.effect === 'heartbeat') heroine += 1;
+    if (n.type === 'system_alert' || n.type === 'system_choice' || n.effect === 'impact' || n.effect === 'shake') tense += 1;
+  }
+  if (tense > 0 && tense >= heroine) return 'tension';
+  if (heroine > 0) return 'romance';
+  return 'lounge';
+}
+
+/** ifChosen / unlessChosen: callback lines that depend on earlier choices */
+function nodeActive(n: VNNode | undefined, chosen: Set<string>): boolean {
+  if (!n) return false;
+  if (n.ifChosen?.length && !n.ifChosen.some((id) => chosen.has(id))) return false;
+  if (n.unlessChosen?.length && n.unlessChosen.some((id) => chosen.has(id))) return false;
+  return true;
+}
+
 function resolveActiveBg(queue: VNNode[], idx: number, defaultBg: string): string {
   for (let i = idx; i >= 0; i -= 1) {
     const bg = queue[i]?.bg;
@@ -255,7 +317,11 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
   onNextEpisode,
   onOpenChat,
 }) => {
-  const { state, triggerBarrage, showError } = useGameStore();
+  const { state, triggerBarrage, showError, startStoryBeat, clearStoryBeat } = useGameStore();
+  const storyBeat = useGameStore((st) => st.storyBeat);
+  const activeMinigame = useGameStore((st) => st.activeMinigame);
+  /** index of the 「亲自上场」 node whose minigame is open right now */
+  const pendingBeatIdxRef = useRef<number | null>(null);
 
   const [queue, setQueue] = useState<VNNode[]>(() => script.nodes || []);
   const [nodeIdx, setNodeIdx] = useState(0);
@@ -276,6 +342,8 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
   const [activeBanner, setActiveBanner] = useState<{ id: number; text: string } | null>(null);
 
   const [effectTick, setEffectTick] = useState<{ id: number; kind: NonNullable<VNNode['effect']> } | null>(null);
+  /** short in-scene echo of what a choice just did (stance + effects), shown for a couple of seconds */
+  const [choiceEcho, setChoiceEcho] = useState<{ id: number; stance?: string; parts: string[] } | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [settlement, setSettlement] = useState<VNSettlementData | null>(null);
 
@@ -288,6 +356,19 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
   onExitRef.current = onExit;
 
   const userId = state?.user?.id;
+  /** everything picked so far: earlier chapters (server) + this playthrough */
+  const chosenSet = useMemo(
+    () => new Set<string>([...((state?.stories?.chosen as string[]) || []), ...chosenIds]),
+    [state?.stories?.chosen, chosenIds],
+  );
+  const nextActiveIdx = useCallback(
+    (q: VNNode[], from: number, chosen: Set<string>, skipResolved = true) => {
+      let i = from;
+      while (i < q.length && (!nodeActive(q[i], chosen) || (skipResolved && (q[i]?.type === 'system_choice' || q[i]?.type === 'minigame') && resolvedChoices[i]))) i += 1;
+      return i;
+    },
+    [resolvedChoices],
+  );
 
   useEffect(() => {
     const baseNodes = script.nodes || [];
@@ -330,7 +411,7 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
     lastEffectKeyRef.current = '';
     lastBannerKeyRef.current = '';
 
-    if (!saved) {
+    if (!saved && !script.recap) {
       const timer = setTimeout(() => setShowOpeningCard(false), 1250);
       return () => clearTimeout(timer);
     }
@@ -375,6 +456,22 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
 
   const activeBg = useMemo(() => resolveActiveBg(queue, nodeIdx, script.bg), [queue, nodeIdx, script.bg]);
   const stageSprites = useMemo(() => resolveStageSprites(queue, nodeIdx), [queue, nodeIdx]);
+  /** pure narration: characters step back so the scene itself is visible */
+  const recede = currentNode?.type === 'narration' && !currentNode.speaker;
+  const activeCg = currentNode?.cg || null;
+
+  // music follows the scene (App.tsx leaves the mood to us while a story is open)
+  const sceneMood = useMemo(() => moodAt(queue, nodeIdx), [queue, nodeIdx]);
+  useEffect(() => {
+    if (!settlement) setBgmMood(sceneMood);
+  }, [sceneMood, settlement]);
+
+  // a soft whoosh when the scene cuts to a new place
+  const lastBgRef = useRef<string>('');
+  useEffect(() => {
+    if (lastBgRef.current && lastBgRef.current !== activeBg && !showOpeningCard) playSceneShift();
+    lastBgRef.current = activeBg;
+  }, [activeBg, showOpeningCard]);
 
   // Lookahead preload: silently cache the next 3 nodes' backgrounds & portraits so transitions never flicker
   useEffect(() => {
@@ -387,21 +484,25 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
       prefetchImage(n.portrait);
       prefetchImage(n.leftSprite);
       prefetchImage(n.rightSprite);
+      prefetchImage(n.cg);
+      if (n.expression && n.speaker && EXPRESSIONS[n.speaker]?.includes(n.expression)) {
+        prefetchImage(`/assets/characters/${n.speaker}_${n.expression}.png`);
+      }
       if (n.speaker && SPEAKER_FALLBACK_SPRITE[n.speaker]) {
         prefetchImage(SPEAKER_FALLBACK_SPRITE[n.speaker]);
       }
     }
   }, [queue, nodeIdx, script.bg]);
 
-  const isLast = nodeIdx >= queue.length - 1;
+  const isLast = nextActiveIdx(queue, nodeIdx + 1, chosenSet) >= queue.length;
   const isTyping = fullText.length > 0 && typedCount < fullText.length;
 
   const prevStepIdx = useMemo(() => {
     for (let i = nodeIdx - 1; i >= 0; i -= 1) {
-      if (queue[i]?.type !== 'system_choice') return i;
+      if (queue[i]?.type !== 'system_choice' && queue[i]?.type !== 'minigame' && nodeActive(queue[i], chosenSet)) return i;
     }
     return -1;
-  }, [queue, nodeIdx]);
+  }, [queue, nodeIdx, chosenSet]);
 
   useEffect(() => {
     setPeekOpen(false);
@@ -473,7 +574,7 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
   }, [script.id, nodeIdx, currentNode, showOpeningCard, settlement, triggerBarrage]);
 
   useEffect(() => {
-    if (currentNode?.type === 'system_choice' && !resolvedChoices[nodeIdx]) {
+    if ((currentNode?.type === 'system_choice' || currentNode?.type === 'minigame') && !resolvedChoices[nodeIdx]) {
       setFastForward(false);
     }
   }, [currentNode, nodeIdx, resolvedChoices]);
@@ -523,10 +624,7 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
       return;
     }
 
-    let nextIdx = nodeIdx + 1;
-    while (nextIdx < queue.length && queue[nextIdx]?.type === 'system_choice' && resolvedChoices[nextIdx]) {
-      nextIdx += 1;
-    }
+    const nextIdx = nextActiveIdx(queue, nodeIdx + 1, chosenSet);
 
     if (nextIdx >= queue.length) {
       void finishPlayback(chosenIds, chosenOptions);
@@ -547,11 +645,13 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
     nodeIdx,
     queue,
     resolvedChoices,
+    nextActiveIdx,
+    chosenSet,
   ]);
 
   useEffect(() => {
     if (!autoPlay || showOpeningCard || showLog || showStatus || hideUi || settlement || submitting) return;
-    if (currentNode?.type === 'system_choice' && !resolvedChoices[nodeIdx]) return;
+    if ((currentNode?.type === 'system_choice' || currentNode?.type === 'minigame') && !resolvedChoices[nodeIdx]) return;
     if (isTyping) return;
     if (isLast) {
       setAutoPlay(false);
@@ -579,7 +679,7 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
 
   useEffect(() => {
     if (!fastForward || showOpeningCard || showLog || showStatus || hideUi || settlement || submitting) return;
-    if (currentNode?.type === 'system_choice' && !resolvedChoices[nodeIdx]) {
+    if ((currentNode?.type === 'system_choice' || currentNode?.type === 'minigame') && !resolvedChoices[nodeIdx]) {
       setFastForward(false);
       return;
     }
@@ -620,7 +720,7 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
     queue,
   ]);
 
-  const isUnansweredChoice = currentNode?.type === 'system_choice' && !resolvedChoices[nodeIdx];
+  const isUnansweredChoice = (currentNode?.type === 'system_choice' || currentNode?.type === 'minigame') && !resolvedChoices[nodeIdx];
 
   // desktop / PWA keyboard: Space or Enter advances, Esc closes the 天枢 panel or the log
   useEffect(() => {
@@ -669,6 +769,18 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
     [script.mode, script.alreadyCompleted, availableCash],
   );
 
+  useEffect(() => {
+    if (!storyBeat || activeMinigame) return;
+    const idx = pendingBeatIdxRef.current;
+    pendingBeatIdxRef.current = null;
+    const result = storyBeat.result;
+    clearStoryBeat();
+    // left the scene without finishing: the panel stays, so the player can try again or skip
+    if (idx === null || !result) return;
+    resolveBeat(idx, result.win ? 'win' : 'lose');
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [storyBeat, activeMinigame]);
+
   const handleBack = (e: React.MouseEvent) => {
     e.stopPropagation();
     if (prevStepIdx < 0) return;
@@ -708,6 +820,27 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
 
     playTap();
 
+    // echo the choice in the scene: its stance, and (first read only) what it brought
+    {
+      const r = opt.reward || {};
+      const parts: string[] = [];
+      if (!script.alreadyCompleted && (script.mode === 'main' || script.mode === 'stroll')) {
+        if (r.affectionHeroine && r.affectionGain) {
+          const hName = (state?.heroines || []).find((h: any) => h.id === r.affectionHeroine)?.name;
+          if (hName) parts.push(`${hName} 好感 +${r.affectionGain}`);
+        }
+        if (r.critMultiplier && cashCost > 0) parts.push(`${r.critMultiplier}× 返现`);
+        else if (r.cash) parts.push(`+${formatMoney(r.cash)}`);
+        if (r.sysPoints) parts.push(`天枢积分 +${r.sysPoints}`);
+      }
+      if (opt.stance || parts.length) {
+        const echoId = Date.now();
+        setChoiceEcho({ id: echoId, stance: opt.stance, parts });
+        if (r.affectionHeroine) playAffectionChime();
+        setTimeout(() => setChoiceEcho((cur) => (cur?.id === echoId ? null : cur)), 2600);
+      }
+    }
+
     const nextIds = [...chosenIds, opt.id];
     const nextOpts = [...chosenOptions, opt];
     setChosenIds(nextIds);
@@ -721,12 +854,46 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
         ...branchNodes,
         ...queue.slice(nodeIdx + 1),
       ];
+      const nextSet = new Set<string>([...chosenSet, opt.id]);
+      const target = nextActiveIdx(updatedQueue, nodeIdx + 1, nextSet, false);
       setQueue(updatedQueue);
-      setNodeIdx(nodeIdx + 1);
-    } else if (nodeIdx >= queue.length - 1) {
-      void finishPlayback(nextIds, nextOpts);
+      if (target >= updatedQueue.length) void finishPlayback(nextIds, nextOpts);
+      else setNodeIdx(target);
     } else {
-      setNodeIdx(nodeIdx + 1);
+      const nextSet = new Set<string>([...chosenSet, opt.id]);
+      const target = nextActiveIdx(queue, nodeIdx + 1, nextSet, false);
+      if (target >= queue.length) void finishPlayback(nextIds, nextOpts);
+      else setNodeIdx(target);
+    }
+  };
+
+  /** a story beat is settled (played or handed to 天枢): splice in its lines and move on */
+  const resolveBeat = (idx: number, outcome: 'win' | 'lose' | 'skip') => {
+    const node = queue[idx];
+    if (!node) return;
+    const lines = (outcome === 'win' ? node.winNodes : node.loseNodes) || [];
+    const marker: VNChoiceOption = {
+      id: `__beat_${node.id || idx}`,
+      label: outcome === 'win' ? `亲自上场 · ${node.title || ''}` : outcome === 'lose' ? '亲自上场 · 天枢接管收尾' : '交给天枢推演',
+    };
+    const updatedQueue = [...queue.slice(0, idx + 1), ...lines, ...queue.slice(idx + 1)];
+    setResolvedChoices((prev) => ({ ...prev, [idx]: marker }));
+    setQueue(updatedQueue);
+    const target = nextActiveIdx(updatedQueue, idx + 1, chosenSet, false);
+    if (target >= updatedQueue.length) void finishPlayback(chosenIds, chosenOptions);
+    else setNodeIdx(target);
+  };
+
+  const handleBeatChoice = (opt: VNChoiceOption) => {
+    if (!currentNode || currentNode.type !== 'minigame') return;
+    playTap();
+    if (opt.id === '__play' && currentNode.game) {
+      pendingBeatIdxRef.current = nodeIdx;
+      setAutoPlay(false);
+      setFastForward(false);
+      startStoryBeat({ id: currentNode.id || '', game: currentNode.game, title: currentNode.title || '亲自上场' });
+    } else {
+      resolveBeat(nodeIdx, 'skip');
     }
   };
 
@@ -788,11 +955,30 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
               src={activeBg}
               alt={script.title}
               initial={{ opacity: 0, scale: 1.03 }}
-              animate={{ opacity: 1, scale: 1 }}
+              animate={{ opacity: 1, scale: [1, 1.06], x: [0, -6] }}
               exit={{ opacity: 0 }}
-              transition={{ duration: 0.52, ease: 'easeOut' }}
-              className="absolute inset-0 w-full h-full object-cover brightness-[0.83]"
+              transition={{
+                opacity: { duration: 0.52, ease: 'easeOut' },
+                scale: { duration: 22, ease: 'linear', repeat: Infinity, repeatType: 'mirror' },
+                x: { duration: 22, ease: 'linear', repeat: Infinity, repeatType: 'mirror' },
+              }}
+              className={`absolute inset-0 w-full h-full object-cover transition-[filter] duration-500 ${recede ? 'brightness-[0.95]' : 'brightness-[0.83]'}`}
             />
+          </AnimatePresence>
+          {/* CG: a full-bleed illustration for a key moment, above the backdrop and in place of sprites */}
+          <AnimatePresence>
+            {activeCg && (
+              <motion.img
+                key={activeCg}
+                src={activeCg}
+                alt=""
+                initial={{ opacity: 0, scale: 1.04 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.7, ease: 'easeOut' }}
+                className="absolute inset-0 w-full h-full object-cover"
+              />
+            )}
           </AnimatePresence>
           <div className="absolute inset-0 vignette-stage pointer-events-none" />
           <div className="absolute inset-0 film-grain pointer-events-none" />
@@ -864,13 +1050,20 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
           className={`absolute inset-x-0 top-10 z-10 overflow-hidden transition-all duration-300 ${
             hideUi ? 'bottom-0' : 'bottom-[96px]'
           }`}
+          style={{
+            opacity: activeCg ? 0 : 1,
+            transform: recede ? 'scale(0.94) translateY(2%)' : 'none',
+            transformOrigin: '50% 100%',
+            filter: recede ? 'brightness(0.55) saturate(0.8)' : 'none',
+            transition: 'opacity .5s ease, transform .5s ease, filter .5s ease',
+          }}
         >
           {stageSprites.dual ? (
             <div className="relative w-full h-full">
               <AnimatePresence mode="wait">
                 {stageSprites.left && (
                   <motion.div
-                    key={`left-${stageSprites.left}`}
+                    key={`left-${spriteKey(stageSprites.left)}`}
                     initial={{ opacity: 0, x: -20 }}
                     animate={{
                       opacity: stageSprites.activeSide === 'right' ? 0.9 : 1,
@@ -906,7 +1099,7 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
               <AnimatePresence mode="wait">
                 {stageSprites.right && (
                   <motion.div
-                    key={`right-${stageSprites.right}`}
+                    key={`right-${spriteKey(stageSprites.right)}`}
                     initial={{ opacity: 0, x: 20 }}
                     animate={{
                       opacity: stageSprites.activeSide === 'left' ? 0.9 : 1,
@@ -944,7 +1137,7 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
               <AnimatePresence mode="wait">
                 {stageSprites.single && (
                   <motion.div
-                    key={`single-${stageSprites.single}`}
+                    key={`single-${spriteKey(stageSprites.single)}`}
                     initial={{ opacity: 0, y: 12 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: 6 }}
@@ -1107,6 +1300,29 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
           )}
         </AnimatePresence>
 
+        {/* 5b. Choice echo: stance + what it did, floating under the top bar */}
+        <AnimatePresence>
+          {choiceEcho && !settlement && !hideUi && (
+            <motion.div
+              key={choiceEcho.id}
+              initial={{ opacity: 0, y: -8 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -6 }}
+              transition={{ duration: 0.3 }}
+              className="absolute top-[52px] inset-x-0 z-[37] flex justify-center pointer-events-none px-4"
+            >
+              <div className="flex items-center gap-3 px-4 py-1.5 bg-[#06080E]/80 backdrop-blur-md border-y border-white/[0.08]">
+                <StanceTag stance={choiceEcho.stance} />
+                {choiceEcho.parts.map((p, i) => (
+                  <span key={i} className={`text-[12px] font-num ${p.includes('好感') ? 'text-[#FFC2D1]' : p.includes('积分') ? 'text-[#9AF4FB]' : 'text-[var(--champagne)]'}`}>
+                    {p}
+                  </span>
+                ))}
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+
         {/* 6a. 天枢 takes the centre of the screen: system alerts and choices */}
         <AnimatePresence>
           {!hideUi && !settlement && !showOpeningCard && currentNode?.type === 'system_alert' && (
@@ -1121,7 +1337,25 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
               }}
             />
           )}
-          {!hideUi && !settlement && !showOpeningCard && isUnansweredChoice && currentNode && (
+          {!hideUi && !settlement && !showOpeningCard && isUnansweredChoice && currentNode?.type === 'minigame' && (
+            <NarrativeChoicePanel
+              key={`beat-${nodeIdx}`}
+              node={{
+                ...currentNode,
+                type: 'system_choice',
+                title: currentNode.title,
+                options: [
+                  { id: '__play', label: currentNode.text || '亲自上场', stance: undefined },
+                  { id: '__skip', label: '交给天枢推演，直接看结果' },
+                ],
+              }}
+              kicker={`亲自上场${currentNode.rewardPoints ? ` · 赢下 +${currentNode.rewardPoints} 积分` : ''}`}
+              disabled={submitting}
+              isUnaffordable={() => false}
+              onChoose={handleBeatChoice}
+            />
+          )}
+          {!hideUi && !settlement && !showOpeningCard && isUnansweredChoice && currentNode && currentNode.type !== 'minigame' && (
             !tianshuAwakened || script.mode === 'biz_event' ? (
               <NarrativeChoicePanel
                 key={`choice-${nodeIdx}`}
@@ -1151,7 +1385,7 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
               key="dialogue-band"
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: 6 }}
+              exit={{ opacity: 0, transition: { duration: 0.06 } }}
               transition={{ duration: 0.2 }}
               className="relative z-30"
             >
@@ -1311,6 +1545,14 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
             {script.subtitle && script.subtitle !== script.sceneLabel && (
               <p className="text-[12.5px] text-[#DCE2F0] mt-3 leading-relaxed max-w-[280px] text-stroke-dark">{script.subtitle}</p>
             )}
+            {script.recap && (
+              <div className="mt-8 max-w-[300px] text-left">
+                <div className="label-en">PREVIOUSLY · 前情提要</div>
+                <div className="font-editorial text-[14px] font-black text-[var(--ivory-2)] mt-2">《{script.recap.title}》</div>
+                <p className="text-[12.5px] text-[#A9ADBA] leading-[1.85] mt-1.5">{script.recap.text}</p>
+                <div className="text-[11px] text-[#8C90A0] mt-4 text-center tracking-[0.3em]">轻触继续</div>
+              </div>
+            )}
           </motion.div>
         )}
       </AnimatePresence>
@@ -1357,6 +1599,7 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
             </div>
             <div className="flex-1 overflow-y-auto no-scrollbar px-5 py-4 space-y-4">
               {queue.slice(0, nodeIdx + 1).map((n, idx) => {
+                if (!nodeActive(n, chosenSet)) return null;
                 if (n.type === 'system_choice') {
                   const chosen = resolvedChoices[idx];
                   if (!chosen) return null;
@@ -1567,6 +1810,29 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
                           </motion.div>
                         ))}
                       </div>
+                    </motion.div>
+                  )}
+
+                  {/* what you chose this chapter, and how you tend to act */}
+                  {settlement.choices && settlement.choices.length > 0 && (
+                    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.55, duration: 0.5 }} className="space-y-2">
+                      <div className="label-en">CHOICES · 本幕抉择</div>
+                      {settlement.choices.map((c, i) => (
+                        <div key={i} className="flex items-start gap-2.5">
+                          <StanceTag stance={c.stance || undefined} className="shrink-0 mt-[3px]" />
+                          <p className="text-[12.5px] text-[#C9C3B6] leading-[1.7] line-clamp-2">{c.label}</p>
+                        </div>
+                      ))}
+                      {settlement.stanceTally && (
+                        <div className="flex items-center gap-3 pt-1 text-[11px] text-[#8C90A0]">
+                          <span>行事风格</span>
+                          {(['edge', 'wit', 'heart'] as const).map((k) => (
+                            <span key={k} className={STANCE[k].tone.split(' ')[0]}>
+                              {STANCE[k].zh} <span className="font-num">{settlement.stanceTally![k]}</span>
+                            </span>
+                          ))}
+                        </div>
+                      )}
                     </motion.div>
                   )}
 

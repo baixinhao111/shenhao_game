@@ -73,6 +73,12 @@ export const StoryView: React.FC = () => {
       cliffhanger: activeEpisode.cliffhanger,
       alreadyCompleted: isAlreadyDone,
     };
+    // 前情提要: back after half a day or more → remind the player where the last chapter left off
+    const prevEp = epIdx > 0 ? allEpisodes[epIdx - 1] : null;
+    const lastDoneAt = Number(state?.stories?.lastCompletedAt || 0);
+    if (!isAlreadyDone && prevEp && completedSet.has(prevEp.episodeId) && lastDoneAt > 0 && Date.now() - lastDoneAt > 12 * 3600 * 1000) {
+      script.recap = { title: prevEp.title, text: prevEp.cliffhanger || prevEp.summary || '' };
+    }
 
     const handleCompleteEpisode = async ({
       chosenIds,
@@ -161,6 +167,8 @@ export const StoryView: React.FC = () => {
         title: activeEpisode.title,
         reactionText: res.reactionText || res.resultText || chosenOptions[chosenOptions.length - 1]?.resultText,
         cliffhanger: res.cliffhanger || activeEpisode.cliffhanger,
+        choices: Array.isArray(res.choices) ? res.choices : undefined,
+        stanceTally: freshState?.stories?.stance,
         heroineId: unlockedHeroineObj?.id,
         heroineName: unlockedHeroineObj?.name,
         heroineAvatar: unlockedHeroineObj?.avatar,

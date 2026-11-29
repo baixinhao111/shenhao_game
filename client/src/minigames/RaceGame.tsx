@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { formatMoney } from '../lib/format';
 import { playLose, playPerfect, playTap, playTick } from '../lib/sound';
 import { useGameStore } from '../store/useGameStore';
-import { ResultStrip, Speech, Stage, StakePicker, useMgApi } from './Stage';
+import { ResultStrip, Speech, Stage, StakePicker, StoryBeatResult, StoryBeatStart, useMgApi, useStoryBeat } from './Stage';
 
 const STAKES = [100000, 500000, 2000000] as const;
 const STAKE_NAME = ['切磋赛', '对决', '豪赌'];
@@ -34,7 +34,8 @@ function judge(needle: number, center: number, zone: number): number {
 }
 
 export const RaceGame: React.FC = () => {
-  const { state, closeMinigame, flyReward, showError } = useGameStore();
+  const { state, closeMinigame, flyReward, showError, finishStoryBeat } = useGameStore();
+  const beat = useStoryBeat('race');
   const { busy, call } = useMgApi();
   const [session, setSession] = useState<RaceSession | null>(null);
   const [seg, setSeg] = useState(0);
@@ -70,7 +71,7 @@ export const RaceGame: React.FC = () => {
 
   const start = async (stake: number) => {
     clearTimers();
-    const res = await call<any>('/mg/race/start', { stake });
+    const res = await call<any>('/mg/race/start', beat ? { story: beat.id } : { stake });
     if (!res) return;
     setSession(res.session);
     setHits([]);
@@ -143,6 +144,11 @@ export const RaceGame: React.FC = () => {
     setResult(res.result);
     // show the server's judgement (it is the one that counts)
     if (Array.isArray(res.result.accs)) setHits(res.result.accs);
+    if (res.result.story) {
+      finishStoryBeat({ win: res.result.win, rewardPoints: res.result.rewardPoints, firstWin: res.result.firstWin });
+      if (!res.result.win) playLose();
+      return;
+    }
     if (res.result.win) {
       const r = bannerRef.current?.getBoundingClientRect();
       flyReward(res.result.payout, r ? { x: r.left + r.width / 2, y: r.top + r.height / 2 } : undefined);
@@ -207,17 +213,21 @@ export const RaceGame: React.FC = () => {
           <div className="text-[11.5px] text-[#B3B6C2] text-stroke-dark">
             你的座驾：<span className="text-[#EADBB8] font-bold">{equipped?.name}</span> · 马力 {equipped?.racePower || 10}
           </div>
-          <StakePicker
-            options={STAKES}
-            busy={busy}
-            onPick={start}
-            render={(v, i) => (
-              <>
-                <span className="font-editorial text-[13.5px]">{STAKE_NAME[i]}</span>
-                <span className="font-num text-[11.5px]">押 {formatMoney(v)}</span>
-              </>
-            )}
-          />
+          {beat ? (
+            <StoryBeatStart title={beat.title} busy={busy} onStart={() => void start(0)} />
+          ) : (
+            <StakePicker
+              options={STAKES}
+              busy={busy}
+              onPick={start}
+              render={(v, i) => (
+                <>
+                  <span className="font-editorial text-[13.5px]">{STAKE_NAME[i]}</span>
+                  <span className="font-num text-[11.5px]">押 {formatMoney(v)}</span>
+                </>
+              )}
+            />
+          )}
         </div>
       )}
 
@@ -358,7 +368,20 @@ export const RaceGame: React.FC = () => {
             )}
           </div>
 
-          {result && (
+          {result && result.story && (
+            <div onPointerDown={(e) => e.stopPropagation()}>
+              <StoryBeatResult
+                win={result.win}
+                firstWin={result.firstWin}
+                rewardPoints={result.rewardPoints}
+                onRetry={() => {
+                  setSession(null);
+                  setResult(null);
+                }}
+              />
+            </div>
+          )}
+          {result && !result.story && (
             <div onPointerDown={(e) => e.stopPropagation()}>
               <ResultStrip
                 win={result.win}

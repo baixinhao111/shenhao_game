@@ -5,7 +5,7 @@ import { apiRequest } from '../lib/api';
 import { formatMoney } from '../lib/format';
 import { playLose, playSystemPing, playTap, playTick } from '../lib/sound';
 import { useGameStore } from '../store/useGameStore';
-import { ResultStrip, Speech, Stage, StakePicker, useMgApi } from './Stage';
+import { ResultStrip, Speech, Stage, StakePicker, StoryBeatResult, StoryBeatStart, useMgApi, useStoryBeat } from './Stage';
 
 const AMOUNTS = [100000, 300000, 1000000] as const;
 const LEVERAGES = [
@@ -106,7 +106,8 @@ const Sparkline: React.FC<{ data: number[]; up: boolean }> = ({ data, up }) => {
 };
 
 export const StockGame: React.FC = () => {
-  const { state, closeMinigame, flyReward } = useGameStore();
+  const { state, closeMinigame, flyReward, finishStoryBeat } = useGameStore();
+  const beat = useStoryBeat('stock');
   const { busy, call } = useMgApi();
   const [quotes, setQuotes] = useState<Quote[]>([]);
   const [tipMeta, setTipMeta] = useState<TipMeta | null>(null);
@@ -219,6 +220,11 @@ export const StockGame: React.FC = () => {
     });
     setTick(res.result.tick);
     if (res.market) applyMarket(res.market);
+    if (res.result.story) {
+      finishStoryBeat({ win: res.result.win, rewardPoints: res.result.rewardPoints, firstWin: res.result.firstWin });
+      if (!res.result.win) playLose();
+      return;
+    }
     const rect = pnlRef.current?.getBoundingClientRect();
     if (res.result.profit > 0) flyReward(res.result.payout, rect ? { x: rect.left + rect.width / 2, y: rect.top + 20 } : undefined);
     else playLose();
@@ -287,7 +293,7 @@ export const StockGame: React.FC = () => {
 
   const open = async (amount: number) => {
     if (!pick) return;
-    const res = await call<any>('/mg/stock/open', { stockId: pick, direction: dir, amount, leverage });
+    const res = await call<any>('/mg/stock/open', { stockId: pick, direction: dir, amount, leverage, ...(beat ? { story: beat.id } : {}) });
     if (!res) return;
     closingRef.current = false;
     setResult(null);
@@ -544,7 +550,15 @@ export const StockGame: React.FC = () => {
               </div>
             </div>
 
-            <StakePicker
+            {beat && (
+              <StoryBeatStart
+                title={beat.title}
+                note="剧情演出，用的是盛世托管的虚拟仓位，不动你的现金。先选好股票和方向，平仓时浮盈就算赢下这一段。"
+                busy={busy || !pick}
+                onStart={() => void open(AMOUNTS[1])}
+              />
+            )}
+            {!beat && <StakePicker
               options={AMOUNTS}
               busy={busy || !pick}
               onPick={open}
@@ -554,7 +568,7 @@ export const StockGame: React.FC = () => {
                   <span className="font-num text-[12px]">{formatMoney(v)}</span>
                 </>
               )}
-            />
+            />}
           </div>
         </div>
       )}
@@ -813,6 +827,17 @@ export const StockGame: React.FC = () => {
                 </button>
               </div>
             </div>
+          ) : result.story ? (
+            <StoryBeatResult
+              win={result.win}
+              firstWin={result.firstWin}
+              rewardPoints={result.rewardPoints}
+              onRetry={() => {
+                setSession(null);
+                setResult(null);
+                setAlertInfo(null);
+              }}
+            />
           ) : (
             <ResultStrip
               win={result.profit >= 0}

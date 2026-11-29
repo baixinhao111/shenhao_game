@@ -270,3 +270,47 @@ export function StakePicker<T extends number>({
     </div>
   );
 }
+
+// ======================================================================
+// Story mode (剧情「亲自上场」): the same scene, no stake, reports back to the story
+// ======================================================================
+
+/** the active story beat if this scene was opened from the main story */
+export function useStoryBeat(game: 'race' | 'live' | 'stock') {
+  const beat = useGameStore((s) => s.storyBeat);
+  return beat && beat.game === game ? beat : null;
+}
+
+/** replaces the stake picker in a story run */
+export const StoryBeatStart: React.FC<{ title: string; note?: string; busy?: boolean; onStart: () => void }> = ({ title, note, busy, onStart }) => (
+  <div className="space-y-2.5">
+    <div className="smoke-glass tick-corners px-4 py-3">
+      <div className="label-en">STORY · 亲自上场</div>
+      <div className="font-editorial text-[16px] font-black text-[var(--ivory-2)] mt-1">{title}</div>
+      <p className="text-[12px] text-[#A9ADBA] leading-relaxed mt-1">{note || '剧情演出，不消耗资金。赢下这一段另有天枢积分；输了也不要紧，剧情照常往下走。'}</p>
+    </div>
+    <button disabled={busy} onClick={onStart} className="btn-champagne w-full py-3 text-[15px] font-editorial tracking-[0.3em]">
+      上场
+    </button>
+  </div>
+);
+
+/** result strip for a story run: back to the story, or try again after a loss */
+export const StoryBeatResult: React.FC<{
+  win: boolean;
+  firstWin?: boolean;
+  rewardPoints?: number;
+  onRetry: () => void;
+}> = ({ win, firstWin, rewardPoints, onRetry }) => {
+  const closeMinigame = useGameStore((s) => s.closeMinigame);
+  return (
+    <ResultStrip
+      win={win}
+      title={win ? '这一段，你亲手拿下了' : '天枢接管了收尾'}
+      line={win ? (firstWin && rewardPoints ? `天枢积分 +${rewardPoints}` : '剧情会记住这一刻') : '可以再试一次，也可以直接回到剧情'}
+      formatAmount={(n) => String(n)}
+      primary={{ label: '回到剧情', onClick: closeMinigame }}
+      secondary={win ? undefined : { label: '再试一次', onClick: onRetry }}
+    />
+  );
+};

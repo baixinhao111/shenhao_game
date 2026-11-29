@@ -5,7 +5,7 @@ import { PortraitAvatar } from '../components/PortraitAvatar';
 import { formatMoney } from '../lib/format';
 import { playCritExplosion, playLose, playPerfect, playSystemPing, playTap, playTick } from '../lib/sound';
 import { useGameStore } from '../store/useGameStore';
-import { ResultStrip, Speech, Stage, StakePicker, useMgApi } from './Stage';
+import { ResultStrip, Speech, Stage, StakePicker, StoryBeatResult, StoryBeatStart, useMgApi, useStoryBeat } from './Stage';
 
 const BUDGETS = [300000, 1500000, 5000000] as const;
 type Gift = 'heart' | 'carnival' | 'finisher';
@@ -42,7 +42,8 @@ function barAt(s: LiveSession, actions: Array<{ t: number; type: Gift }>, t: num
 }
 
 export const LiveGame: React.FC = () => {
-  const { closeMinigame, flyReward, triggerBarrage, showError } = useGameStore();
+  const { closeMinigame, flyReward, triggerBarrage, showError, finishStoryBeat } = useGameStore();
+  const beat = useStoryBeat('live');
   const { busy, call } = useMgApi();
   const [session, setSession] = useState<LiveSession | null>(null);
   const [now, setNow] = useState(0);
@@ -56,7 +57,7 @@ export const LiveGame: React.FC = () => {
   const actionsRef = useRef<Array<{ t: number; type: Gift }>>([]);
 
   const start = async (budget: number) => {
-    const res = await call<any>('/mg/live/start', { budget });
+    const res = await call<any>('/mg/live/start', beat ? { story: beat.id } : { budget });
     if (!res) return;
     finishedRef.current = false;
     seenOppRef.current = 0;
@@ -129,6 +130,7 @@ export const LiveGame: React.FC = () => {
       return;
     }
     setResult(res.result);
+    if (res.result.story) finishStoryBeat({ win: res.result.win, rewardPoints: res.result.rewardPoints, firstWin: res.result.firstWin });
     if (res.result.win) {
       triggerBarrage('gold', ['卧槽神豪大哥空降！！', '最后那一下反偷塔绝了！', '对面榜一破防了哈哈哈', '琉璃眼眶都红了']);
       playSystemPing();
@@ -186,17 +188,21 @@ export const LiveGame: React.FC = () => {
               小心心随手点，嘉年华在「双倍时刻」砸，绝杀留给对面的偷塔。
             </div>
           </div>
-          <StakePicker
-            options={BUDGETS}
-            busy={busy}
-            onPick={start}
-            render={(v, i) => (
-              <>
-                <span className="font-editorial text-[13.5px]">{['小试牛刀', '撑场', '包场'][i]}</span>
-                <span className="font-num text-[11.5px]">预算 {formatMoney(v)}</span>
-              </>
-            )}
-          />
+          {beat ? (
+            <StoryBeatStart title={beat.title} busy={busy} onStart={() => void start(0)} />
+          ) : (
+            <StakePicker
+              options={BUDGETS}
+              busy={busy}
+              onPick={start}
+              render={(v, i) => (
+                <>
+                  <span className="font-editorial text-[13.5px]">{['小试牛刀', '撑场', '包场'][i]}</span>
+                  <span className="font-num text-[11.5px]">预算 {formatMoney(v)}</span>
+                </>
+              )}
+            />
+          )}
         </div>
       )}
 
@@ -352,6 +358,16 @@ export const LiveGame: React.FC = () => {
                 </button>
               </div>
             </div>
+          ) : result.story ? (
+            <StoryBeatResult
+              win={result.win}
+              firstWin={result.firstWin}
+              rewardPoints={result.rewardPoints}
+              onRetry={() => {
+                setSession(null);
+                setResult(null);
+              }}
+            />
           ) : (
             <ResultStrip
               win={result.win}

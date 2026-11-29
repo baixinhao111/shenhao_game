@@ -541,6 +541,29 @@ export function resolveHeroineLocations(userId: number): Record<string, { distri
  * withStory: include the full story script (≈0.5MB). Only /state, login and register send it;
  * write endpoints leave it out and the client keeps its copy (see applyServerState).
  */
+/** option id → stance, built once per content load */
+let stanceIndex: { version: number; map: Map<string, string> } | null = null;
+function storyStanceTally(chosen: string[]): { edge: number; wit: number; heart: number } {
+  const version = getContentVersion();
+  if (!stanceIndex || stanceIndex.version !== version) {
+    const map = new Map<string, string>();
+    const walk = (nodes: any[]) => {
+      for (const n of nodes || []) for (const o of n?.options || []) {
+        if (o?.id && o?.stance) map.set(o.id, o.stance);
+        walk(o?.branchNodes);
+      }
+    };
+    for (const v of getContent().stories.volumes) for (const e of v.episodes) walk(e.nodes);
+    stanceIndex = { version, map };
+  }
+  const out = { edge: 0, wit: 0, heart: 0 };
+  for (const id of chosen) {
+    const st = stanceIndex.map.get(id) as keyof typeof out | undefined;
+    if (st && st in out) out[st] += 1;
+  }
+  return out;
+}
+
 export function buildFullGameState(userId: number, opts: { withStory?: boolean } = {}) {
   const content = getContent();
   const user = queryOne<any>('SELECT id, username, nickname, is_admin, created_at FROM users WHERE id = ?', [userId]);
@@ -551,6 +574,7 @@ export function buildFullGameState(userId: number, opts: { withStory?: boolean }
 
   const progressRows = queryAll<any>('SELECT * FROM player_progress WHERE user_id = ?', [userId]);
   const completedEpisodes = progressRows.map((r) => r.episode_id);
+  const storyChosen: string[] = progressRows.flatMap((r: any) => String(r.choice_id || '').split(',').filter(Boolean));
 
   const heroineLocs = resolveHeroineLocations(userId);
   const unreadChatMap = getUnreadChatMap(userId);
@@ -817,6 +841,12 @@ export function buildFullGameState(userId: number, opts: { withStory?: boolean }
     },
     stories: {
       ...(opts.withStory ? { volumes: content.stories.volumes } : {}),
+      /** option ids picked in completed chapters: later chapters show callback lines (ifChosen) */
+      chosen: storyChosen,
+      /** when the latest chapter was finished (drives the 前情提要 card) */
+      lastCompletedAt: progressRows.reduce((m: number, r: any) => Math.max(m, Number(r.completed_at || 0)), 0),
+      /** how the player tends to act: 锋 edge / 谋 wit / 情 heart */
+      stance: storyStanceTally(storyChosen),
       contentVersion: getContentVersion(),
       completedEpisodes,
       nextEpisodeId: nextEpisode?.episodeId || null,
