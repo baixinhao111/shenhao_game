@@ -118,7 +118,8 @@
               "leftSprite": "/assets/characters/protagonist_early.png",
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
-              "text": "就在这儿说吧，干净利落。陆沉，我们分手。你人很好，也肯吃苦，可我今年二十五了，替自己算过一笔账——跟着你，三十岁前连外环老破小的首付都够不着。"
+              "text": "就在这儿说吧，干净利落。陆沉，我们分手。你人很好，也肯吃苦，可我今年二十五了，替自己算过一笔账——跟着你，三十岁前连外环老破小的首付都够不着。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -129,7 +130,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "text": "十八平隔断间，梅雨季墙皮往下掉灰，夏天空调外机轰鸣到半夜两点。你能熬，我不想再拿最好的几年去熬菜市场的几毛差价。体面点，好聚好散，行吗？",
-              "cg": "/assets/story/cg/cg_ep001.jpg"
+              "cg": "/assets/story/cg/cg_ep001.jpg",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -166,7 +168,8 @@
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
               "innerThought": "一个穿地摊冲锋衣的穷鬼，也敢在雨里跟老子扯什么十一万？正好在梦瑶面前把他踩服气，省得日后阴魂不散。",
-              "text": "行了哥们儿，跟女人抠搜几万块旧账，不嫌丢人？梦瑶心软怕伤你自尊，我替她讲白了——你熬穿胃攒三年的死工资，还不够我带她在外滩开两瓶香槟。"
+              "text": "行了哥们儿，跟女人抠搜几万块旧账，不嫌丢人？梦瑶心软怕伤你自尊，我替她讲白了——你熬穿胃攒三年的死工资，还不够我带她在外滩开两瓶香槟。",
+              "expression": "smug"
             },
             {
               "type": "narration",
@@ -191,7 +194,8 @@
               "leftSprite": "/assets/characters/protagonist_early.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "喏，二百块，算补你蛋糕加跑腿费。明早十点半，我还要带梦瑶去外滩超跑中心提那台曜石黑 911 Turbo S，真没工夫陪你在这儿淋雨演苦情戏。"
+              "text": "喏，二百块，算补你蛋糕加跑腿费。明早十点半，我还要带梦瑶去外滩超跑中心提那台曜石黑 911 Turbo S，真没工夫陪你在这儿淋雨演苦情戏。",
+              "expression": "smug"
             },
             {
               "type": "narration",
@@ -208,7 +212,8 @@
               "leftSprite": "/assets/characters/protagonist_early.png",
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
-              "text": "陆沉，别跟天宇较劲，没意思。存折里你的那份我记着，以后宽裕了慢慢转你。赶紧回去冲个热水澡吧，别冻病了。"
+              "text": "陆沉，别跟天宇较劲，没意思。存折里你的那份我记着，以后宽裕了慢慢转你。赶紧回去冲个热水澡吧，别冻病了。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -938,7 +943,8 @@
               "activeSide": "right",
               "innerThought": "十年没见，眉眼和当年陆先生出事前几乎一模一样。吃了三年苦，眼底却没染上半点怨气或怯意——先生当年赌对了。",
               "text": "陆少爷，十年静默期满。属下陈默，曾任令尊陆渊先生贴身副手，奉「零号静默协议」守约十年，今日准时前来报到。",
-              "cg": "/assets/story/cg/cg_ep002.jpg"
+              "cg": "/assets/story/cg/cg_ep002.jpg",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -1067,7 +1073,8 @@
               "leftSprite": "/assets/characters/protagonist_early.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "right",
-              "text": "陆先生一针见血。那不是老天白给的魔术，而是陆渊先生亲自写进底层合约的「实业杠杆试炼」。"
+              "text": "陆先生一针见血。那不是老天白给的魔术，而是陆渊先生亲自写进底层合约的「实业杠杆试炼」。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -1316,7 +1323,8 @@
               "leftSprite": "/assets/characters/protagonist_early.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "right",
-              "text": "陆先生，外滩与陆家湾都是极看衣冠分寸的地方。青石巷东头拐进第三条弄堂，有家无匾的「沈记老裁缝铺」——十年前陆渊先生曾在那儿存过两匹顶料，老师傅认得您口袋里那块表。"
+              "text": "陆先生，外滩与陆家湾都是极看衣冠分寸的地方。青石巷东头拐进第三条弄堂，有家无匾的「沈记老裁缝铺」——十年前陆渊先生曾在那儿存过两匹顶料，老师傅认得您口袋里那块表。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -1536,7 +1544,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "老师傅，您替我留了十年料子，又起早改到合身。这笔工费与保管费，理应按海城顶格规矩结清。"
+              "text": "老师傅，您替我留了十年料子，又起早改到合身。这笔工费与保管费，理应按海城顶格规矩结清。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -1722,7 +1731,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/npc/zhou.webp",
               "activeSide": "left",
-              "text": "晚辈陆沉，久仰周老在城南古玩行的名望。顺路讨杯热茶，不打扰您清静吧？"
+              "text": "晚辈陆沉，久仰周老在城南古玩行的名望。顺路讨杯热茶，不打扰您清静吧？",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -1807,7 +1817,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "老头，西巷口阿坤刚收进来的「明成化残片」，釉面氢氟酸做旧做得跟刷了清漆似的，拿回去砸他招牌够不够？"
+              "text": "老头，西巷口阿坤刚收进来的「明成化残片」，釉面氢氟酸做旧做得跟刷了清漆似的，拿回去砸他招牌够不够？",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -1825,7 +1836,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "innerThought": "等等……刚才扫过我蓝牙频段的那截超短波握手信号，怎么跟父母实验室那本焦黑手稿里的加密报头一模一样？！这男的到底是什么来头？",
-              "text": "喂，大早上穿着沈记老裁缝的新羊绒跑来喝老茶，手机里却藏着怪频段——这位新晋大老板，城南水深，走路当心别踩进别人的局里。"
+              "text": "喂，大早上穿着沈记老裁缝的新羊绒跑来喝老茶，手机里却藏着怪频段——这位新晋大老板，城南水深，走路当心别踩进别人的局里。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -2168,7 +2180,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "innerThought": "拍完这张发朋友圈，以前那些暗里笑话我跟着陆沉住老巷的同学，今天全得闭嘴……可天宇怎么还在盯着手机看，银行回执还没到吗？",
-              "text": "天宇，这台黑金配色真衬外滩江景。你快把尾款刷了，我一会儿还得挑角度多拍两张交车照呢。"
+              "text": "天宇，这台黑金配色真衬外滩江景。你快把尾款刷了，我一会儿还得挑角度多拍两张交车照呢。",
+              "expression": "smile"
             },
             {
               "type": "thought",
@@ -2219,7 +2232,8 @@
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
               "effect": "shake",
-              "text": "哟，这不是昨晚高架底下送蛋糕那位吗？从城南二手市场租了件黑大衣，真敢往外滩保时捷中心钻了？嫌昨晚泥水里那二百块少，今天追到这儿碰瓷？"
+              "text": "哟，这不是昨晚高架底下送蛋糕那位吗？从城南二手市场租了件黑大衣，真敢往外滩保时捷中心钻了？嫌昨晚泥水里那二百块少，今天追到这儿碰瓷？",
+              "expression": "smug"
             },
             {
               "type": "narration",
@@ -2263,7 +2277,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "innerThought": "快走吧陆沉……这么多看车的人举着手机，你再被天宇当众轰出去，连带着我跟你处过三年都要被外滩圈子笑死！",
-              "text": "陆沉，别在这儿自取其辱行吗？这车落地两百三十八万，不是你跑外卖一辈子摸得着的东西。你现在体面走出去，昨晚的事我就当没发生过。"
+              "text": "陆沉，别在这儿自取其辱行吗？这车落地两百三十八万，不是你跑外卖一辈子摸得着的东西。你现在体面走出去，昨晚的事我就当没发生过。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -2273,7 +2288,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "left",
-              "text": "白梦瑶，你想多了。我今天进这扇门，不是来看你的。"
+              "text": "白梦瑶，你想多了。我今天进这扇门，不是来看你的。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -2290,7 +2306,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "不是来看梦瑶，难道你兜里揣着两百万来抢老子的 911？保安！过来把这不知死活的家伙请出去！"
+              "text": "不是来看梦瑶，难道你兜里揣着两百万来抢老子的 911？保安！过来把这不知死活的家伙请出去！",
+              "expression": "angry"
             },
             {
               "type": "narration",
@@ -2514,7 +2531,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "十点三十分零二秒，意向锁单已按章失效。李经理，这台曜石黑 911 Turbo S 我现在要了——现场先刷一百万锁单款，尾款私行通道同步结清，今天直接开走。"
+              "text": "十点三十分零二秒，意向锁单已按章失效。李经理，这台曜石黑 911 Turbo S 我现在要了——现场先刷一百万锁单款，尾款私行通道同步结清，今天直接开走。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -2539,7 +2557,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "哈！装模作样拿张网上三十块买的假金属卡唬谁呢？李经理你快刷！待会儿 POS 机报余额不足，老子亲手拍视频让他火遍海城！"
+              "text": "哈！装模作样拿张网上三十块买的假金属卡唬谁呢？李经理你快刷！待会儿 POS 机报余额不足，老子亲手拍视频让他火遍海城！",
+              "expression": "smug"
             },
             {
               "type": "dialogue",
@@ -2729,7 +2748,8 @@
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
               "innerThought": "不可能！他昨天还在高架底下骑电瓶车送外卖，哪来的一百万私行黑卡？！要让海城圈子知道我赵天宇被情敌当众截胡了 911，我以后还怎么抬头？！",
-              "text": "不可能！POS 机出故障了！一个送外卖的穷酸怎么可能刷出一百万？！李经理，你是不是跟他串通演戏坑老子？！"
+              "text": "不可能！POS 机出故障了！一个送外卖的穷酸怎么可能刷出一百万？！李经理，你是不是跟他串通演戏坑老子？！",
+              "expression": "panic"
             },
             {
               "type": "dialogue",
@@ -2757,7 +2777,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "innerThought": "两百三十八万的车，他眨都不眨就刷卡开走了……昨晚高架底下我算了半天账说他买不起外环首付，我到底亲手推开了什么人……",
-              "text": "陆沉……你、你怎么会有这么多钱？昨晚你为什么不告诉我……我不是故意要那样说你的，我是真的怕了，陆沉，我们能不能找个地方谈谈……"
+              "text": "陆沉……你、你怎么会有这么多钱？昨晚你为什么不告诉我……我不是故意要那样说你的，我是真的怕了，陆沉，我们能不能找个地方谈谈……",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -2774,7 +2795,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "left",
-              "text": "昨晚在高架桥下，你替自己算过账，也把体面要走了。泥水里那两百块归赵少，这台 911 归我。以后路归路、桥归桥，别再喊我名字。"
+              "text": "昨晚在高架桥下，你替自己算过账，也把体面要走了。泥水里那两百块归赵少，这台 911 归我。以后路归路、桥归桥，别再喊我名字。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -2791,7 +2813,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "姓陆的，别以为不知从哪儿骗了笔黑钱就能在海城横着走！下午两点盛世子公司那边王强给你备的好戏还在后头，咱走着瞧！"
+              "text": "姓陆的，别以为不知从哪儿骗了笔黑钱就能在海城横着走！下午两点盛世子公司那边王强给你备的好戏还在后头，咱走着瞧！",
+              "expression": "angry"
             },
             {
               "type": "dialogue",
@@ -2801,7 +2824,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "left",
-              "text": "放心，下午两点我准时到。赵少记得多提醒令尊盯紧城西项目的财务账本。"
+              "text": "放心，下午两点我准时到。赵少记得多提醒令尊盯紧城西项目的财务账本。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -2875,7 +2899,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "谢了小周，安心回工位做事。今天走不出三十二层的人，不会是我。"
+              "text": "谢了小周，安心回工位做事。今天走不出三十二层的人，不会是我。",
+              "expression": "smile"
             },
             {
               "type": "thought",
@@ -2952,7 +2977,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/wang_qiang.png",
               "activeSide": "left",
-              "text": "报警挺好的，正好省得我待会儿自己跑经侦支队。不过报案之前，法务先生有没有亲眼核对过那张所谓「我亲笔签字」的原件？"
+              "text": "报警挺好的，正好省得我待会儿自己跑经侦支队。不过报案之前，法务先生有没有亲眼核对过那张所谓「我亲笔签字」的原件？",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -3581,7 +3607,8 @@
               "name": "苏清婉",
               "role": "盛世资本执行总裁",
               "sprite": "/assets/characters/su_qingwan.png",
-              "text": "动作真快。王强刚进内审室不到半小时，二叔的发难函就压到桌上了……"
+              "text": "动作真快。王强刚进内审室不到半小时，二叔的发难函就压到桌上了……",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -3706,7 +3733,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "刚在附近办完点私事，顺路来吃宵夜。如果不嫌拼桌唐突，苏总介意我坐对面吗？"
+              "text": "刚在附近办完点私事，顺路来吃宵夜。如果不嫌拼桌唐突，苏总介意我坐对面吗？",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -3734,7 +3762,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "前天在三十二层会议室，你助理给你备的永远是温白开而不是黑咖啡；刚才你坐这儿五分钟，连桌上的辣椒油罐都没碰过。猜起来不算难。"
+              "text": "前天在三十二层会议室，你助理给你备的永远是温白开而不是黑咖啡；刚才你坐这儿五分钟，连桌上的辣椒油罐都没碰过。猜起来不算难。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -3779,7 +3808,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "十年前父亲还没病倒的时候，逢深秋下雨，他偶尔会避开司机，独自带我来青石巷喝碗清汤面。他说陆家湾的账算得太精，人容易忘本。"
+              "text": "十年前父亲还没病倒的时候，逢深秋下雨，他偶尔会避开司机，独自带我来青石巷喝碗清汤面。他说陆家湾的账算得太精，人容易忘本。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -3814,7 +3844,8 @@
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
               "innerThought": "他连二叔在董事局发难都猜到了……其实压得我整夜睡不着的，从来不是签批权，而是我暗查到的 2016 年交割旧档——盛世当年低价吃下陆氏资产跻身一线，若二叔真在底稿里动过手脚，苏家背着的就不是商战，而是原罪。",
-              "text": "他联合几位元老，拿王强被查引起的供应链停工说事，想趁机收走我手里一半的项目审批权，还把十年前盛世重组时的旧章程搬出来压我。"
+              "text": "他联合几位元老，拿王强被查引起的供应链停工说事，想趁机收走我手里一半的项目审批权，还把十年前盛世重组时的旧章程搬出来压我。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -4055,7 +4086,8 @@
               "role": "天枢首席执行管家",
               "sprite": "/assets/characters/chen_mo.png",
               "innerThought": "雇外围狗仔拍陆先生的座上宾，苏文渊这只老狐狸倒是自己把把柄送上门来了。",
-              "text": "二位，未经许可偷拍并受雇编造商界诽谤材料，数额够你们在看守所过完这个冬天。存储卡交出来，谁付的定金写清楚，现在立刻滚出城南。"
+              "text": "二位，未经许可偷拍并受雇编造商界诽谤材料，数额够你们在看守所过完这个冬天。存储卡交出来，谁付的定金写清楚，现在立刻滚出城南。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -4110,7 +4142,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "几个不长眼的镜头罢了，怕吵了你吃面，让家里跑腿的顺手打发走了。照片和转账留痕我替你收着，明天若有人在董事局乱说话，随时可以拿去堵嘴。"
+              "text": "几个不长眼的镜头罢了，怕吵了你吃面，让家里跑腿的顺手打发走了。照片和转账留痕我替你收着，明天若有人在董事局乱说话，随时可以拿去堵嘴。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -4331,7 +4364,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "干得漂亮，先压在手里，等苏文渊什么时候在盛世发大难，我们再替苏清婉把这份礼送到董事局桌面上。"
+              "text": "干得漂亮，先压在手里，等苏文渊什么时候在盛世发大难，我们再替苏清婉把这份礼送到董事局桌面上。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -4458,7 +4492,8 @@
               "name": "林晚星",
               "role": "海大音乐系大三 · 兼职店员",
               "sprite": "/assets/characters/lin_wanxing.png",
-              "text": "同学不好意思，前面还有四位同学已经点好单了。您先在这边扫码排队，轮到您的号我马上帮您做。"
+              "text": "同学不好意思，前面还有四位同学已经点好单了。您先在这边扫码排队，轮到您的号我马上帮您做。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -4524,7 +4559,8 @@
               "role": "海大音乐系大三 · 兼职店员",
               "sprite": "/assets/characters/lin_wanxing.png",
               "innerThought": "妈妈下周还要开靶向药，我绝不能丢了这份兼职，更不能被他们胡闹到学院里……但我没做错，就算赔干洗费，我也绝不可能给这种人下跪。",
-              "text": "鞋面沾了饮品，如果按责任算该我出专业精洗费，我会照价承担。但门口和吧台都有高清监控，是谁先越过排队线伸手拐人，调出来一看就清清楚楚——我不会下跪，更不会任由你漫天要价。"
+              "text": "鞋面沾了饮品，如果按责任算该我出专业精洗费，我会照价承担。但门口和吧台都有高清监控，是谁先越过排队线伸手拐人，调出来一看就清清楚楚——我不会下跪，更不会任由你漫天要价。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -4562,7 +4598,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "left",
-              "text": "把手机放下来。公共经营场所强行拍摄未成年或在校学生并言语胁迫，属于侵犯肖像权与寻衅滋事，你们两位真打算把这段视频当证据留给派出所吗？"
+              "text": "把手机放下来。公共经营场所强行拍摄未成年或在校学生并言语胁迫，属于侵犯肖像权与寻衅滋事，你们两位真打算把这段视频当证据留给派出所吗？",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -4784,7 +4821,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
-              "text": "店长，那套冷萃壶的差价六百块，按店里规矩先记我账上吧，月底从我的兼职排班里扣就行，别让您替我担责。"
+              "text": "店长，那套冷萃壶的差价六百块，按店里规矩先记我账上吧，月底从我的兼职排班里扣就行，别让您替我担责。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -4794,7 +4832,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "left",
-              "text": "慢着。陈店长，刚才的器皿损耗属于客人寻衅导致的营业意外，按劳动法不能转嫁给兼职员工。另外，我今天本来就是来看铺子的——你们东家钱总那边，明天下午是不是约了意向买家谈这家店与老街旺铺的盘活？"
+              "text": "慢着。陈店长，刚才的器皿损耗属于客人寻衅导致的营业意外，按劳动法不能转嫁给兼职员工。另外，我今天本来就是来看铺子的——你们东家钱总那边，明天下午是不是约了意向买家谈这家店与老街旺铺的盘活？",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -4851,7 +4890,8 @@
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
               "innerThought": "他刚才替我把那杯翻掉的抹茶拿铁和外带袋重付了账单，还替我挡了店长的责难……可我连他名字都还不知道。这笔人情和垫付的钱，我一定要记清楚还给他。",
-              "text": "刚才您还替我把那两杯重做的客单刷掉了，一共五十六块。还有……店长虽然说走报损，但我知道那是看在您的面子上。您能把姓氏和联系方式留给我吗？等我过两天结了钢琴家教费，一定把钱还给您。"
+              "text": "刚才您还替我把那两杯重做的客单刷掉了，一共五十六块。还有……店长虽然说走报损，但我知道那是看在您的面子上。您能把姓氏和联系方式留给我吗？等我过两天结了钢琴家教费，一定把钱还给您。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -4877,7 +4917,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
-              "text": "听起来可能有点较真，但养母从小教我，别人伸手拉你一把是善意，自己把账算清才是站得直的底气。我叫林晚星，音乐学院大三。请问先生您怎么称呼？"
+              "text": "听起来可能有点较真，但养母从小教我，别人伸手拉你一把是善意，自己把账算清才是站得直的底气。我叫林晚星，音乐学院大三。请问先生您怎么称呼？",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -4887,7 +4928,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "left",
-              "text": "陆沉。你这张借条写得很工整，我收下。"
+              "text": "陆沉。你这张借条写得很工整，我收下。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -5142,7 +5184,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
-              "text": "陆沉先生，不好意思晚了五分钟！刚才教完小朋友最后一遍音阶，小姑娘非要多练两遍小步舞曲，我出了地铁站一路小跑过来的——给您。"
+              "text": "陆沉先生，不好意思晚了五分钟！刚才教完小朋友最后一遍音阶，小姑娘非要多练两遍小步舞曲，我出了地铁站一路小跑过来的——给您。",
+              "expression": "smile"
             },
             {
               "type": "thought",
@@ -5181,7 +5224,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "left",
-              "text": "一分不差。辛苦你大老远跑这一趟，先坐下来喘口气吧。"
+              "text": "一分不差。辛苦你大老远跑这一趟，先坐下来喘口气吧。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -5216,7 +5260,8 @@
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
               "innerThought": "他还把借条好好折着放在贴身内袋里，一点皱褶都没有……这世上居然真的有人，能把别人那点小小的自尊当成珍重的东西来接住。",
-              "text": "借条收回啦，我们这就算两清咯。那……不打扰您看路演了，我这就回老音乐楼练——咦？台上那个是周明远师兄吗？！"
+              "text": "借条收回啦，我们这就算两清咯。那……不打扰您看路演了，我这就回老音乐楼练——咦？台上那个是周明远师兄吗？！",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -5304,7 +5349,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "left",
-              "text": "周同学，笔先停一下。一页纸没翻完就签字，等明年这个时候，你们实验室连自己写的代码和专利都得花钱去跟别人租。"
+              "text": "周同学，笔先停一下。一页纸没翻完就签字，等明年这个时候，你们实验室连自己写的代码和专利都得花钱去跟别人租。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -5557,7 +5603,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
-              "text": "你看，就是那一间——204 号琴房。高音区有两个琴键回弹稍微慢半拍，可木地板的共鸣特别暖，像有人在安静听你说话一样。"
+              "text": "你看，就是那一间——204 号琴房。高音区有两个琴键回弹稍微慢半拍，可木地板的共鸣特别暖，像有人在安静听你说话一样。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -5584,7 +5631,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
-              "text": "其实刚才在路演厅里，我听见您说「十年内不得动老音乐楼一砖一瓦」的时候，差点就忍不住红眼眶了。明远师兄和我都以为，老房子在资本面前从来没有说话的资格。"
+              "text": "其实刚才在路演厅里，我听见您说「十年内不得动老音乐楼一砖一瓦」的时候，差点就忍不住红眼眶了。明远师兄和我都以为，老房子在资本面前从来没有说话的资格。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -5612,7 +5660,8 @@
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
               "innerThought": "家里租在城南老巷，连放一架电钢琴的空位都没有，妈妈又生着病……每次觉得撑不住的时候，只要推开那间琴房的木门按下琴键，我就觉得未来还有光。",
-              "text": "前阵子听说学校要把老楼拆掉改商业街，我难过了好几个晚上，觉得自己太渺小了，什么都留不住。可是今天，您几句话就把它护下来了。"
+              "text": "前阵子听说学校要把老楼拆掉改商业街，我难过了好几个晚上，觉得自己太渺小了，什么都留不住。可是今天，您几句话就把它护下来了。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -5622,7 +5671,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "left",
-              "text": "不是留不住，只是以前没遇到愿意按规矩出牌的人。好东西值得留下来，认真弹琴的人也是。"
+              "text": "不是留不住，只是以前没遇到愿意按规矩出牌的人。好东西值得留下来，认真弹琴的人也是。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -5640,7 +5690,8 @@
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
               "effect": "heartbeat",
-              "text": "那个……陆沉，虽然五十六块钱的借条已经清了，但琴房和明远师兄这份情，我没办法装作没看见。我能加您的微信吗？不是想麻烦您什么，只是下个月学院有秋季音乐会，我想把第一排的票留给您。"
+              "text": "那个……陆沉，虽然五十六块钱的借条已经清了，但琴房和明远师兄这份情，我没办法装作没看见。我能加您的微信吗？不是想麻烦您什么，只是下个月学院有秋季音乐会，我想把第一排的票留给您。",
+              "expression": "smile"
             },
             {
               "type": "thought",
@@ -5931,7 +5982,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "钱叔，您也太给外人面子了。城南老街的三连铺加茶饮供应链，怎么说也是几千万的实业盘子。这位陆先生前几天还在盛世当小采购，刚走了点偏门狗屎运提了台车、在海大搅了回局，真坐得住这张红木茶桌？"
+              "text": "钱叔，您也太给外人面子了。城南老街的三连铺加茶饮供应链，怎么说也是几千万的实业盘子。这位陆先生前几天还在盛世当小采购，刚走了点偏门狗屎运提了台车、在海大搅了回局，真坐得住这张红木茶桌？",
+              "expression": "smug"
             },
             {
               "type": "narration",
@@ -6023,7 +6075,8 @@
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
               "innerThought": "银行上周刚把赵氏的两条授信额度卡紧，我上哪儿给老钱凑三千多万全现款？先用四千二百万的虚高总价唬住这土老板，头款付八百万，剩下全开一百八十天商票拖死他！等把素白茶集和老街铺子攥进手里，先把海大那丫头的店给掀了，再让陆沉在城南彻底断根！",
-              "text": "三千六百万？钱叔您太客气了。我们赵氏地产出四千二百万！溢价六百万，够意思吧？不过按我们大集团的财务规矩——先付八百万定金现款，剩余三千四百万，由赵氏开具一百八十天期商业承兑汇票，外加城西新商业广场的优先股权置换！"
+              "text": "三千六百万？钱叔您太客气了。我们赵氏地产出四千二百万！溢价六百万，够意思吧？不过按我们大集团的财务规矩——先付八百万定金现款，剩余三千四百万，由赵氏开具一百八十天期商业承兑汇票，外加城西新商业广场的优先股权置换！",
+              "expression": "smug"
             },
             {
               "type": "dialogue",
@@ -6033,7 +6086,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "姓陆的，听见没？四千二百万，外加赵氏地产的商票信用背书！你那点来路不明的碎银子，就算把刚提的那台 911 当了，凑得齐尾数吗？识相的喝完这杯茶赶紧滚，别在这儿耽误钱叔发财！"
+              "text": "姓陆的，听见没？四千二百万，外加赵氏地产的商票信用背书！你那点来路不明的碎银子，就算把刚提的那台 911 当了，凑得齐尾数吗？识相的喝完这杯茶赶紧滚，别在这儿耽误钱叔发财！",
+              "expression": "smug"
             },
             {
               "type": "narration",
@@ -6239,7 +6293,8 @@
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
               "effect": "shake",
-              "text": "老钱，咱把丑话说在前头！城南片区大半的物业委和商户协会，都跟我们赵家沾亲带故。你要是听一个外行野小子忽悠、坏了我的好事，别说这三连铺以后租不出去，你在海城这几年的地头生意，也别想顺顺当当！"
+              "text": "老钱，咱把丑话说在前头！城南片区大半的物业委和商户协会，都跟我们赵家沾亲带故。你要是听一个外行野小子忽悠、坏了我的好事，别说这三连铺以后租不出去，你在海城这几年的地头生意，也别想顺顺当当！",
+              "expression": "angry"
             },
             {
               "type": "narration",
@@ -6320,7 +6375,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "笑死人了！条款写得天花乱坠有什么用？四小时打两千六百万现款？钱叔你别被他一张打印纸骗了！他账上要真拿得出这么多活钱，当场先验资打一笔定金出来我看看啊！"
+              "text": "笑死人了！条款写得天花乱坠有什么用？四小时打两千六百万现款？钱叔你别被他一张打印纸骗了！他账上要真拿得出这么多活钱，当场先验资打一笔定金出来我看看啊！",
+              "expression": "smug"
             },
             {
               "type": "system_alert",
@@ -6511,7 +6567,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "好，很好！钱总你不给赵家面子，陆沉你一而再、再而三截我胡！真以为手里攥着几个破钱就能在海城横着走？这笔账老子记死了，咱们走着瞧！"
+              "text": "好，很好！钱总你不给赵家面子，陆沉你一而再、再而三截我胡！真以为手里攥着几个破钱就能在海城横着走？这笔账老子记死了，咱们走着瞧！",
+              "expression": "angry"
             },
             {
               "type": "narration",
@@ -6543,7 +6600,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/npc/qian.webp",
               "activeSide": "left",
-              "text": "钱总言重了。实业讲的是互托后背，周四运力顺下来，改天我请钱总去外滩喝好酒。"
+              "text": "钱总言重了。实业讲的是互托后背，周四运力顺下来，改天我请钱总去外滩喝好酒。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -6606,7 +6664,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/npc/lin_jie.webp",
               "activeSide": "left",
-              "text": "多谢林姐抬爱。名片我收下，至于海城的水深不深——等摸清了底，再请林姐喝茶。"
+              "text": "多谢林姐抬爱。名片我收下，至于海城的水深不深——等摸清了底，再请林姐喝茶。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -6755,7 +6814,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/wang_qiang.png",
               "activeSide": "left",
-              "text": "别发抖了，是路过的车。省去求饶的词，王强——你在电话里提的 U 盘拿出来，我看完份量，再决定你值不值得我搭一把手。"
+              "text": "别发抖了，是路过的车。省去求饶的词，王强——你在电话里提的 U 盘拿出来，我看完份量，再决定你值不值得我搭一把手。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -7026,7 +7086,8 @@
               "speaker": "su_qingwan",
               "name": "苏清婉",
               "role": "盛世资本执行总裁",
-              "activeSide": "right"
+              "activeSide": "right",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -7054,7 +7115,8 @@
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
               "innerThought": "其中四家影子公司的特批供应商入库签字，全落在我二叔苏文渊名下……他白天在董事局逼我签业绩对赌，背地里却借赵家的手掏空城西项目现金流。陆沉把这把刀亲手交给我，是既帮我破局，又给我留足了盛世的体面。",
-              "text": "六家壳公司里，有四家绕过风控初审的「紧急采购免审通道」特批签字，都是我二叔苏文渊亲自批的。陆沉，这份东西要是明早出现在财经头版，盛世的二级股价足够跌穿熔断线。你把它直接送到我桌上，要什么价？"
+              "text": "六家壳公司里，有四家绕过风控初审的「紧急采购免审通道」特批签字，都是我二叔苏文渊亲自批的。陆沉，这份东西要是明早出现在财经头版，盛世的二级股价足够跌穿熔断线。你把它直接送到我桌上，要什么价？",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -7359,7 +7421,8 @@
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
               "innerThought": "妈的，白天茶局栽了、晚上王强那条狗又反水！再不立威，海城圈子里还有谁把我赵天宇当回事？今晚滨江弯道我早花大价钱动了无线电和减速带手脚，还塞了两个职业夜赛枪手替我卡位！姓陆的只要敢上道，老子今晚连车带人让他彻底交代在江岸！",
-              "text": "陆沉！别以为收买一条疯狗、耍几张破保函就能骑到我赵天宇脖子上！你不是前几天在外滩抢着提了台 911 Turbo S 吗？有种今晚十二点，单枪匹马滚来外滩滨江大道跑一局！"
+              "text": "陆沉！别以为收买一条疯狗、耍几张破保函就能骑到我赵天宇脖子上！你不是前几天在外滩抢着提了台 911 Turbo S 吗？有种今晚十二点，单枪匹马滚来外滩滨江大道跑一局！",
+              "expression": "angry"
             },
             {
               "type": "dialogue",
@@ -7370,7 +7433,8 @@
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
               "effect": "impact",
-              "text": "看见我手里这本红本子没？城南「黑曜电竞会所」全套地契加经营权，市价上千万！你敢来赢我，现场签字过户归你；要是怂得只敢躲在写字楼里缩头，明早老子把你当缩头乌龟的视频买遍全城大屏！"
+              "text": "看见我手里这本红本子没？城南「黑曜电竞会所」全套地契加经营权，市价上千万！你敢来赢我，现场签字过户归你；要是怂得只敢躲在写字楼里缩头，明早老子把你当缩头乌龟的视频买遍全城大屏！",
+              "expression": "smug"
             },
             {
               "type": "narration",
@@ -7388,7 +7452,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "别去。赵天宇已经输红了眼，这种午夜滨江局他绝不可能干净比车——弯道监控、车队别车甚至信号干扰，他什么下三滥的招都使得出来。你不缺这一座电竞会所，没必要拿命陪疯子赌气。"
+              "text": "别去。赵天宇已经输红了眼，这种午夜滨江局他绝不可能干净比车——弯道监控、车队别车甚至信号干扰，他什么下三滥的招都使得出来。你不缺这一座电竞会所，没必要拿命陪疯子赌气。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -7419,7 +7484,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "放心，苏总。这局棋才刚下到中盘，我还没笨到把命押在赵天宇的脏套路上。"
+              "text": "放心，苏总。这局棋才刚下到中盘，我还没笨到把命押在赵天宇的脏套路上。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -7514,7 +7580,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "innerThought": "我以为他只是爱面子想赢回场子……可刚才电话里那种语气，根本是冲着把人逼进江堤护栏去的。赵天宇疯了，我怎么会坐上他的车……",
-              "text": "天宇，江边起雾了，路面这么滑……要不今晚就当玩玩，别真把事情闹大，万一出事故警察查下来——"
+              "text": "天宇，江边起雾了，路面这么滑……要不今晚就当玩玩，别真把事情闹大，万一出事故警察查下来——",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -7525,7 +7592,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "left",
               "innerThought": "蠢女人懂个屁！王强那个废物今天居然反水把城西旧账的线头递给了陆沉和苏清婉，老头子晚上在书房摔了整套茶具！不趁今晚把陆沉这小子彻底废在滨江弯道，赵家明晚的局就全乱了！",
-              "text": "闭嘴！老实待在车里摆好你的笑脸。海城超跑圈全看着呢，你前男友这两天不是飘得连盛世旧账都敢碰吗？今晚我就让他连车带人一块儿栽在这条江边！"
+              "text": "闭嘴！老实待在车里摆好你的笑脸。海城超跑圈全看着呢，你前男友这两天不是飘得连盛世旧账都敢碰吗？今晚我就让他连车带人一块儿栽在这条江边！",
+              "expression": "angry"
             },
             {
               "type": "narration",
@@ -7568,7 +7636,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "知道了。公证合同准备好，今晚这份会所地契，赵少既然自己端上桌，就别想原封不动拿回去。"
+              "text": "知道了。公证合同准备好，今晚这份会所地契，赵少既然自己端上桌，就别想原封不动拿回去。",
+              "expression": "cold"
             },
             {
               "type": "system_alert",
@@ -7591,7 +7660,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "陆沉，我还当你在盛世档案室翻了几页废纸，真以为自己成了海城大人物不敢露面呢！看清楚——城南「黑曜电竞会所」全套地契和股权转让书就在这儿，年纯利七百多万的现金奶牛！"
+              "text": "陆沉，我还当你在盛世档案室翻了几页废纸，真以为自己成了海城大人物不敢露面呢！看清楚——城南「黑曜电竞会所」全套地契和股权转让书就在这儿，年纯利七百多万的现金奶牛！",
+              "expression": "smug"
             },
             {
               "type": "dialogue",
@@ -7791,7 +7861,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "left",
               "innerThought": "这小子怎么跟狗皮膏药一样甩不掉？原厂动力居然能在湿滑路面上贴我这么死……好，既然你找死，前面江雾一进三号弯，我就按按钮让老鬼他们动手！",
-              "text": "切，直道跟得挺紧嘛！梦瑶，坐稳了，前面进弯我让他连尾灯都摸不着！"
+              "text": "切，直道跟得挺紧嘛！梦瑶，坐稳了，前面进弯我让他连尾灯都摸不着！",
+              "expression": "smug"
             },
             {
               "type": "narration",
@@ -7823,7 +7894,8 @@
               "leftSprite": "/assets/characters/zhao_tianyu.png",
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "left",
-              "text": "老鬼！开机，全功率开频闪！把他逼去内弯贴墙停着！"
+              "text": "老鬼！开机，全功率开频闪！把他逼去内弯贴墙停着！",
+              "expression": "angry"
             },
             {
               "type": "dialogue",
@@ -7834,7 +7906,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "effect": "heartbeat",
-              "text": "赵天宇你疯了？！时速一百八开频闪会出人命的——快停下！！"
+              "text": "赵天宇你疯了？！时速一百八开频闪会出人命的——快停下！！",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -8099,7 +8172,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "等等！这局不算！三号弯市政路灯突然乱跳，一定是你雇黑客搞鬼！我的黑曜电竞会所不能就这么给你——"
+              "text": "等等！这局不算！三号弯市政路灯突然乱跳，一定是你雇黑客搞鬼！我的黑曜电竞会所不能就这么给你——",
+              "expression": "panic"
             },
             {
               "type": "narration",
@@ -8128,7 +8202,8 @@
               "activeSide": "right",
               "effect": "impact",
               "innerThought": "完了……要是故意危害公共安全的视频捅到市局，明天银行对赵家的授信审批全得黄！老头子会打断我的腿……",
-              "text": "你……你们早就埋伏了无人机？！好，陆沉，算你狠！！"
+              "text": "你……你们早就埋伏了无人机？！好，陆沉，算你狠！！",
+              "expression": "angry"
             },
             {
               "type": "narration",
@@ -8147,7 +8222,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "left",
-              "text": "多谢赵少割爱。顺便替我给令尊带句话——城西旧账查到哪一步，靠滨江弯道泼机油是拦不住的。"
+              "text": "多谢赵少割爱。顺便替我给令尊带句话——城西旧账查到哪一步，靠滨江弯道泼机油是拦不住的。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -8165,7 +8241,8 @@
               "leftSprite": "/assets/characters/zhao_tianyu.png",
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "left",
-              "text": "杵在这儿看你前男友威风呢？！滚上车！晦气东西，带上你连牌运车运全倒霉！"
+              "text": "杵在这儿看你前男友威风呢？！滚上车！晦气东西，带上你连牌运车运全倒霉！",
+              "expression": "angry"
             },
             {
               "type": "dialogue",
@@ -8176,7 +8253,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "innerThought": "刚才在弯道上差点一起撞死，输了就拿我撒气……而陆沉拿着千万地契站在这儿，甚至连嘲讽我一句都懒得施舍。我当初高架雨夜里抛下的，到底是什么人……",
-              "text": "放手！你弄疼我了——赵天宇，今晚我自己打车回去！"
+              "text": "放手！你弄疼我了——赵天宇，今晚我自己打车回去！",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -8409,7 +8487,8 @@
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
               "innerThought": "他怎么会这个时候出现在四十八楼？昨晚滨江那场赛车他刚赢下赵天宇，今天连我最狼狈的董事局逼宫也被他撞见……别让他看出我已经没有退路了。",
-              "text": "陆先生？我以为昨晚滨江赛道结束后，你今天会忙着接管黑曜电竞会所。盛世今天内部开会，恐怕不太方便待客。"
+              "text": "陆先生？我以为昨晚滨江赛道结束后，你今天会忙着接管黑曜电竞会所。盛世今天内部开会，恐怕不太方便待客。",
+              "expression": "cold"
             },
             {
               "type": "thought",
@@ -8890,7 +8969,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "你助理说你中午只喝了半杯冰美式。上次在城南吃阳春面时你说一熬夜胃就泛酸，趁热喝两口吧，苏总。"
+              "text": "你助理说你中午只喝了半杯冰美式。上次在城南吃阳春面时你说一熬夜胃就泛酸，趁热喝两口吧，苏总。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -8947,7 +9027,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "我夜里失眠去城南吃六块钱一碗的阳春面，不是装清高——只是在那儿没人盯着盛世总裁的位子，也没人逼我咽下 2016 年留下的那些糊涂账。二叔今天敢联手赵正雄抽贷，真正怕的，从来不是盛世缺钱，而是我一直没停手查下去。"
+              "text": "我夜里失眠去城南吃六块钱一碗的阳春面，不是装清高——只是在那儿没人盯着盛世总裁的位子，也没人逼我咽下 2016 年留下的那些糊涂账。二叔今天敢联手赵正雄抽贷，真正怕的，从来不是盛世缺钱，而是我一直没停手查下去。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -9151,7 +9232,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "不必动用境外托管行发照会了，陈默。烧一壶好水，备两只白瓷杯——送请柬的人，已经到楼下了。"
+              "text": "不必动用境外托管行发照会了，陈默。烧一壶好水，备两只白瓷杯——送请柬的人，已经到楼下了。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -9542,7 +9624,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "left",
-              "text": "礼服很衬今晚的灯火。至于档案袋——全海城大概只有苏总，能把一份法证审计报告拿得比高定手包还贵气。"
+              "text": "礼服很衬今晚的灯火。至于档案袋——全海城大概只有苏总，能把一份法证审计报告拿得比高定手包还贵气。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -9606,7 +9689,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "left",
-              "text": "熬了三个通宵核账，空腹喝冰香槟晚上又要胃痛失眠。等今晚把赵家清出场，回头再去城南巷口补一碗热阳春面。"
+              "text": "熬了三个通宵核账，空腹喝冰香槟晚上又要胃痛失眠。等今晚把赵家清出场，回头再去城南巷口补一碗热阳春面。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -9650,7 +9734,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "left",
-              "text": "我不怕他们狗急跳墙，只怕他们跳得不够高。苏总，距离开场还有二十分钟，这最后一手杀招，我们得对好拍子。"
+              "text": "我不怕他们狗急跳墙，只怕他们跳得不够高。苏总，距离开场还有二十分钟，这最后一手杀招，我们得对好拍子。",
+              "expression": "cold"
             },
             {
               "type": "system_choice",
@@ -9842,7 +9927,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "left",
-              "text": "一言为定，苏总。楼上见。"
+              "text": "一言为定，苏总。楼上见。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -9866,7 +9952,8 @@
               "leftSprite": "/assets/characters/zhao_tianyu.png",
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "left",
-              "text": "梦瑶，瞧见没，正主到了。站好别眨眼——今晚这第一杯酒，我请你赏一出『穷鬼硬闯外滩顶层被保安请出去』的好戏。"
+              "text": "梦瑶，瞧见没，正主到了。站好别眨眼——今晚这第一杯酒，我请你赏一出『穷鬼硬闯外滩顶层被保安请出去』的好戏。",
+              "expression": "smug"
             },
             {
               "type": "narration",
@@ -9950,7 +10037,8 @@
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
               "innerThought": "八十万花得太值了！看他孤零零杵在丝绒栏外进退两难的样子，这半个月在车行和茶局憋的窝囊气，今晚全连本带利吐出来！",
-              "text": "哟，这不是陆沉吗？怎么，半个月前在城南高架下淋雨拎着一百六十八块栗子蛋糕的时候没清醒，真以为租件黑西装就能混进外滩云顶的闭门局？"
+              "text": "哟，这不是陆沉吗？怎么，半个月前在城南高架下淋雨拎着一百六十八块栗子蛋糕的时候没清醒，真以为租件黑西装就能混进外滩云顶的闭门局？",
+              "expression": "smug"
             },
             {
               "type": "narration",
@@ -9968,7 +10056,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "innerThought": "他怎么站在这种地方比赵天宇还像主事的……不行，千万别露怯！今晚只要他被保安赶出去，就能证明我当初在雨里选天宇，一点都没选错！",
-              "text": "陆沉，好聚好散一场，我才劝你一句——这里今晚坐的都是海城银行行长和资本大鳄，不是你凭着几分小聪明就能硬闯的场子。趁保安还没过来，你自己体面走吧，别闹得太难看。"
+              "text": "陆沉，好聚好散一场，我才劝你一句——这里今晚坐的都是海城银行行长和资本大鳄，不是你凭着几分小聪明就能硬闯的场子。趁保安还没过来，你自己体面走吧，别闹得太难看。",
+              "expression": "cold"
             },
             {
               "type": "barrage",
@@ -10053,7 +10142,8 @@
               "leftSprite": "/assets/characters/zhao_tianyu.png",
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "left",
-              "text": "林姐、钱总……这小子凭什么拿主宾函？！他半个月前连盛世的项目报表都写不明白，筹委会明明刚把他除名——"
+              "text": "林姐、钱总……这小子凭什么拿主宾函？！他半个月前连盛世的项目报表都写不明白，筹委会明明刚把他除名——",
+              "expression": "angry"
             },
             {
               "type": "dialogue",
@@ -10250,7 +10340,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "各位前辈、各位行长！外滩旗舰地标事关海城门面，绝不能落到什么来路不明的暴发户手里！我们赵氏地产深耕海城二十年，已获三家银行联合批准一亿八千万专项授信——今天我当场报出首期联投一亿六千万的硬承诺，请无关人等自觉退场！"
+              "text": "各位前辈、各位行长！外滩旗舰地标事关海城门面，绝不能落到什么来路不明的暴发户手里！我们赵氏地产深耕海城二十年，已获三家银行联合批准一亿八千万专项授信——今天我当场报出首期联投一亿六千万的硬承诺，请无关人等自觉退场！",
+              "expression": "angry"
             },
             {
               "type": "dialogue",
@@ -10362,7 +10453,8 @@
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "left",
               "innerThought": "完了！！一亿八千万授信要是今晚冻死，老爷子下周到期的过桥债直接爆雷！苏清婉怎么会拿到城西分包商的底层对账单……是王强！是陆沉和她早联手了！",
-              "text": "不可能！！苏清婉你疯了吗？盛世和我们赵家合作这么多年，你凭什么为了一个陆沉翻我赵家的老底？！停掉屏幕！把投影给我关了！"
+              "text": "不可能！！苏清婉你疯了吗？盛世和我们赵家合作这么多年，你凭什么为了一个陆沉翻我赵家的老底？！停掉屏幕！把投影给我关了！",
+              "expression": "panic"
             },
             {
               "type": "dialogue",
@@ -10814,7 +10906,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "昨晚冻了赵家一亿八千万的银行明账，赵正雄今晚一定得催着这条暗渠加倍抽血。流向最密集的直播间是哪一个？"
+              "text": "昨晚冻了赵家一亿八千万的银行明账，赵正雄今晚一定得催着这条暗渠加倍抽血。流向最密集的直播间是哪一个？",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -10909,7 +11002,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "innerThought": "账号尾号 XY_88412，刚报的城西第三家贸易壳公司，返点比例六成八……再笑甜一点，沈琉璃，套出他背后那条离岸清算行的名字，今晚就算没白陪这头猪坐二十分钟。",
-              "text": "哎呀，黄总出手总是这么阔绰，小女子哪敢扫您的兴呀？只是您上回说那批『走城西贸易通道』的返点还没对完账呢——您嘴里那位大老板，明晚到底走哪家清算行放水呀，透个风让我心里也有个底嘛～"
+              "text": "哎呀，黄总出手总是这么阔绰，小女子哪敢扫您的兴呀？只是您上回说那批『走城西贸易通道』的返点还没对完账呢——您嘴里那位大老板，明晚到底走哪家清算行放水呀，透个风让我心里也有个底嘛～",
+              "expression": "smile"
             },
             {
               "type": "thought",
@@ -11128,7 +11222,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "innerThought": "他刚才看我的时候，视线根本没往我腿上瞟，反而精准盯住了我藏在丝绒包里的备用手机……又知道昨晚外滩冻结赵家授信的内幕。难道他就是昨晚掀翻外滩的那个『陆沉』？",
-              "text": "说吧，大老远跑到星耀不夜城演这一出英雄救美，新老板是看上我的人了，还是看上我直播间榜一的位子啦？先讲清楚，我这人胃口可不小，没个几百万刷屏，可换不来我一个真心笑哦～"
+              "text": "说吧，大老远跑到星耀不夜城演这一出英雄救美，新老板是看上我的人了，还是看上我直播间榜一的位子啦？先讲清楚，我这人胃口可不小，没个几百万刷屏，可换不来我一个真心笑哦～",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -11138,7 +11233,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "沈小姐这套哄榜一大哥的词，对着刚才那位黄总讲挺管用，对着我就不用费嗓子了。"
+              "text": "沈小姐这套哄榜一大哥的词，对着刚才那位黄总讲挺管用，对着我就不用费嗓子了。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -11174,7 +11270,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "innerThought": "他居然全看穿了……连我盲敲备用机的小动作都没逃过他眼睛！冷静，沈琉璃，在这座吃人不吐骨头的不夜城里，越是深不可测的人，越不能轻易交底。",
-              "text": "陆沉——昨晚在外滩顶层一锤封神、把赵家逼到断贷的那个陆沉，果然是你。怎么，陆大少查洗钱查到星耀来了，准备顺手把我一块儿送进去？"
+              "text": "陆沉——昨晚在外滩顶层一锤封神、把赵家逼到断贷的那个陆沉，果然是你。怎么，陆大少查洗钱查到星耀来了，准备顺手把我一块儿送进去？",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -11194,7 +11291,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "哦？外滩的大老板这么关心我一个小主播的死活？这不夜城里每天都有人跟我谈合作，结果十个里头九个半，最后都想让我签一份换汤不换药的新卖身契。"
+              "text": "哦？外滩的大老板这么关心我一个小主播的死活？这不夜城里每天都有人跟我谈合作，结果十个里头九个半，最后都想让我签一份换汤不换药的新卖身契。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -11229,7 +11327,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "你……你调查我？！陆沉，如果你敢拿医院里的人威胁我——"
+              "text": "你……你调查我？！陆沉，如果你敢拿医院里的人威胁我——",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -11239,7 +11338,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "我查的是星耀的资金流向，不是你的软肋。我不动无辜的人——可门外正走过来的那位，就没我这么讲规矩了。"
+              "text": "我查的是星耀的资金流向，不是你的软肋。我不动无辜的人——可门外正走过来的那位，就没我这么讲规矩了。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -11304,7 +11404,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "三百万的局，记住了。曹总今晚早点睡，明天这个时候，你大概会很怀念现在还能端着雪茄骂人的日子。"
+              "text": "三百万的局，记住了。曹总今晚早点睡，明天这个时候，你大概会很怀念现在还能端着雪茄骂人的日子。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -11323,7 +11424,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "innerThought": "三百万黑金马甲号外加后台限流……赵天宇这是要彻底封我的口！我攒下的积蓄全押在医院里，明晚孤身一人，根本挡不住三百万的假榜碾压……",
-              "text": "曹总威胁人的台词三年都没换过词儿。这份卖身契，我今晚不会签；明晚八点的舞台，我也照样上去跳。至于最后是谁丢人现眼——走着瞧。"
+              "text": "曹总威胁人的台词三年都没换过词儿。这份卖身契，我今晚不会签；明晚八点的舞台，我也照样上去跳。至于最后是谁丢人现眼——走着瞧。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -11549,7 +11651,8 @@
               "name": "赵天宇",
               "role": "赵氏地产少东家",
               "sprite": "/assets/characters/zhao_tianyu.png",
-              "text": "好个阴魂不散的陆沉！！昨晚在外滩冻我赵家授信，今晚居然摸进星耀来挖我墙脚？！曹副总，给城南那头打电话——明晚巅峰 PK，三百万黑金马甲给我全开双倍自动补刀脚本，再花钱把三家黑水军矩阵全砸满！"
+              "text": "好个阴魂不散的陆沉！！昨晚在外滩冻我赵家授信，今晚居然摸进星耀来挖我墙脚？！曹副总，给城南那头打电话——明晚巅峰 PK，三百万黑金马甲给我全开双倍自动补刀脚本，再花钱把三家黑水军矩阵全砸满！",
+              "expression": "angry"
             },
             {
               "type": "dialogue",
@@ -11722,7 +11825,8 @@
               "role": "赵氏地产少东家",
               "sprite": "/assets/characters/zhao_tianyu.png",
               "innerThought": "哼，陆沉那小子嘴上说得硬，真到了花三百万真金白银陪我砸榜的时候，不还是缩头不敢露面？只要再撑两分钟，沈琉璃就彻底废了，星耀这条现金奶牛谁也动不了！",
-              "text": "两分二十秒，一号包厢连个鬼影都没亮。看来姓陆的也就只敢在外滩拿苏清婉的裙带抖威风——曹副总，盯着防偷塔脚本，只要最后关头有任何野号敢冲，给我立刻自动翻倍压死！"
+              "text": "两分二十秒，一号包厢连个鬼影都没亮。看来姓陆的也就只敢在外滩拿苏清婉的裙带抖威风——曹副总，盯着防偷塔脚本，只要最后关头有任何野号敢冲，给我立刻自动翻倍压死！",
+              "expression": "smug"
             },
             {
               "type": "dialogue",
@@ -11970,7 +12074,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/zhao_tianyu.png",
               "activeSide": "right",
-              "text": "陆沉！！他真敢现身？！别愣着，把后台所有黑金马甲的防偷塔脚本给我拉到满档，哪怕最后十秒也要死咬住三百五十万票，绝不准他翻盘！"
+              "text": "陆沉！！他真敢现身？！别愣着，把后台所有黑金马甲的防偷塔脚本给我拉到满档，哪怕最后十秒也要死咬住三百五十万票，绝不准他翻盘！",
+              "expression": "angry"
             },
             {
               "type": "narration",
@@ -12239,7 +12344,8 @@
               "role": "赵氏地产少东家",
               "sprite": "/assets/characters/zhao_tianyu.png",
               "innerThought": "星耀传媒被陆沉当场收购了……老爷子藏了三年的洗钱通道全断了！这次回家，赵家是真的要翻天了！陆沉，这笔血仇老子跟你没完！",
-              "text": "滚开！别拍我！快去开车——回老宅找我爸！！"
+              "text": "滚开！别拍我！快去开车——回老宅找我爸！！",
+              "expression": "panic"
             },
             {
               "type": "narration",
@@ -12274,7 +12380,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "left",
-              "text": "答应过你的事，我从来不在暗处兑现。昨晚在化妆间说过的话，现在该画句号了。"
+              "text": "答应过你的事，我从来不在暗处兑现。昨晚在化妆间说过的话，现在该画句号了。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -12309,7 +12416,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "left",
-              "text": "从今夜起，星耀传媒不养奴隶，也不做黑钱的洗衣机。沈琉璃的新合约，是我以独立工作室合伙人身份签的——八成收益归她个人，两成付给台下辛辛苦苦打灯的幕后团队。"
+              "text": "从今夜起，星耀传媒不养奴隶，也不做黑钱的洗衣机。沈琉璃的新合约，是我以独立工作室合伙人身份签的——八成收益归她个人，两成付给台下辛辛苦苦打灯的幕后团队。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -12475,7 +12583,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "innerThought": "每次从星耀的酒局和演播厅回来，我都得把手洗上三遍、散尽身上的香水和烟酒味，才敢进这间病房碰哥哥的被角……带陆沉来这里，我其实也在怕，怕他看见我卸下光环后这么狼狈的样子。",
-              "text": "很意外吧？全海城都以为星耀一姐沈琉璃每天住在江景大平层里数钻戒、数名牌包，没人知道我每晚下播后常待的地方，是医院九楼这张折叠陪护椅。"
+              "text": "很意外吧？全海城都以为星耀一姐沈琉璃每天住在江景大平层里数钻戒、数名牌包，没人知道我每晚下播后常待的地方，是医院九楼这张折叠陪护椅。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -12489,7 +12598,8 @@
               "speaker": "shen_liuli",
               "name": "沈琉璃",
               "role": "星耀传媒合伙人",
-              "activeSide": "right"
+              "activeSide": "right",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -12503,7 +12613,8 @@
               "speaker": "shen_liuli",
               "name": "沈琉璃",
               "role": "星耀传媒合伙人",
-              "activeSide": "right"
+              "activeSide": "right",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -12540,7 +12651,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "出事那天傍晚，他还打电话嘱咐我买两斤排骨回去炖藕汤，说这篇稿子一见报，海城吃黑钱的那帮蛀虫就得抖三抖。可就在专题稿送审定版的前两晚，他开车下高架匝道时，一辆套牌重型渣土车硬闯红灯，连刹都没踩，直接撞扁了他的驾驶室。"
+              "text": "出事那天傍晚，他还打电话嘱咐我买两斤排骨回去炖藕汤，说这篇稿子一见报，海城吃黑钱的那帮蛀虫就得抖三抖。可就在专题稿送审定版的前两晚，他开车下高架匝道时，一辆套牌重型渣土车硬闯红灯，连刹都没踩，直接撞扁了他的驾驶室。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -12568,7 +12680,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "他还傻乎乎地跟我开玩笑，说等这期封面报道拿了年度调查奖，就发奖金带我去外滩吃一顿不用看菜单价格的西餐。结果……他连那顿排骨藕汤都没喝上。"
+              "text": "他还傻乎乎地跟我开玩笑，说等这期封面报道拿了年度调查奖，就发奖金带我去外滩吃一顿不用看菜单价格的西餐。结果……他连那顿排骨藕汤都没喝上。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -12622,7 +12735,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "你还记得我签完病危通知书那天晚上吗？十个小时后，我抹上最艳的口红坐进演播厅，对着镜头教那些满身酒气的老板怎么刷嘉年华——全网都骂沈琉璃拜金风骚，可只有我自己知道，每笑一次，我都在心里多刻下一笔血债。"
+              "text": "你还记得我签完病危通知书那天晚上吗？十个小时后，我抹上最艳的口红坐进演播厅，对着镜头教那些满身酒气的老板怎么刷嘉年华——全网都骂沈琉璃拜金风骚，可只有我自己知道，每笑一次，我都在心里多刻下一笔血债。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -12651,7 +12765,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "……别看我。眼影没卸干净，迷眼了而已。我发过誓的，只要哥哥还没醒，我在外头流血都不流泪。"
+              "text": "……别看我。眼影没卸干净，迷眼了而已。我发过誓的，只要哥哥还没醒，我在外头流血都不流泪。",
+              "expression": "moved"
             },
             {
               "type": "thought",
@@ -12861,7 +12976,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "收好它，陆沉。我现在看不穿最外层那道离岸跳转加密，但我知道你有办法——把这条吃人的黑链，连根拔起。"
+              "text": "收好它，陆沉。我现在看不穿最外层那道离岸跳转加密，但我知道你有办法——把这条吃人的黑链，连根拔起。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -12871,7 +12987,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "我答应你。凡是沾过沈星河血的账，一分钱都不会让他们带出海城。"
+              "text": "我答应你。凡是沾过沈星河血的账，一分钱都不会让他们带出海城。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -12910,7 +13027,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "城南地下玉市？！怪不得曹副总这半年老往城南跑，还常提一个做跨境玉石的『阿坤』！原来不夜城只是前门，城南旧街才是他们真正的销赃老巢！"
+              "text": "城南地下玉市？！怪不得曹副总这半年老往城南跑，还常提一个做跨境玉石的『阿坤』！原来不夜城只是前门，城南旧街才是他们真正的销赃老巢！",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -12959,7 +13077,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "连你的黑客救命恩人都在查这条洗钱链……看来三年前害我哥的人，背后藏着的根本不止一个赵家！"
+              "text": "连你的黑客救命恩人都在查这条洗钱链……看来三年前害我哥的人，背后藏着的根本不止一个赵家！",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -13176,7 +13295,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "说起来挺奇妙的。过去三年每天站在这条风廊吹风，我看着对面那片霓虹，总觉得它像一头随时要把我生吞活剥的怪兽；可今晚站在你旁边看过去，竟然觉得那些灯火也没那么刺眼了。"
+              "text": "说起来挺奇妙的。过去三年每天站在这条风廊吹风，我看着对面那片霓虹，总觉得它像一头随时要把我生吞活剥的怪兽；可今晚站在你旁边看过去，竟然觉得那些灯火也没那么刺眼了。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -13186,7 +13306,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "灯火本身不分善恶，看的是掌灯的人。现在星耀的开关握在自己手里，以后不用再仰着头怕它了。"
+              "text": "灯火本身不分善恶，看的是掌灯的人。现在星耀的开关握在自己手里，以后不用再仰着头怕它了。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -13209,7 +13330,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "innerThought": "嘴上说得轻松，可城南地下玉市那群亡命徒可比演播厅凶险多了……陆沉，你千万别出事，等我哥醒过来那天，我还等着亲口介绍你给他认识呢。",
-              "text": "城南地下玉市水深得很，阿坤那伙人是真的敢动黑手的。陆老板明天去旧街找那个黑客，记得多带点人——别为了逞英雄，把欠我那顿庆功酒给赖掉了。"
+              "text": "城南地下玉市水深得很，阿坤那伙人是真的敢动黑手的。陆老板明天去旧街找那个黑客，记得多带点人——别为了逞英雄，把欠我那顿庆功酒给赖掉了。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -13219,7 +13341,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "我从不赖账。回去守着你哥吧，明天见。"
+              "text": "我从不赖账。回去守着你哥吧，明天见。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -13229,7 +13352,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "嗯……晚安，阿沉。"
+              "text": "嗯……晚安，阿沉。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -13250,7 +13374,8 @@
               "name": "神秘黑客 · K",
               "role": "青石阁楼的主人",
               "sprite": "/assets/characters/lu_zhiwei.png",
-              "text": "嘶……竟然只用了十分钟就剥穿我三层新加坡跳板，反定位到聚珍斋来了？有意思——那台雨夜唤醒的旧手机，主人总算找上门了。"
+              "text": "嘶……竟然只用了十分钟就剥穿我三层新加坡跳板，反定位到聚珍斋来了？有意思——那台雨夜唤醒的旧手机，主人总算找上门了。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -13385,7 +13510,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "innerThought": "搞什么鬼？！我把 SIG::K-07 绕了新加坡、冰岛和苏黎世三层暗网跳板，常规网安团队查半年都摸不到城南边儿，他怎么不到十二小时就精确推开了我阁楼的门？！除非他手里真有那个东西……",
-              "text": "喂，穿高定西装的土豪先生，停步！再往前迈半寸，我就把这三台硬盘里的东西连同你昨晚在星耀的风流热搜一块儿炸成零和一！说吧，周爷爷忘了锁门，还是你家司机开迈巴赫顺着我网线爬上来的？"
+              "text": "喂，穿高定西装的土豪先生，停步！再往前迈半寸，我就把这三台硬盘里的东西连同你昨晚在星耀的风流热搜一块儿炸成零和一！说吧，周爷爷忘了锁门，还是你家司机开迈巴赫顺着我网线爬上来的？",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -13412,7 +13538,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "少捧杀我！夸两句好听的就想蒙混过关？外滩酒会掀翻赵家、不夜城直播烧卖身契——海城热搜前五全被你一个人承包了，现在连我这间漏风的青石阁楼都不放过，你到底安的什么心？"
+              "text": "少捧杀我！夸两句好听的就想蒙混过关？外滩酒会掀翻赵家、不夜城直播烧卖身契——海城热搜前五全被你一个人承包了，现在连我这间漏风的青石阁楼都不放过，你到底安的什么心？",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -13432,7 +13559,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "哟呵，眼神挺尖嘛！怎么，大老远摸进城南老街堵一个弱女子，是准备把你那套『霸总撒币买下整条古玩街』的戏码搬到我阁楼里演一遍？"
+              "text": "哟呵，眼神挺尖嘛！怎么，大老远摸进城南老街堵一个弱女子，是准备把你那套『霸总撒币买下整条古玩街』的戏码搬到我阁楼里演一遍？",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -13442,7 +13570,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
-              "text": "能用三层暗网跳板单挑星耀服务器、还在江岸竞速夜顺手劫持赛车无线频段的『弱女子』，全海城大概只此一家。"
+              "text": "能用三层暗网跳板单挑星耀服务器、还在江岸竞速夜顺手劫持赛车无线频段的『弱女子』，全海城大概只此一家。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -13452,7 +13581,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "切，嘴皮子倒是不笨！行啊，我给你三秒钟——拿出一个让我不按回车销毁键的理由，不然今天你就空手下楼！"
+              "text": "切，嘴皮子倒是不笨！行啊，我给你三秒钟——拿出一个让我不按回车销毁键的理由，不然今天你就空手下楼！",
+              "expression": "cold"
             },
             {
               "type": "system_choice",
@@ -13701,7 +13831,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "不只听见了，那一秒我手里的热泡面都差点扣在键盘上！整整三千六百五十天，那个监听窗口永远只有一片雪花点——直到那个雨夜，它突然亮起了陆渊叔叔当年设下的『天枢一号』绿灯。"
+              "text": "不只听见了，那一秒我手里的热泡面都差点扣在键盘上！整整三千六百五十天，那个监听窗口永远只有一片雪花点——直到那个雨夜，它突然亮起了陆渊叔叔当年设下的『天枢一号』绿灯。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -13739,7 +13870,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "爸妈为了防止核心密钥落进叛徒手里，反锁实验室亲手烧毁了主服务器，再没能走出来。是周老拼着老命把我从火场外头抱回城南老街养大，还替我保住了这枚只剩监听功能的旧密钥残片。"
+              "text": "爸妈为了防止核心密钥落进叛徒手里，反锁实验室亲手烧毁了主服务器，再没能走出来。是周老拼着老命把我从火场外头抱回城南老街养大，还替我保住了这枚只剩监听功能的旧密钥残片。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -13763,7 +13895,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
-              "text": "你一个人守着这枚残片，在老街阁楼里听了十年……就是为了等它重新响起的那七毫秒？"
+              "text": "你一个人守着这枚残片，在老街阁楼里听了十年……就是为了等它重新响起的那七毫秒？",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -13773,7 +13906,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "不然呢？周老总让我别碰当年那摊脏水，安安心心在老街修瓷器过一辈子。可我闭上眼就记得那晚火光冲天的味道——害死我爸妈、逼走陆渊叔叔的那只幕后黑手，现在还穿着体面西装在海城和京城享福，我凭什么咽得下这口气！"
+              "text": "不然呢？周老总让我别碰当年那摊脏水，安安心心在老街修瓷器过一辈子。可我闭上眼就记得那晚火光冲天的味道——害死我爸妈、逼走陆渊叔叔的那只幕后黑手，现在还穿着体面西装在海城和京城享福，我凭什么咽得下这口气！",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -13803,7 +13937,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "总算跟上我的网速了，陆大老板。不过丑话说在前头，我可不是你花钱就能随便使唤的打工仔。想让我把开阳密钥的底牌和你共享，咱们得先把合作规矩谈明白！"
+              "text": "总算跟上我的网速了，陆大老板。不过丑话说在前头，我可不是你花钱就能随便使唤的打工仔。想让我把开阳密钥的底牌和你共享，咱们得先把合作规矩谈明白！",
+              "expression": "smile"
             },
             {
               "type": "system_choice",
@@ -14099,7 +14234,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "喂，大老板，明晚记得穿双防滑的鞋，顺便别忘了带我的超大杯冰美式——敢迟到一分钟，我就把你车牌号挂进鬼市黑名单！"
+              "text": "喂，大老板，明晚记得穿双防滑的鞋，顺便别忘了带我的超大杯冰美式——敢迟到一分钟，我就把你车牌号挂进鬼市黑名单！",
+              "expression": "smile"
             },
             {
               "type": "thought",
@@ -14145,7 +14281,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "innerThought": "这人刚才在阁楼上差点把我逼到掀桌，转头听说周老今晚去鬼市掌眼，连外套都没扣严实就跟出来了……行吧，勉强不算那种只会在酒局吹牛的草包。",
-              "text": "先说清楚，带你进城南地下鬼市，不是因为信了你那套天枢握手信号。今晚阿坤设局请钱总看一件『明宣德青花缠枝莲赏瓶』，周老被硬拉去当证人，我怕老爷子吃闷亏。"
+              "text": "先说清楚，带你进城南地下鬼市，不是因为信了你那套天枢握手信号。今晚阿坤设局请钱总看一件『明宣德青花缠枝莲赏瓶』，周老被硬拉去当证人，我怕老爷子吃闷亏。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -14287,7 +14424,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "innerThought": "等等，他连我看都没看清的那筐黑乌砂都扫到了？而且一开口就能精准点出氢氟酸做旧要靠水和侧光破局……这人眼神毒得简直不像外行！",
-              "text": "油泥废石？呵，那筐黑皮老料连我都多瞟了两眼，皮壳紧致起砂，就是表面糊满机油遮了表现。行啊陆大老板，配合你演一场双簧——不过说好，先保周老体面，再剐阿坤的肉。"
+              "text": "油泥废石？呵，那筐黑皮老料连我都多瞟了两眼，皮壳紧致起砂，就是表面糊满机油遮了表现。行啊陆大老板，配合你演一场双簧——不过说好，先保周老体面，再剐阿坤的肉。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -14304,7 +14442,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/npc/qian.webp",
               "activeSide": "left",
-              "text": "钱总，这笔一千万先缓十秒。花一千万买件景德镇上个月刚出炉、在氢氟酸桶里泡过澡的工艺品，传回您的矿业圈里，怕是要被老弟兄们笑一整年。"
+              "text": "钱总，这笔一千万先缓十秒。花一千万买件景德镇上个月刚出炉、在氢氟酸桶里泡过澡的工艺品，传回您的矿业圈里，怕是要被老弟兄们笑一整年。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -14547,7 +14686,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "喂陆沉，你疯啦？那石头黑得跟煤球似的，还糊满柴油味，皮壳连条正经蟒带都看不见，买回去垫桌脚都嫌脏手！走啦走啦，别在这儿给人送回血钱！"
+              "text": "喂陆沉，你疯啦？那石头黑得跟煤球似的，还糊满柴油味，皮壳连条正经蟒带都看不见，买回去垫桌脚都嫌脏手！走啦走啦，别在这儿给人送回血钱！",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -14808,7 +14948,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/npc/akun.webp",
               "activeSide": "left",
-              "text": "顺便转告你背后的东家——星耀不夜城的暗渠断了，城南鬼市这块灰地盘，从今晚起也换规矩了。滚吧。"
+              "text": "顺便转告你背后的东家——星耀不夜城的暗渠断了，城南鬼市这块灰地盘，从今晚起也换规矩了。滚吧。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -14872,7 +15013,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
-              "text": "手这么凉，先捂着。今晚帝王绿的眼力有你一半功劳，我的私人顾问副卡和古玩盘口情报分红明天让陈默送去阁楼。以后有硬骨头，一起啃。"
+              "text": "手这么凉，先捂着。今晚帝王绿的眼力有你一半功劳，我的私人顾问副卡和古玩盘口情报分红明天让陈默送去阁楼。以后有硬骨头，一起啃。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -14883,7 +15025,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "innerThought": "切，谁要他一杯五块钱的豆浆就收买啊……不过确实挺暖手的。而且他从头到尾没问我为什么偷克隆阿坤手机，这种不乱刨根问底的分寸感，还挺顺眼。",
-              "text": "喂，别以为拿杯豆浆加几百万分红就能收编我『K』！……行吧，顾问可以挂个名，但我只认账本和证据，哪天你敢学那帮豪门干脏事，我第一个黑光你的账户！"
+              "text": "喂，别以为拿杯豆浆加几百万分红就能收编我『K』！……行吧，顾问可以挂个名，但我只认账本和证据，哪天你敢学那帮豪门干脏事，我第一个黑光你的账户！",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -14921,7 +15064,8 @@
               "name": "陆知微",
               "role": "鉴宝天才 · 黑客「K」",
               "sprite": "/assets/characters/lu_zhiwei.png",
-              "text": "……怎么会是盛世？而且最底下那页的元数据时间戳被人抹过又重签了……糟糕，陆沉昨天才刚替苏清婉托过底，这份东西发过去，天亮后的陆家湾怕是要塌半边天了。"
+              "text": "……怎么会是盛世？而且最底下那页的元数据时间戳被人抹过又重签了……糟糕，陆沉昨天才刚替苏清婉托过底，这份东西发过去，天亮后的陆家湾怕是要塌半边天了。",
+              "expression": "cold"
             },
             {
               "type": "thought",
@@ -15057,7 +15201,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
-              "text": "你继续追那第十四页和苏文渊的邮箱链路，不要停。但陆家湾三十二层，我今天必须去一趟。盛世究竟是不是踩着陆氏尸骨起家的，我要亲眼看苏清婉的眼睛。"
+              "text": "你继续追那第十四页和苏文渊的邮箱链路，不要停。但陆家湾三十二层，我今天必须去一趟。盛世究竟是不是踩着陆氏尸骨起家的，我要亲眼看苏清婉的眼睛。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -15086,7 +15231,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "苏二叔消息一向灵通。不过账该跟谁算、怎么算，我只找能拍板的人谈。"
+              "text": "苏二叔消息一向灵通。不过账该跟谁算、怎么算，我只找能拍板的人谈。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -15173,7 +15319,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "是。你第一反应没有否认公章真伪，没有质疑二点八折的掠夺价，更没有装作第一次听说陆渊这个名字。苏清婉，我只问你一句——2016 年那场黑天鹅风暴里，盛世究竟是趁火打劫的秃鹫，还是背后另有隐情？"
+              "text": "是。你第一反应没有否认公章真伪，没有质疑二点八折的掠夺价，更没有装作第一次听说陆渊这个名字。苏清婉，我只问你一句——2016 年那场黑天鹅风暴里，盛世究竟是趁火打劫的秃鹫，还是背后另有隐情？",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -15203,7 +15350,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "2016 年我刚满十六岁，在海外念书。三年前父亲病逝、我接管盛世时，这份交割清单早已锁进绝密库。但我核过账——盛世确实以十亿零六千万拿下了估值三十八亿的陆氏三大核心实业，也确实靠这三块实业熬过了那年寒冬。"
+              "text": "2016 年我刚满十六岁，在海外念书。三年前父亲病逝、我接管盛世时，这份交割清单早已锁进绝密库。但我核过账——盛世确实以十亿零六千万拿下了估值三十八亿的陆氏三大核心实业，也确实靠这三块实业熬过了那年寒冬。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -15213,7 +15361,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "我父亲临终前只交代过我一句话：『无论多难，绝不可拆卖陆氏留下的三块实业根基。』至于有没有补充协议、当年到底签了什么条件——档案库里没有。陆沉，盛世吃下陆氏资产是白纸黑字的事实，没有原件之前，我说的每一个字，听起来都只是替苏家洗地。"
+              "text": "我父亲临终前只交代过我一句话：『无论多难，绝不可拆卖陆氏留下的三块实业根基。』至于有没有补充协议、当年到底签了什么条件——档案库里没有。陆沉，盛世吃下陆氏资产是白纸黑字的事实，没有原件之前，我说的每一个字，听起来都只是替苏家洗地。",
+              "expression": "moved"
             },
             {
               "type": "thought",
@@ -15416,7 +15565,8 @@
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
               "innerThought": "二叔和赵正雄这两天在离岸渠道的资金调动太反常了，盛世明天随时要挨一记致命暗刀。既然他已经认定苏家欠着陆渊叔叔的债，那就趁现在把他的钱和人全都摘干净吧……别连累他跟我一起沉进泥潭。",
-              "text": "你此前托底盛世的优先资金池，本金已原路退回，应结的季度优先分红五百八十万，我也让财务走独立托管通道划到你名下。签了这份解约确认书，从今晚起，盛世与你两清。"
+              "text": "你此前托底盛世的优先资金池，本金已原路退回，应结的季度优先分红五百八十万，我也让财务走独立托管通道划到你名下。签了这份解约确认书，从今晚起，盛世与你两清。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -15641,7 +15791,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "陈默，你跟着我父亲二十年，今天别再拿规矩敷衍我。2016 年风暴那周，盛世资本二点八折吃下陆氏三大实业，你当时就在海城——苏振华到底是落井下石，还是另有隐情？"
+              "text": "陈默，你跟着我父亲二十年，今天别再拿规矩敷衍我。2016 年风暴那周，盛世资本二点八折吃下陆氏三大实业，你当时就在海城——苏振华到底是落井下石，还是另有隐情？",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -15668,7 +15819,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "right",
-              "text": "给我一天时间，我立刻去城南请周老合钥取信！在此之前，请少爷务必稳住心神，千万别让暗处挑拨离间的真凶坐收渔翁之利！"
+              "text": "给我一天时间，我立刻去城南请周老合钥取信！在此之前，请少爷务必稳住心神，千万别让暗处挑拨离间的真凶坐收渔翁之利！",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -15678,7 +15830,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "好，我等你们二十四小时。同时让知微和我的量化交易台死盯苏文渊与赵家——盛世刚刚少了我的托底，明天的陆家湾，绝不会太平。"
+              "text": "好，我等你们二十四小时。同时让知微和我的量化交易台死盯苏文渊与赵家——盛世刚刚少了我的托底，明天的陆家湾，绝不会太平。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -15726,7 +15879,8 @@
               "role": "赵氏地产少东家",
               "sprite": "/assets/characters/zhao_tianyu.png",
               "innerThought": "外滩被冻结一亿八授信，星耀直播间和城南鬼市又接连被那小子掀翻！爸这回把全部身家全押上，明天九点十五只要把盛世砸穿跌停，苏清婉滚蛋，姓陆的也得跟着断臂！",
-              "text": "爸，苏二叔，刚收到盛世内部保洁与门禁那条线的死信——陆沉昨天傍晚在三十二层跟苏清婉彻底闹翻了！连他压在盛世的优先托管池都连本带利撤得干干净净，这简直是老天爷送上门的绝杀窗口！"
+              "text": "爸，苏二叔，刚收到盛世内部保洁与门禁那条线的死信——陆沉昨天傍晚在三十二层跟苏清婉彻底闹翻了！连他压在盛世的优先托管池都连本带利撤得干干净净，这简直是老天爷送上门的绝杀窗口！",
+              "expression": "smug"
             },
             {
               "type": "dialogue",
@@ -15811,7 +15965,8 @@
               "name": "赵天宇",
               "role": "赵氏地产少东家",
               "sprite": "/assets/characters/zhao_tianyu.png",
-              "text": "等盛世一崩，陆沉在陆家湾和城南签的那几份联保协议全得跟着受损，到时候咱们反手再断他的银行通道——爸，这回我看他还拿什么装神弄鬼！"
+              "text": "等盛世一崩，陆沉在陆家湾和城南签的那几份联保协议全得跟着受损，到时候咱们反手再断他的银行通道——爸，这回我看他还拿什么装神弄鬼！",
+              "expression": "smug"
             },
             {
               "type": "dialogue",
@@ -16204,7 +16359,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "哟，刚还冷着脸说要跟盛世两清呢，一听苏文渊设连环套，立马把海城四路人马全拉起来打总攻啦？行，那第三路算我一份——明早九点十五分，我负责在三分钟内把玄岳那七层离岸壳账户扒得连底裤都不剩！"
+              "text": "哟，刚还冷着脸说要跟盛世两清呢，一听苏文渊设连环套，立马把海城四路人马全拉起来打总攻啦？行，那第三路算我一份——明早九点十五分，我负责在三分钟内把玄岳那七层离岸壳账户扒得连底裤都不剩！",
+              "expression": "smile"
             },
             {
               "type": "system_choice",
@@ -16431,7 +16587,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "同时让你在外滩物业的暗线死盯苏清婉公寓动向，无论如何不能让律师在零点前拿走签好字的辞呈！走！"
+              "text": "同时让你在外滩物业的暗线死盯苏清婉公寓动向，无论如何不能让律师在零点前拿走签好字的辞呈！走！",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -16645,7 +16802,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "把车钥匙给我！我亲自开去外滩！"
+              "text": "把车钥匙给我！我亲自开去外滩！",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -16759,7 +16917,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "left",
-              "text": "不准签。这纸卖身契一样的辞呈，今天谁敢让你签，我连托管行一起掀了！"
+              "text": "不准签。这纸卖身契一样的辞呈，今天谁敢让你签，我连托管行一起掀了！",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -16954,7 +17113,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "left",
-              "text": "我要是不冲过来，明早陆家湾最漂亮的对手兼搭档，就要傻乎乎替苏文渊腾位置了。怎么，现在还让我滚出盛世三十二层吗？"
+              "text": "我要是不冲过来，明早陆家湾最漂亮的对手兼搭档，就要傻乎乎替苏文渊腾位置了。怎么，现在还让我滚出盛世三十二层吗？",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -17024,7 +17184,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "left",
-              "text": "谁说要你一个人硬顶？明早我们要打的不是防守战，是四线合围的『地天板世纪逼空』。"
+              "text": "谁说要你一个人硬顶？明早我们要打的不是防守战，是四线合围的『地天板世纪逼空』。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -17257,7 +17418,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "那就请二叔在会议室里多喝两杯茶。今天下午三点收盘钟响的时候，宣读罢免令和清盘通知书的人，会是我们。"
+              "text": "那就请二叔在会议室里多喝两杯茶。今天下午三点收盘钟响的时候，宣读罢免令和清盘通知书的人，会是我们。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -17401,7 +17563,8 @@
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
               "innerThought": "苏文渊以为昨晚我已经绝望签字，以为陆沉不会出现……呵呵，二叔，你马上就会听见你这辈子最不想听见的声音。",
-              "text": "二叔消息这么灵通，连我昨晚桌上有份辞呈都知道？可惜让你白忙活一趟了——那张纸，昨晚已经被撕碎扔进垃圾桶了。"
+              "text": "二叔消息这么灵通，连我昨晚桌上有份辞呈都知道？可惜让你白忙活一趟了——那张纸，昨晚已经被撕碎扔进垃圾桶了。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -17411,7 +17574,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "早上好，苏二叔。顺便替我给旁边的赵正雄和京城玄岳带句话——你们借来的十二亿六千万融券弹药，今天一股都别想活着买回去。"
+              "text": "早上好，苏二叔。顺便替我给旁边的赵正雄和京城玄岳带句话——你们借来的十二亿六千万融券弹药，今天一股都别想活着买回去。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -17464,7 +17628,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
               "innerThought": "哼，平时只在微博底下看营销号蹦跶，今天可是老板头一回点名让我打正面金融舆情战！十二路顶级财经加娱乐矩阵同时切流，我要把赵家那帮水军号锤到永久封禁！",
-              "text": "老板、苏总早安呀～十二路高清全网热搜直播间、三十八家合作财经门户全部准备就绪！知微发来的假审计 PS 原始图层时间戳和真实托管行验资回执都已经贴进提词器了——等你们一声令下！"
+              "text": "老板、苏总早安呀～十二路高清全网热搜直播间、三十八家合作财经门户全部准备就绪！知微发来的假审计 PS 原始图层时间戳和真实托管行验资回执都已经贴进提词器了——等你们一声令下！",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -17652,7 +17817,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "一百七十八秒，提前两秒交卷！开曼主基金 → BVI 壳一 → 港岛星辉代持 → 深圳前海通道 → 京城玄岳 SPV → 赵正雄抵押过桥担保户 → 苏文渊小舅子名下的关联席位——七层马甲全部打穿，一个没跑！"
+              "text": "一百七十八秒，提前两秒交卷！开曼主基金 → BVI 壳一 → 港岛星辉代持 → 深圳前海通道 → 京城玄岳 SPV → 赵正雄抵押过桥担保户 → 苏文渊小舅子名下的关联席位——七层马甲全部打穿，一个没跑！",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -17694,7 +17860,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "别慌，看天枢的余弹计数——玄岳这两波砸盘是回光返照，他们能借来的现货融券只剩最后不到一成八！现在他们把所有压箱底的筹码都堆到了跌停板附近，反而省得我们满盘去捞！"
+              "text": "别慌，看天枢的余弹计数——玄岳这两波砸盘是回光返照，他们能借来的现货融券只剩最后不到一成八！现在他们把所有压箱底的筹码都堆到了跌停板附近，反而省得我们满盘去捞！",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -18031,7 +18198,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "热搜前十已经彻底变成盛世和陆家湾大胜的狂欢现场啦～老板，今晚庆功宴要是敢少了我那杯香槟，我可要在直播间里念叨你一整周哦。"
+              "text": "热搜前十已经彻底变成盛世和陆家湾大胜的狂欢现场啦～老板，今晚庆功宴要是敢少了我那杯香槟，我可要在直播间里念叨你一整周哦。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -18061,7 +18229,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
-              "text": "干得漂亮，知微。市场上的账盘口算清，法律上的账交给经侦算清。"
+              "text": "干得漂亮，知微。市场上的账盘口算清，法律上的账交给经侦算清。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -18202,7 +18371,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "二叔，坐下吧。站得太高，一会儿摔下来更难看。第一，三亿五千万回购抄在跌停底部，收盘已替盛世净赚七千六百万账面浮盈；第二，陆沉不是外人——陈先生，请把三件东西投上大屏。"
+              "text": "二叔，坐下吧。站得太高，一会儿摔下来更难看。第一，三亿五千万回购抄在跌停底部，收盘已替盛世净赚七千六百万账面浮盈；第二，陆沉不是外人——陈先生，请把三件东西投上大屏。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -18284,7 +18454,8 @@
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
               "innerThought": "你抹掉我爸清白的那第十四页、逼得我昨晚差点亲手签下辞呈的时候，可曾念过半分我爸是你亲大哥的情分？今日当着盛世全部董事，我终于替爸清理干净了门户。",
-              "text": "你偷改我爸底稿、把陆氏和我爸十年清誉当脏泥往外泼的时候，就不配再叫我一声侄女。现在发起临时董事局实名表决——同意即刻罢免苏文渊全部董事席位、冻结其关联分红、并将全部做空与改账证据移交司法机关的，请举手！"
+              "text": "你偷改我爸底稿、把陆氏和我爸十年清誉当脏泥往外泼的时候，就不配再叫我一声侄女。现在发起临时董事局实名表决——同意即刻罢免苏文渊全部董事席位、冻结其关联分红、并将全部做空与改账证据移交司法机关的，请举手！",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -18464,7 +18635,8 @@
               "role": "赵氏地产少东家",
               "sprite": "/assets/characters/zhao_tianyu.png",
               "innerThought": "怎么会这样……昨天晚上我们还计划着吞并盛世、把陆沉赶出海城，怎么才过了一天，银行封了全部账户，连经侦都直接上门抓人了？！",
-              "text": "你们凭什么封我家的楼？！还有，放开我爸！！炒股亏钱而已，我们有地可以抵债，你们凭什么带我爸走！！"
+              "text": "你们凭什么封我家的楼？！还有，放开我爸！！炒股亏钱而已，我们有地可以抵债，你们凭什么带我爸走！！",
+              "expression": "panic"
             },
             {
               "type": "dialogue",
@@ -18760,7 +18932,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
-              "text": "我明天准备带一束白菊，去趟城郊陵园看看我爸。顺便告诉他，十年前他替陆叔叔守住的三块实业一根毫毛都没掉，苏文渊也清出去了——还有，陆渊叔叔的儿子，已经长成比我们所有人都更稳重可靠的执棋人了。"
+              "text": "我明天准备带一束白菊，去趟城郊陵园看看我爸。顺便告诉他，十年前他替陆叔叔守住的三块实业一根毫毛都没掉，苏文渊也清出去了——还有，陆渊叔叔的儿子，已经长成比我们所有人都更稳重可靠的执棋人了。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -18770,7 +18943,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "明天早上我陪你一起去。我也该替父亲，亲自给苏叔叔敬一杯茶。"
+              "text": "明天早上我陪你一起去。我也该替父亲，亲自给苏叔叔敬一杯茶。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -18798,7 +18972,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "赵家今天刚刚彻底垮台，谁还有胆子在海大动晚星的独奏会？！查出幕后是谁了吗？"
+              "text": "赵家今天刚刚彻底垮台，谁还有胆子在海大动晚星的独奏会？！查出幕后是谁了吗？",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -18825,7 +19000,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "赵家刚倒，白梦瑶就转头被京城中间人当成弃子枪使，连晚星养母的医院疗养通道都敢动……陈默，立刻联系维也纳音乐厅调运渠道，同时把海大礼堂安保权限接管过来，明天一早我去海大。"
+              "text": "赵家刚倒，白梦瑶就转头被京城中间人当成弃子枪使，连晚星养母的医院疗养通道都敢动……陈默，立刻联系维也纳音乐厅调运渠道，同时把海大礼堂安保权限接管过来，明天一早我去海大。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -18931,7 +19107,8 @@
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
               "innerThought": "赞助撤了，租厅尾款和录播机位全得自己补……可养母下周还要交靶向药费，如果这场独奏会砸了，维也纳交换生名额和国家奖学金就全没了。不能慌，也绝不能在陆沉哥面前哭着开口要钱。",
-              "text": "我知道了，谢谢师兄。场地尾款我会想办法凑齐，录播设备哪怕先用学院的旧机位顶着，周六晚上的曲目也不会取消。"
+              "text": "我知道了，谢谢师兄。场地尾款我会想办法凑齐，录播设备哪怕先用学院的旧机位顶着，周六晚上的曲目也不会取消。",
+              "expression": "moved"
             },
             {
               "type": "thought",
@@ -18993,7 +19170,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "left",
-              "text": "谱子没破，第三乐章的渐强记号还清清楚楚。先别站在风口里吹着，手凉了不好弹琴。"
+              "text": "谱子没破，第三乐章的渐强记号还清清楚楚。先别站在风口里吹着，手凉了不好弹琴。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -19003,7 +19181,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
-              "text": "陆沉哥……你怎么来了？对不起，本来想让你看一次干干净净的彩排，结果乱成这样。你别替我出钱，两家赞助的解约条款我回头自己找法学院师兄去谈，我能应付的。"
+              "text": "陆沉哥……你怎么来了？对不起，本来想让你看一次干干净净的彩排，结果乱成这样。你别替我出钱，两家赞助的解约条款我回头自己找法学院师兄去谈，我能应付的。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -19192,7 +19371,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "行啊大老板，刚把陆家湾掀了个底朝天，转头就有人摸进海大欺负小钢琴家了。不过对方雇的跑腿实在太业余——三楼走廊断了电，可对面教学楼天台的气象观测摄像头没断。"
+              "text": "行啊大老板，刚把陆家湾掀了个底朝天，转头就有人摸进海大欺负小钢琴家了。不过对方雇的跑腿实在太业余——三楼走廊断了电，可对面教学楼天台的气象观测摄像头没断。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -19274,7 +19454,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "innerThought": "他怎么会出现在这里？！难道刚才递钱被拍到了？不行，绝不能认，周律师说过只要我不松口，海大这种小地方查不到京城头上去……可他现在的眼神，怎么比在保时捷展厅那天还要冷？",
-              "text": "陆、陆沉？你怎么阴魂不散的……我路过大学城找老同学拿点东西，你有完没完？"
+              "text": "陆、陆沉？你怎么阴魂不散的……我路过大学城找老同学拿点东西，你有完没完？",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -19309,7 +19490,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "innerThought": "凭什么？！我跟了他三年熬成黄脸婆，一分手他就坐拥陆家湾百亿风光，连海大一个拉琴的穷学生都值得他亲自撑伞护着！我不过是想抓一根救命稻草，我有错吗？！",
-              "text": "是我干的又怎么样？！陆沉，你现在站得高了，动动手指就把赵家碾成灰，你知不知道我这半个月是怎么过的？催收电话打到我妈病床前，连房东都把我行李扔进楼道里！"
+              "text": "是我干的又怎么样？！陆沉，你现在站得高了，动动手指就把赵家碾成灰，你知不知道我这半个月是怎么过的？催收电话打到我妈病床前，连房东都把我行李扔进楼道里！",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -19319,7 +19501,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
-              "text": "那位周先生只让我搅黄一场学生音乐会，不伤人、不犯大事，就能给我一条去京城翻身的活路！凭什么林晚星那个丫头片子什么都不用争，就能站在聚光灯下让你护着？！"
+              "text": "那位周先生只让我搅黄一场学生音乐会，不伤人、不犯大事，就能给我一条去京城翻身的活路！凭什么林晚星那个丫头片子什么都不用争，就能站在聚光灯下让你护着？！",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -19329,7 +19512,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "left",
-              "text": "因为她穷到凑不齐药费的时候，没拿别人的前程去换自己的退路。白梦瑶，赵天宇没教过你吗——替大人物干脏活的人，从来只有用完即弃一种下场。"
+              "text": "因为她穷到凑不齐药费的时候，没拿别人的前程去换自己的退路。白梦瑶，赵天宇没教过你吗——替大人物干脏活的人，从来只有用完即弃一种下场。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -19339,7 +19523,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "left",
-              "text": "现在停手，把那位周先生的联系方式交出来，我可以当今天没在巷口见过你。否则周六之后，海城不会再有你的容身处。告诉我，姓周的为什么单单盯上她颈间那块旧银锁？"
+              "text": "现在停手，把那位周先生的联系方式交出来，我可以当今天没在巷口见过你。否则周六之后，海城不会再有你的容身处。告诉我，姓周的为什么单单盯上她颈间那块旧银锁？",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -19357,7 +19542,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "effect": "impact",
-              "text": "我怎么知道那破银锁值几个钱！我只听见周先生在车里给京城林家那边回电话，说绝不能让这丫头在周六直播镜头里露脸，更不能让那枚旧银锁被大房的人看见！陆沉，京城那帮人根本不是赵天宇这种货色，你护不住她的！"
+              "text": "我怎么知道那破银锁值几个钱！我只听见周先生在车里给京城林家那边回电话，说绝不能让这丫头在周六直播镜头里露脸，更不能让那枚旧银锁被大房的人看见！陆沉，京城那帮人根本不是赵天宇这种货色，你护不住她的！",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -19457,7 +19643,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "二十年前他们偷走了她的人生，这周六还想毁掉她的舞台。陈默，白梦瑶刚才往夜班保洁手里塞了两万块——以他们的做派，锁房和撤资只是开胃菜，真正的杀招一定留在周六开演前，目标多半就是海大音乐厅里唯一那台九尺演奏琴。"
+              "text": "二十年前他们偷走了她的人生，这周六还想毁掉她的舞台。陈默，白梦瑶刚才往夜班保洁手里塞了两万块——以他们的做派，锁房和撤资只是开胃菜，真正的杀招一定留在周六开演前，目标多半就是海大音乐厅里唯一那台九尺演奏琴。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -19671,7 +19858,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "来得正好。海城的局刚收完官，京城的客人就坐不住了。"
+              "text": "来得正好。海城的局刚收完官，京城的客人就坐不住了。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -19803,7 +19991,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "left",
-              "text": "十九点四十四分，离八点整还有十六分钟。不必委屈自己去弹立式琴——这首《月光》，配得上全亚洲最好的一台演奏琴。"
+              "text": "十九点四十四分，离八点整还有十六分钟。不必委屈自己去弹立式琴——这首《月光》，配得上全亚洲最好的一台演奏琴。",
+              "expression": "smile"
             },
             {
               "type": "system_choice",
@@ -20290,7 +20479,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "right",
               "innerThought": "城南高架桥下那两张淋湿在泥水里的红钞，原来真的买断了我这辈子唯一一次站在光里的机会……陆沉，你走得太高太远了，远到我现在连嫉妒的力气都没了。",
-              "text": "（惨淡地扯了扯嘴角，自己把双腕并到身前）……不用拉扯，我跟你们走。这出戏，确实该散场了。"
+              "text": "（惨淡地扯了扯嘴角，自己把双腕并到身前）……不用拉扯，我跟你们走。这出戏，确实该散场了。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -20324,7 +20514,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "left",
-              "text": "琴只是工具，真正让一千两百人站起来鼓掌的，是你自己练了十二年的那双手。快去跟媒体拍完大合照，明天我等你带自己烤的曲奇来庆功。"
+              "text": "琴只是工具，真正让一千两百人站起来鼓掌的，是你自己练了十二年的那双手。快去跟媒体拍完大合照，明天我等你带自己烤的曲奇来庆功。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -20461,7 +20652,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "替我回顾先生一句：茶我会喝，残局我也会接着下。只是海城的规矩，还轮不到京城来定。"
+              "text": "替我回顾先生一句：茶我会喝，残局我也会接着下。只是海城的规矩，还轮不到京城来定。",
+              "expression": "cold"
             },
             {
               "type": "thought",
@@ -20536,7 +20728,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "left",
-              "text": "苏总踩着点送酒上门，我哪敢怠慢。进来吧，醒酒器正好在岛台上。"
+              "text": "苏总踩着点送酒上门，我哪敢怠慢。进来吧，醒酒器正好在岛台上。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -20906,7 +21099,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei_home.png",
               "activeSide": "left",
-              "text": "既然是来修防火墙的，就少说两句俏皮话。半小时前扫外滩网关的那股信号，查到源头了？"
+              "text": "既然是来修防火墙的，就少说两句俏皮话。半小时前扫外滩网关的那股信号，查到源头了？",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -21401,7 +21595,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "外资抽贷、真假千金、公海暗拍、暗网试探……顾明泽，你还没露面就已经连出四张重牌。明早九点半，倒要看看你袖子里，到底藏着哪一枚北斗星轨。"
+              "text": "外资抽贷、真假千金、公海暗拍、暗网试探……顾明泽，你还没露面就已经连出四张重牌。明早九点半，倒要看看你袖子里，到底藏着哪一枚北斗星轨。",
+              "expression": "cold"
             },
             {
               "type": "thought",
@@ -21467,7 +21662,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "体面杀人，总好过赵天宇那种只会扔两百块钱的草包。至少坐下来讲规矩的时候，大家能把账算清楚。你在石阶下守着，我一个人进去喝这杯茶。"
+              "text": "体面杀人，总好过赵天宇那种只会扔两百块钱的草包。至少坐下来讲规矩的时候，大家能把账算清楚。你在石阶下守着，我一个人进去喝这杯茶。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -21508,7 +21704,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "原来昨晚三号包厢里那道看戏的目光，是顾先生本人。顺便问一句，雇白梦瑶去毁琴的那位周经纪人，算你顾家的人，还是京城林家二房的狗？"
+              "text": "原来昨晚三号包厢里那道看戏的目光，是顾先生本人。顺便问一句，雇白梦瑶去毁琴的那位周经纪人，算你顾家的人，还是京城林家二房的狗？",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -21567,7 +21764,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "借外资银行的手给海城本地实业勒脖子，这就是京城顾氏的待客之道？接着说第二张。"
+              "text": "借外资银行的手给海城本地实业勒脖子，这就是京城顾氏的待客之道？接着说第二张。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -21815,7 +22013,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "「一意孤行」？顾先生说得真轻巧。若不是当年七枢内部出了「天璇」叛徒，勾结海外空头反手猎杀陆氏实业、烧毁实验室灭口，我父亲何至于以命锁池十年？"
+              "text": "「一意孤行」？顾先生说得真轻巧。若不是当年七枢内部出了「天璇」叛徒，勾结海外空头反手猎杀陆氏实业、烧毁实验室灭口，我父亲何至于以命锁池十年？",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -22031,7 +22230,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "正是。他已经确认我拿到了天权铜符，也摸清了晚星是摇光信物的守护人。三天后公海星耀号，是一场冲着吞并整个北斗七枢清算池设下的死局。"
+              "text": "正是。他已经确认我拿到了天权铜符，也摸清了晚星是摇光信物的守护人。三天后公海星耀号，是一场冲着吞并整个北斗七枢清算池设下的死局。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -22051,7 +22251,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "鸿门宴也要赴。海城我已经清了场，若不敢踏上公海把主动权抢回来，等京城和离岸资本合流反扑，盛世、星耀、还有晚星她们谁都退无可退。"
+              "text": "鸿门宴也要赴。海城我已经清了场，若不敢踏上公海把主动权抢回来，等京城和离岸资本合流反扑，盛世、星耀、还有晚星她们谁都退无可退。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -22183,7 +22384,8 @@
               "speaker": "lu_zhiwei",
               "name": "陆知微",
               "role": "鬼市天才鉴宝师 · 黑客 K",
-              "activeSide": "right"
+              "activeSide": "right",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -22197,7 +22399,8 @@
               "speaker": "lu_zhiwei",
               "name": "陆知微",
               "role": "鬼市天才鉴宝师 · 黑客 K",
-              "activeSide": "right"
+              "activeSide": "right",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -22224,7 +22427,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
-              "text": "知微，如果里面真藏着 2016 年那场火的旧物，可能会很难受。你要是不想下去，就在一楼替周老烧壶水，我下去抄录完暗码就上来。"
+              "text": "知微，如果里面真藏着 2016 年那场火的旧物，可能会很难受。你要是不想下去，就在一楼替周老烧壶水，我下去抄录完暗码就上来。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -22234,7 +22438,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "开什么国际玩笑！我从十三岁半夜醒来闻着焦糊味起，敲了十年代码、当了十年暗网黑客 K，追的就是 2016 年那场火的真相！现在都走到门前了，你让我躲在楼上喝茶？少看不起人，走！"
+              "text": "开什么国际玩笑！我从十三岁半夜醒来闻着焦糊味起，敲了十年代码、当了十年暗网黑客 K，追的就是 2016 年那场火的真相！现在都走到门前了，你让我躲在楼上喝茶？少看不起人，走！",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -22378,7 +22583,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "那只蓝布面的硬壳本子……我记得。我十三岁生日那年，妈妈就是用这种本子给我画函数曲线的……爷爷，为什么我爸妈的本子会在陆沉父亲的青铜账簿里？！"
+              "text": "那只蓝布面的硬壳本子……我记得。我十三岁生日那年，妈妈就是用这种本子给我画函数曲线的……爷爷，为什么我爸妈的本子会在陆沉父亲的青铜账簿里？！",
+              "expression": "moved"
             },
             {
               "type": "system_choice",
@@ -22596,7 +22802,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "这张游乐园票……我记得，那周六他们答应带我去看烟火，可周五晚上单位临时加急调令，说要回实验室做最后一次核心封库……我当时还赌气把房门反锁了，连句再见都没跟他们好好说……"
+              "text": "这张游乐园票……我记得，那周六他们答应带我去看烟火，可周五晚上单位临时加急调令，说要回实验室做最后一次核心封库……我当时还赌气把房门反锁了，连句再见都没跟他们好好说……",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -22625,7 +22832,8 @@
               "activeSide": "right",
               "effect": "heartbeat",
               "innerThought": "原来爸爸妈妈不是出车祸意外，更不是丢下我不管了……他们是为了护住零号协议，把自己锁在了烈火里，最后关头还在求爷爷别让我沾仇恨、让我好好吃饭……可我怎么可能不查，怎么可能不恨……",
-              "text": "（声音骤然破碎成细不可闻的气音）……笨蛋爸妈……谁让你们把自己锁在里面的……谁让你们说不让我碰密码的……"
+              "text": "（声音骤然破碎成细不可闻的气音）……笨蛋爸妈……谁让你们把自己锁在里面的……谁让你们说不让我碰密码的……",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -22656,7 +22864,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "陆沉……我是不是很没用啊……明明都当了十年的 K 了，怎么看到妈妈的字，一下就撑不住了……"
+              "text": "陆沉……我是不是很没用啊……明明都当了十年的 K 了，怎么看到妈妈的字，一下就撑不住了……",
+              "expression": "moved"
             },
             {
               "type": "thought",
@@ -22843,7 +23052,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "innerThought": "刚才哭成那样全被他看见了，丢死人了！不过……心里压了十年的大石头终于落了地，现在脑子比任何时候都清醒！",
-              "text": "咳、刚才暗库灰太大迷了眼睛，今晚的事出去不准提半个字！来干正事——我爸妈的密码本里留着 2016 年那册「青铜账簿」的逆向解码表，咱们立刻把叛徒的离岸资金链扒出来！"
+              "text": "咳、刚才暗库灰太大迷了眼睛，今晚的事出去不准提半个字！来干正事——我爸妈的密码本里留着 2016 年那册「青铜账簿」的逆向解码表，咱们立刻把叛徒的离岸资金链扒出来！",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -22926,7 +23136,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "锁定了！`XY-07` 的缩写就是**公海「星耀号」VIP 私人暗拍 07 号包厢**！当年害死我爸妈、又撞残琉璃哥哥的，全是挂靠在星耀号暗拍席位下的同一条黑金死链！"
+              "text": "锁定了！`XY-07` 的缩写就是**公海「星耀号」VIP 私人暗拍 07 号包厢**！当年害死我爸妈、又撞残琉璃哥哥的，全是挂靠在星耀号暗拍席位下的同一条黑金死链！",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -22952,7 +23163,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "那个傻女人疯了？！07 号包厢背后连着阿坤和顾明泽，她想一个人拿着请柬上公海当活诱饵套话，那是有去无回的死局！陆沉，快去星耀不夜城拦住她，我把全套交叉比对证据实时传你平板！"
+              "text": "那个傻女人疯了？！07 号包厢背后连着阿坤和顾明泽，她想一个人拿着请柬上公海当活诱饵套话，那是有去无回的死局！陆沉，快去星耀不夜城拦住她，我把全套交叉比对证据实时传你平板！",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -22960,7 +23172,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "照顾好周老，守住暗库原件——我现在去星耀不夜城，把她抓回来。"
+              "text": "照顾好周老，守住暗库原件——我现在去星耀不夜城，把她抓回来。",
+              "expression": "cold"
             },
             {
               "type": "thought",
@@ -23014,7 +23227,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "innerThought": "他怎么来得这么快？！明明我特意支开了公司司机，也没惊动任何人……不行，绝不能让他看出我今晚就要坐提前接驳艇上船，星耀号上是顾明泽和那伙买凶杀人的疯子，我不能连累他！",
-              "text": "哎呀，陆大少怎么大晚上冒雨跑来突击查岗呀？难不成是昨晚外滩没吃够香辣蟹，专门来找姐姐续摊的？"
+              "text": "哎呀，陆大少怎么大晚上冒雨跑来突击查岗呀？难不成是昨晚外滩没吃够香辣蟹，专门来找姐姐续摊的？",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -23024,7 +23238,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "把箱子放下，琉璃。先过来看看平板上的东西。"
+              "text": "把箱子放下，琉璃。先过来看看平板上的东西。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -23090,7 +23305,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "三年前医生说我哥醒来的几率不到百分之三时，我就发过誓——无论对方藏在多深的黑金网后面，就算要我赔上这张脸、这份清白、这条命，我也要亲手把他从暗处拽出来！"
+              "text": "三年前医生说我哥醒来的几率不到百分之三时，我就发过誓——无论对方藏在多深的黑金网后面，就算要我赔上这张脸、这份清白、这条命，我也要亲手把他从暗处拽出来！",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -23110,7 +23326,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "那不然呢？我哥在 ICU 躺了整整一千一百天，我签下那份恶心人的卖身契、在星耀不夜城陪着笑脸周旋三年，熬的不就是这只老狐狸肯露面的这一夜吗！"
+              "text": "那不然呢？我哥在 ICU 躺了整整一千一百天，我签下那份恶心人的卖身契、在星耀不夜城陪着笑脸周旋三年，熬的不就是这只老狐狸肯露面的这一夜吗！",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -23155,7 +23372,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "innerThought": "我当然知道可能回不来……所以我早就把医院的医疗信托转好了自动续费，只要能把录音传回岸上给经侦，我这条命换我哥一个清白值了！可陆沉不行，顾明泽正盯着他，我绝不能拖着他一起跳火坑——把话讲狠点，赶他走！",
-              "text": "陆大少，你别在这儿演什么霸道护花戏码了。当初在星耀盛典你砸三百万替我烧了卖身契，我沈琉璃知恩图报，陆家湾替你控过舆、外滩陪你喝过酒，咱俩的账早就两清了。"
+              "text": "陆大少，你别在这儿演什么霸道护花戏码了。当初在星耀盛典你砸三百万替我烧了卖身契，我沈琉璃知恩图报，陆家湾替你控过舆、外滩陪你喝过酒，咱俩的账早就两清了。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -23371,7 +23589,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "陆沉你松手！淋成这样你会发烧的——你到底想干什么呀？！我本来就是不夜城摸爬滚打出来的女人，命贱得很，拿自己赌一把怎么了？！"
+              "text": "陆沉你松手！淋成这样你会发烧的——你到底想干什么呀？！我本来就是不夜城摸爬滚打出来的女人，命贱得很，拿自己赌一把怎么了？！",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -23388,7 +23607,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
-              "text": "这三年我哪一天不是踩着刀尖笑给那些油腻金主看？我早习惯了一个人撑着，你现在挡在我前面，难道让我眼睁睁看着你为了我哥去跟京城顾家拼命吗？！"
+              "text": "这三年我哪一天不是踩着刀尖笑给那些油腻金主看？我早习惯了一个人撑着，你现在挡在我前面，难道让我眼睁睁看着你为了我哥去跟京城顾家拼命吗？！",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -23406,7 +23626,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
               "effect": "heartbeat",
-              "text": "沈琉璃，抬头听好——**从今晚起，你再也不必拿自己当筹码。**"
+              "text": "沈琉璃，抬头听好——**从今晚起，你再也不必拿自己当筹码。**",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -23416,7 +23637,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "我在星耀盛典替你烧掉那张卖身契，是因为你值得这世上最体面、最自由的活法，不是为了换你去公海给自己签第二张卖命契！"
+              "text": "我在星耀盛典替你烧掉那张卖身契，是因为你值得这世上最体面、最自由的活法，不是为了换你去公海给自己签第二张卖命契！",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -23445,7 +23667,8 @@
               "activeSide": "right",
               "effect": "heartbeat",
               "innerThought": "整整三年……这世上每个靠近我的人，都在暗地里给我标价，问我值多少榜一、能换多少流量、肯不肯低头陪笑。连我自己都快信了，我这辈子只能拿自己当筹码去换活路……直到他在暴雨里死死扣住我的手腕说，再也不必了……",
-              "text": "……你……陆沉，你知不知道这种话，对一个撑了三年的人有多要命……"
+              "text": "……你……陆沉，你知不知道这种话，对一个撑了三年的人有多要命……",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -23470,7 +23693,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "innerThought": "好吧，陆沉，姐姐彻底认输了。那张卖身契早就被你烧成灰了，可从今晚这场霓虹暴雨开始，我沈琉璃这颗真心，心甘情愿押死在你身上了。",
-              "text": "……坏蛋大老板……平时那么冷血理智，偏偏在这种时候这么会勾人命……好，我不一个人去了。从今晚起，我的命、我的心、还有明晚的星耀号，全归你管……行不行呀，哥哥？"
+              "text": "……坏蛋大老板……平时那么冷血理智，偏偏在这种时候这么会勾人命……好，我不一个人去了。从今晚起，我的命、我的心、还有明晚的星耀号，全归你管……行不行呀，哥哥？",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -23480,7 +23704,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "收下了，以后反悔也晚了。走，回屋喝姜茶——明晚怎么上船，听我的安排。"
+              "text": "收下了，以后反悔也晚了。走，回屋喝姜茶——明晚怎么上船，听我的安排。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -23570,7 +23795,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "对了琉璃姐，以后再敢随手挂我电话玩孤胆英雄，我就把你刚出道那会儿忘词笑场的黑历史剪成鬼畜挂全网！老老实实跟着大老板并肩上船，听见没？！"
+              "text": "对了琉璃姐，以后再敢随手挂我电话玩孤胆英雄，我就把你刚出道那会儿忘词笑场的黑历史剪成鬼畜挂全网！老老实实跟着大老板并肩上船，听见没？！",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -23591,7 +23817,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_home.png",
               "activeSide": "left",
-              "text": "他既然把牌桌搬到公海，我就陪他掀一次公海的桌子。琉璃，今晚早点歇着，明晚你是整艘星耀号最耀眼的女主人，而我，替你把 07 号包厢那只老狐狸亲手拎出来。"
+              "text": "他既然把牌桌搬到公海，我就陪他掀一次公海的桌子。琉璃，今晚早点歇着，明晚你是整艘星耀号最耀眼的女主人，而我，替你把 07 号包厢那只老狐狸亲手拎出来。",
+              "expression": "smile"
             },
             {
               "type": "system_choice",
@@ -23833,7 +24060,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "left",
-              "text": "我说过，今晚不是来偷账的，是来收账的。别离我视线超过十步，其余的交给我。"
+              "text": "我说过，今晚不是来偷账的，是来收账的。别离我视线超过十步，其余的交给我。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -24261,7 +24489,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "裴小姐好眼力。那这张维港的椅子，我先提前承情。"
+              "text": "裴小姐好眼力。那这张维港的椅子，我先提前承情。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -24319,7 +24548,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "left",
-              "text": "陈默会带两名船员暗中替你断后。如果走廊断电，拿到账本立刻退回主厅，别硬拼——你哥还在病房等你回去报平安，我也在牌桌上等你。"
+              "text": "陈默会带两名船员暗中替你断后。如果走廊断电，拿到账本立刻退回主厅，别硬拼——你哥还在病房等你回去报平安，我也在牌桌上等你。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -24678,7 +24908,8 @@
               "name": "陆知微",
               "role": "鬼市天才鉴宝师 · 黑客 K",
               "sprite": "/assets/characters/lu_zhiwei.png",
-              "text": "（对着喉麦露出野性十足的冷笑）阿沉、苏总，90 秒加密窄带打通了！苏黎世空头挂单底层路由我也顺手扒下来了，苏总——直接往死里砸他们！"
+              "text": "（对着喉麦露出野性十足的冷笑）阿沉、苏总，90 秒加密窄带打通了！苏黎世空头挂单底层路由我也顺手扒下来了，苏总——直接往死里砸他们！",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -24722,7 +24953,8 @@
               "name": "苏清婉",
               "role": "盛世资本执行总裁",
               "sprite": "/assets/characters/su_qingwan.png",
-              "text": "（盯着一路冲向逼空线的绿柱，沉声下令）继续锁仓扫货，不给苏黎世席位留一手平仓流动性——我要等零点十二分卫星恢复时，让顾明泽亲眼看着自己穿仓。"
+              "text": "（盯着一路冲向逼空线的绿柱，沉声下令）继续锁仓扫货，不给苏黎世席位留一手平仓流动性——我要等零点十二分卫星恢复时，让顾明泽亲眼看着自己穿仓。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -24795,7 +25027,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "牌局才刚暖手，顾少急什么？我倒是好奇，你那位外籍荷官每次洗牌前都要摸一下袖口，是这船上冷气太足，还是牌背上有什么见不得人的讲究？"
+              "text": "牌局才刚暖手，顾少急什么？我倒是好奇，你那位外籍荷官每次洗牌前都要摸一下袖口，是这船上冷气太足，还是牌背上有什么见不得人的讲究？",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -25240,7 +25473,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "商场上你冲我来，怎么出招我都接。动一个无辜老人的救命药，逼一个二十一岁的姑娘低头——顾明泽，你这是自己把顾家和林家二房在海城的退路，一并烧绝了。"
+              "text": "商场上你冲我来，怎么出招我都接。动一个无辜老人的救命药，逼一个二十一岁的姑娘低头——顾明泽，你这是自己把顾家和林家二房在海城的退路，一并烧绝了。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -25432,7 +25666,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "left",
-              "text": "她敢在病房里吓唬阿姨？难怪你一个人跑来外滩吹冷风——你是怕阿姨看见你红眼睛，才强撑到酒店才敢出来透气。"
+              "text": "她敢在病房里吓唬阿姨？难怪你一个人跑来外滩吹冷风——你是怕阿姨看见你红眼睛，才强撑到酒店才敢出来透气。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -25694,7 +25929,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "left",
-              "text": "顾少这支笔，还是留着明天签自己的违约声明吧。今天站在外滩瑰丽顶层要低头认错的人，不是晚星。"
+              "text": "顾少这支笔，还是留着明天签自己的违约声明吧。今天站在外滩瑰丽顶层要低头认错的人，不是晚星。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -26075,7 +26311,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "left",
-              "text": "正合我意。明晚半山，你带上你的三十六亿过桥债——我带上整个海城，送顾少体面北归。"
+              "text": "正合我意。明晚半山，你带上你的三十六亿过桥债——我带上整个海城，送顾少体面北归。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -26105,7 +26342,8 @@
               "name": "苏清婉（加密语音）",
               "role": "盛世资本执行总裁",
               "sprite": "/assets/characters/su_qingwan.png",
-              "text": "阿沉，外滩战果我刚听林姐说了，恭喜晚星。另外我已经查到顾明泽在海城华鑫信托那十亿过桥夹层的放款方——今晚我和钱总连夜去把优先级债权买断，明晚半山给他断最后一口气。"
+              "text": "阿沉，外滩战果我刚听林姐说了，恭喜晚星。另外我已经查到顾明泽在海城华鑫信托那十亿过桥夹层的放款方——今晚我和钱总连夜去把优先级债权买断，明晚半山给他断最后一口气。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -26218,7 +26456,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "left",
-              "text": "有你在中军压阵，陆家湾和本地信托这一侧我从不担心。"
+              "text": "有你在中军压阵，陆家湾和本地信托这一侧我从不担心。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -26691,7 +26930,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "拍卖师，顾氏恶意杠杆违约出局。现在，由海城本土实业联合体按二十二亿合理实业底价承接海城深水港核心地块——不炒地皮，不借高利过桥，每一分钱都落在实打实的深水码头与本土产业上。"
+              "text": "拍卖师，顾氏恶意杠杆违约出局。现在，由海城本土实业联合体按二十二亿合理实业底价承接海城深水港核心地块——不炒地皮，不借高利过桥，每一分钱都落在实打实的深水码头与本土产业上。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -26988,7 +27228,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "（声音轻得几乎发抖）阿沉，你来看这里——铜符背面的第三道星轨折角，和银锁内簧的第七道星轨折角，拼在一起恰好就是我爸妈手稿封面画的半幅北斗勺柄。"
+              "text": "（声音轻得几乎发抖）阿沉，你来看这里——铜符背面的第三道星轨折角，和银锁内簧的第七道星轨折角，拼在一起恰好就是我爸妈手稿封面画的半幅北斗勺柄。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -27069,7 +27310,8 @@
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "right",
               "innerThought": "十年了……三千六百五十个日夜。看你在城南淋雨、看你啃冷馒头、看你被人扔两百块钱在泥水里，我都只能硬逼自己站在暗处不许露头。老陆总，小少爷如今真的长成顶天立地的执局人了。",
-              "text": "先生，知微小姐，这把钥匙我贴身藏了整整十年，连睡觉都不敢离身半寸。"
+              "text": "先生，知微小姐，这把钥匙我贴身藏了整整十年，连睡觉都不敢离身半寸。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -27089,7 +27331,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "right",
-              "text": "是。2016 年深秋暴雨夜，老陆总把这把主钥塞进我掌心，只留下一道死命令——「守着阿沉十年，绝不可提前泄露半句内情，直到他靠自己熬过底层苦水、把海城压舱石重新攥在手里、并亲手收回至少两枚星轨凭证，再把这把钥匙交给他」。"
+              "text": "是。2016 年深秋暴雨夜，老陆总把这把主钥塞进我掌心，只留下一道死命令——「守着阿沉十年，绝不可提前泄露半句内情，直到他靠自己熬过底层苦水、把海城压舱石重新攥在手里、并亲手收回至少两枚星轨凭证，再把这把钥匙交给他」。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -27099,7 +27342,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "right",
-              "text": "先生或许不知道，那晚你在城南高架下被赵天宇把两百块钱扔进泥水里的时候，我撑着黑伞就停在百米外的迈巴赫里。老陆总定下的十年解封时刻是 23:55，我硬生生忍着没下车——看着你一眼都没看那两百块钱、挺直脊背走回隔断间，我就知道，老陆总赌赢了。"
+              "text": "先生或许不知道，那晚你在城南高架下被赵天宇把两百块钱扔进泥水里的时候，我撑着黑伞就停在百米外的迈巴赫里。老陆总定下的十年解封时刻是 23:55，我硬生生忍着没下车——看着你一眼都没看那两百块钱、挺直脊背走回隔断间，我就知道，老陆总赌赢了。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -27117,7 +27361,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "right",
-              "text": "（声音微微发涩，向陆沉深深躬身）十年之约已满，先生。老奴终于可以交差了。"
+              "text": "（声音微微发涩，向陆沉深深躬身）十年之约已满，先生。老奴终于可以交差了。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -27325,7 +27570,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "（声音微哑，几乎脱口而出）爸……你还活着？！"
+              "text": "（声音微哑，几乎脱口而出）爸……你还活着？！",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -27419,7 +27665,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "innerThought": "陆伯伯居然在十年前的遗言级录音里，专门记挂着叫了我一声「知微丫头」……爸妈的火种代码也还在！我不是孤零零一个人在黑夜里乱撞了。",
-              "text": "（声音极轻，带着一丝难得的哽咽）……我爸妈留的火种代码居然真的没毁。阿沉，陆伯伯还活着……他还一个人在海外替咱们引了十年的枪口……"
+              "text": "（声音极轻，带着一丝难得的哽咽）……我爸妈留的火种代码居然真的没毁。阿沉，陆伯伯还活着……他还一个人在海外替咱们引了十年的枪口……",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -27429,7 +27676,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
-              "text": "他活着。这就够了。我以为这十年自己是在替一个死去的人讨公道——原来，他一直站在我看不见的暗海里，等我长大去跟他会合。"
+              "text": "他活着。这就够了。我以为这十年自己是在替一个死去的人讨公道——原来，他一直站在我看不见的暗海里，等我长大去跟他会合。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -27656,7 +27904,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "我先回客房打包我的三台加密机和周老塞给我的老街茶饼！阿沉，七点停机坪见——谁要是敢趁我收拾东西偷跑，我就给你飞机广播循环播放我的黑历史吐槽！"
+              "text": "我先回客房打包我的三台加密机和周老塞给我的老街茶饼！阿沉，七点停机坪见——谁要是敢趁我收拾东西偷跑，我就给你飞机广播循环播放我的黑历史吐槽！",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -27709,7 +27958,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "right",
-              "text": "（罕见地露出一丝温和笑意）先生，刚才航站楼贵宾廊桥的值班主管打来电话——说天还没全亮，就已经有四位您最熟悉的身影在停机坪观景廊等着送行了。"
+              "text": "（罕见地露出一丝温和笑意）先生，刚才航站楼贵宾廊桥的值班主管打来电话——说天还没全亮，就已经有四位您最熟悉的身影在停机坪观景廊等着送行了。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -27719,7 +27969,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "（微怔，随即笑意蔓延至眼底）看来海城这最后一程，注定不会冷清了。"
+              "text": "（微怔，随即笑意蔓延至眼底）看来海城这最后一程，注定不会冷清了。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -28081,7 +28332,8 @@
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "right",
               "innerThought": "平时开几十亿并购会都不曾慌乱，可真看着飞机停在跑道上要载他去京城，心里还是空了一小块……别说太煽情的话，替他把海城后方守得滴水不漏，就是我最好的情书。",
-              "text": "就知道你熬了一夜没吃早饭。城南巷口老摊今早第一锅热阳春面，顺路让司机去拎的，上飞机趁热吃。盛世和海城港有我在，绝不会让你北上时分半分心——京城要是缺百亿级机构子弹，发个定位，我连夜飞过去。"
+              "text": "就知道你熬了一夜没吃早饭。城南巷口老摊今早第一锅热阳春面，顺路让司机去拎的，上飞机趁热吃。盛世和海城港有我在，绝不会让你北上时分半分心——京城要是缺百亿级机构子弹，发个定位，我连夜飞过去。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -28091,7 +28343,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan.png",
               "activeSide": "left",
-              "text": "堂堂盛世总裁，天没亮就替我操心一碗老巷热面——清婉，海城这盘大棋交给你坐镇，我比谁都放心。"
+              "text": "堂堂盛世总裁，天没亮就替我操心一碗老巷热面——清婉，海城这盘大棋交给你坐镇，我比谁都放心。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -28109,7 +28362,8 @@
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "right",
               "innerThought": "昨天他把我的世界从狂风暴雨里托了起来，今天轮到他去面对更遥远的风浪了……阿沉，无论你飞到哪一片天空，我的琴声和京城林家的大门都永远向你敞开。",
-              "text": "阿沉，妈妈今早醒来气色特别好，还念叨着让我替她祝你一路平安。京城林家大房那边我也跟爷爷打过招呼了，你落地尽管用我的摇光印调人。至于海大琴房的新曲子——我已经起草完第一乐章了，等你平安回来，第一个听。"
+              "text": "阿沉，妈妈今早醒来气色特别好，还念叨着让我替她祝你一路平安。京城林家大房那边我也跟爷爷打过招呼了，你落地尽管用我的摇光印调人。至于海大琴房的新曲子——我已经起草完第一乐章了，等你平安回来，第一个听。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -28119,7 +28373,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing.png",
               "activeSide": "left",
-              "text": "帮我告诉阿姨安心静养。等我把京城的事了结，不仅听你独奏新曲，也陪你回海大再走一遍银杏大道。"
+              "text": "帮我告诉阿姨安心静养。等我把京城的事了结，不仅听你独奏新曲，也陪你回海大再走一遍银杏大道。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -28137,7 +28392,8 @@
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "right",
               "innerThought": "早晨主治医生说哥哥手指刚刚对我的呼唤有了微弱反应……这份新生和公道全是陆沉用命替我挣回来的。京城也好港岛也好，只要他需要，我沈琉璃永远做他最锋利的聚光灯。",
-              "text": "哥哥，先汇报个天大的好消息——今天早上六点，我哥在病房里手指终于动了！星耀的洗钱残党也全部移交经侦了。下个月我就去京城和港岛筹建星耀分部，管他什么门阀旧盟还是暗拍女王，敢给哥哥使绊子，我掀翻他的舆论场！"
+              "text": "哥哥，先汇报个天大的好消息——今天早上六点，我哥在病房里手指终于动了！星耀的洗钱残党也全部移交经侦了。下个月我就去京城和港岛筹建星耀分部，管他什么门阀旧盟还是暗拍女王，敢给哥哥使绊子，我掀翻他的舆论场！",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -28151,7 +28407,8 @@
               "speaker": "shen_liuli",
               "name": "沈琉璃",
               "role": "星耀传媒合伙人",
-              "activeSide": "right"
+              "activeSide": "right",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -28165,7 +28422,8 @@
               "speaker": "shen_liuli",
               "name": "沈琉璃",
               "role": "星耀传媒合伙人",
-              "activeSide": "right"
+              "activeSide": "right",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -28175,7 +28433,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli.png",
               "activeSide": "left",
-              "text": "你哥苏醒在望，这就是启程前最好的消息。琉璃，这回终于可以堂堂正正站在聚光灯下为自己而活了。"
+              "text": "你哥苏醒在望，这就是启程前最好的消息。琉璃，这回终于可以堂堂正正站在聚光灯下为自己而活了。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -28193,7 +28452,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
               "innerThought": "哼，三位姐姐留在海城当大后方，我就近水楼台先抢到头等舱副驾啦！不过说真的……京城那个「天璇」老狐狸狡猾得很，我不亲自贴身看着老大，才不放心呢！",
-              "text": "哈喽各位姐姐别误会，我可不是来送机的——我是来蹭专机的！天枢第三层刚开，京城旧盟那群老古董的防火墙和离岸清关暗线，没我这个开阳传人坐老大旁边实时拆弹，他一个人应付得来吗？陈叔，我的座位靠窗吧？"
+              "text": "哈喽各位姐姐别误会，我可不是来送机的——我是来蹭专机的！天枢第三层刚开，京城旧盟那群老古董的防火墙和离岸清关暗线，没我这个开阳传人坐老大旁边实时拆弹，他一个人应付得来吗？陈叔，我的座位靠窗吧？",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -28203,7 +28463,8 @@
               "leftSprite": "/assets/characters/shen_liuli.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
-              "text": "（扑哧笑出声，伸手轻点陆知微鼻尖）小丫头算盘打得全停机坪都听见了～不过京城水深，有你这只小狐狸贴身盯着技术线，我们倒也真省心不少。"
+              "text": "（扑哧笑出声，伸手轻点陆知微鼻尖）小丫头算盘打得全停机坪都听见了～不过京城水深，有你这只小狐狸贴身盯着技术线，我们倒也真省心不少。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -28223,7 +28484,8 @@
               "leftSprite": "/assets/characters/lin_wanxing.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "left",
-              "text": "（笑着把一只装满维他命、热敷眼罩与暖宝宝的小布袋塞进知微背包外袋）知微姐，北方早晚冷，你和阿沉都要照顾好自己呀。"
+              "text": "（笑着把一只装满维他命、热敷眼罩与暖宝宝的小布袋塞进知微背包外袋）知微姐，北方早晚冷，你和阿沉都要照顾好自己呀。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -28233,7 +28495,8 @@
               "leftSprite": "/assets/characters/lin_wanxing.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "收到！保证把你们家海城新王完完整整带去、再风风光光带回来！"
+              "text": "收到！保证把你们家海城新王完完整整带去、再风风光光带回来！",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -28254,7 +28517,8 @@
               "name": "陈默",
               "role": "私人管家 · 十年守夜人",
               "sprite": "/assets/characters/chen_mo.png",
-              "text": "（含笑接过手机，退后两步细心取景）各位，朝阳正好，请看镜头。"
+              "text": "（含笑接过手机，退后两步细心取景）各位，朝阳正好，请看镜头。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -28269,7 +28533,8 @@
               "name": "陆沉",
               "role": "你",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "谢谢你们。没有你们一路并肩，海城这座城，我一个人走不到今天这一步。"
+              "text": "谢谢你们。没有你们一路并肩，海城这座城，我一个人走不到今天这一步。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -28733,7 +28998,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lu_zhiwei.png",
               "activeSide": "right",
-              "text": "（自信扬眉，飞快保存下两组坐标）那正好省得咱们挨家敲门了！天枢主权已归位，开阳火种已入轨——老大，这回京城和港岛，咱们掀个更大的桌子！"
+              "text": "（自信扬眉，飞快保存下两组坐标）那正好省得咱们挨家敲门了！天枢主权已归位，开阳火种已入轨——老大，这回京城和港岛，咱们掀个更大的桌子！",
+              "expression": "smile"
             },
             {
               "type": "narration",

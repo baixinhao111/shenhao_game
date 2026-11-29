@@ -194,8 +194,11 @@ interface StageSprites {
 }
 
 /** expression variants that exist on disk: /assets/characters/<id>_<expression>.png */
+const FACES = ['smile', 'cold', 'moved'];
 const EXPRESSIONS: Record<string, string[]> = {
-  su_qingwan: ['smile', 'cold', 'moved'],
+  protagonist: FACES, su_qingwan: FACES, lin_wanxing: FACES, shen_liuli: FACES,
+  lu_zhiwei: FACES, chen_mo: FACES, bai_mengyao: FACES,
+  zhao_tianyu: ['smug', 'angry', 'panic'],
 };
 
 /** swap the speaker's base sprite for the line's expression variant (outfit sprites are left alone) */
@@ -207,7 +210,7 @@ function withExpression(src: string | undefined, node: VNNode): string | undefin
 }
 
 /** expression variants share their base sprite's key, so switching faces doesn't re-run the enter animation */
-const spriteKey = (src?: string) => (src || '').replace(/_(smile|cold|moved)\.png$/, '.png');
+const spriteKey = (src?: string) => (src || '').replace(/_(smile|cold|moved|smug|angry|panic)\.png$/, '.png');
 
 function resolveStageSprites(queue: VNNode[], idx: number): StageSprites {
   const raw = resolveStageSpritesRaw(queue, idx);
