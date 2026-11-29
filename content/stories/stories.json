@@ -150,7 +150,8 @@
               "rightSprite": "/assets/characters/bai_mengyao.png",
               "activeSide": "left",
               "text": "存折里那十一万四，一半是我三年按月打进去的本金；上个月你报商业设计班差的一万二，是我从信用卡分期套出来的。想走随时可以，把账和人一并结清，才叫体面。",
-              "cg": "/assets/story/cg/cg_ep001.jpg"
+              "cg": "/assets/story/cg/cg_ep001.jpg",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -454,7 +455,8 @@
               "type": "system_alert",
               "title": "天枢静默终端 · 首次唤醒",
               "sprite": "/assets/characters/protagonist_early.png",
-              "text": "【生物特征及十年静默周期核验通过】受托人身份确认：陆沉。天枢家族信托 · 海城节点已于 23:55:00 自动解封，【消费返现授信】、【全维洞察读心】与【资产进修通道】正式开启。"
+              "text": "【生物特征及十年静默周期核验通过】受托人身份确认：陆沉。天枢家族信托 · 海城节点已于 23:55:00 自动解封，【消费返现授信】、【全维洞察读心】与【资产进修通道】正式开启。",
+              "voice": "/assets/voice/tianshu/e74916c64e61.mp3"
             },
             {
               "type": "narration",
@@ -470,7 +472,8 @@
               "type": "system_alert",
               "title": "私人银行同业清算通知",
               "sprite": "/assets/characters/protagonist_early.png",
-              "text": "您尾号 8419 的活期账户已入账人民币 200,000.00 元（附言：天枢节点初始生活备用金）。备注：首席执行管家将于明日清晨 06:30 亲赴城南拜会。"
+              "text": "您尾号 8419 的活期账户已入账人民币 200,000.00 元（附言：天枢节点初始生活备用金）。备注：首席执行管家将于明日清晨 06:30 亲赴城南拜会。",
+              "voice": "/assets/voice/tianshu/a38f16e367e1.mp3"
             },
             {
               "type": "narration",
@@ -536,7 +539,8 @@
                       "type": "system_alert",
                       "title": "天枢终端 · 节点主权已绑定",
                       "sprite": "/assets/characters/protagonist_early.png",
-                      "text": "受托人主权已锁定至陆沉，200,000 元初始备用金已归档。\n【核心模块已启用】投向实体产业、物业、座驾与高价值人脉时，可触发 2–10× 消费暴击返现；剧情、谈判、赌石与金融市场可调用全维洞察与读心；天枢积分可在【天枢】永久进修强化各项权限。"
+                      "text": "受托人主权已锁定至陆沉，200,000 元初始备用金已归档。\n【核心模块已启用】投向实体产业、物业、座驾与高价值人脉时，可触发 2–10× 消费暴击返现；剧情、谈判、赌石与金融市场可调用全维洞察与读心；天枢积分可在【天枢】永久进修强化各项权限。",
+                      "voice": "/assets/voice/tianshu/09ab45290160.mp3"
                     },
                     {
                       "type": "narration",
@@ -574,7 +578,8 @@
                       "type": "system_alert",
                       "title": "天枢终端 · 节点主权已绑定",
                       "sprite": "/assets/characters/protagonist_early.png",
-                      "text": "受托人主权已锁定至陆沉，200,000 元初始备用金已归档。\n【核心模块已启用】投向实体产业、物业、座驾与高价值人脉时，可触发 2–10× 消费暴击返现；剧情、谈判、赌石与金融市场可调用全维洞察与读心；天枢积分可在【天枢】永久进修强化各项权限。"
+                      "text": "受托人主权已锁定至陆沉，200,000 元初始备用金已归档。\n【核心模块已启用】投向实体产业、物业、座驾与高价值人脉时，可触发 2–10× 消费暴击返现；剧情、谈判、赌石与金融市场可调用全维洞察与读心；天枢积分可在【天枢】永久进修强化各项权限。",
+                      "voice": "/assets/voice/tianshu/09ab45290160.mp3"
                     },
                     {
                       "type": "narration",
@@ -605,7 +610,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/c4b7275332ae.mp3"
             },
             {
               "type": "narration",
@@ -754,7 +760,8 @@
               "type": "system_alert",
               "title": "天枢 · 全维洞察（股权与暗账穿透）",
               "sprite": "/assets/characters/protagonist_early.png",
-              "text": "目标：海城鼎盛建材商贸有限公司（实缴 0 元空壳通道）。四层穿透实控方：赵氏地产关联离岸代持账户。\n异常资金流：9 月 12 日转出 120,000 元至王强妻弟名下私人账户；关联风险提示：赵氏地产本周银行授信收紧，董事长赵正雄已临时冻结赵天宇大额自由签批权限。"
+              "text": "目标：海城鼎盛建材商贸有限公司（实缴 0 元空壳通道）。四层穿透实控方：赵氏地产关联离岸代持账户。\n异常资金流：9 月 12 日转出 120,000 元至王强妻弟名下私人账户；关联风险提示：赵氏地产本周银行授信收紧，董事长赵正雄已临时冻结赵天宇大额自由签批权限。",
+              "voice": "/assets/voice/tianshu/3d00bdb1ee1c.mp3"
             },
             {
               "type": "thought",
@@ -825,7 +832,8 @@
                       "type": "system_alert",
                       "title": "天枢 · 审计镜像归档完成",
                       "sprite": "/assets/characters/protagonist_early.png",
-                      "text": "已封装《城西项目虚假核价与关联回扣穿透报告》（含司法级哈希时间戳），可随时离线打印或一键抄送监管与集团审计口。"
+                      "text": "已封装《城西项目虚假核价与关联回扣穿透报告》（含司法级哈希时间戳），可随时离线打印或一键抄送监管与集团审计口。",
+                      "voice": "/assets/voice/tianshu/22dcf2991f7d.mp3"
                     },
                     {
                       "type": "narration",
@@ -872,7 +880,8 @@
                       "type": "system_alert",
                       "title": "天枢 · 组织关联推演",
                       "sprite": "/assets/characters/protagonist_early.png",
-                      "text": "城西旧改属盛世资本执行总裁【苏清婉】直管重点盘；下周集团内审由其亲自签发。异常标记：鼎盛建材入库豁免二次比价的批复流向，存在更高层级口头授意痕迹。"
+                      "text": "城西旧改属盛世资本执行总裁【苏清婉】直管重点盘；下周集团内审由其亲自签发。异常标记：鼎盛建材入库豁免二次比价的批复流向，存在更高层级口头授意痕迹。",
+                      "voice": "/assets/voice/tianshu/86fb83dd3a8c.mp3"
                     },
                     {
                       "type": "thought",
@@ -903,7 +912,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/f26a084f511c.mp3"
             },
             {
               "type": "narration",
@@ -954,7 +964,8 @@
               "leftSprite": "/assets/characters/protagonist_early.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "进来坐吧，屋里简陋，只有白开水。另外不用叫少爷，叫我陆沉或者陆先生就好。"
+              "text": "进来坐吧，屋里简陋，只有白开水。另外不用叫少爷，叫我陆沉或者陆先生就好。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -979,7 +990,8 @@
               "leftSprite": "/assets/characters/protagonist_early.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "这是父亲那块老百达翡丽怀表……十年前老宅查封时我翻遍了书房都没找到。它为什么停在二十三点五十五分？"
+              "text": "这是父亲那块老百达翡丽怀表……十年前老宅查封时我翻遍了书房都没找到。它为什么停在二十三点五十五分？",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -1300,13 +1312,15 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/d21ae5c4b4bf.mp3"
             },
             {
               "type": "system_alert",
               "title": "天枢清算池 · 首期实业试炼授信到账",
               "sprite": "/assets/characters/protagonist_early.png",
-              "text": "人民币 2,000,000.00 元已划入私行主账户（当前可支配流动资金逾 220 万元）。提示：首笔高价值实体标的或顶级座驾交易，将激活高倍实业杠杆清算。"
+              "text": "人民币 2,000,000.00 元已划入私行主账户（当前可支配流动资金逾 220 万元）。提示：首笔高价值实体标的或顶级座驾交易，将激活高倍实业杠杆清算。",
+              "voice": "/assets/voice/tianshu/cd7bd3267269.mp3"
             },
             {
               "type": "narration",
@@ -1334,7 +1348,8 @@
               "leftSprite": "/assets/characters/protagonist_early.png",
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
-              "text": "我知道那条弄堂，从前路过总以为早就歇业了。多谢提醒。"
+              "text": "我知道那条弄堂，从前路过总以为早就歇业了。多谢提醒。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -1696,7 +1711,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/2fa330cd2d87.mp3"
             },
             {
               "type": "narration",
@@ -2023,13 +2039,15 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/3bc27246ebf2.mp3"
             },
             {
               "type": "system_alert",
               "title": "天枢实业杠杆 · 节点情报清算",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "已确认高价值本土商业情报与城南关键人脉接入，离岸清算池释放人民币 500,000.00 元。当前可支配流动现金：2,700,000+ 元。"
+              "text": "已确认高价值本土商业情报与城南关键人脉接入，离岸清算池释放人民币 500,000.00 元。当前可支配流动现金：2,700,000+ 元。",
+              "voice": "/assets/voice/tianshu/453aa3ab61c8.mp3"
             },
             {
               "type": "narration",
@@ -2464,7 +2482,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/05387413522a.mp3"
             },
             {
               "type": "narration",
@@ -2718,7 +2737,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/306f9d050470.mp3"
             },
             {
               "type": "barrage",
@@ -2736,7 +2756,8 @@
               "type": "system_alert",
               "title": "天枢 · 实业杠杆 10× 暴击清算完成",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "首笔顶级资产建仓成功！离岸清算池触发【10 倍暴击返现】，人民币 10,000,000.00 元已实名入账！\n座驾【保时捷 911 Turbo S】已入库并设为当前出行座驾。"
+              "text": "首笔顶级资产建仓成功！离岸清算池触发【10 倍暴击返现】，人民币 10,000,000.00 元已实名入账！\n座驾【保时捷 911 Turbo S】已入库并设为当前出行座驾。",
+              "voice": "/assets/voice/tianshu/77d869f639be.mp3"
             },
             {
               "type": "narration",
@@ -3177,7 +3198,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/d2bb4bd9a8cc.mp3"
             },
             {
               "type": "narration",
@@ -3567,13 +3589,15 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/e465f3c78c1f.mp3"
             },
             {
               "type": "system_alert",
               "title": "清算入账 · 盛世和解补偿与天枢风控奖金",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "盛世资本反舞弊和解补偿及天枢企业风控推演清算合计人民币 600,000.00 元已入账。\n【人物关注度提升】苏清婉对你的初始审视度明显松动（好感 +15）。"
+              "text": "盛世资本反舞弊和解补偿及天枢企业风控推演清算合计人民币 600,000.00 元已入账。\n【人物关注度提升】苏清婉对你的初始审视度明显松动（好感 +15）。",
+              "voice": "/assets/voice/tianshu/405b6f3b7295.mp3"
             },
             {
               "type": "narration",
@@ -4050,7 +4074,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/1c5389a6f0e5.mp3"
             },
             {
               "type": "narration",
@@ -4063,7 +4088,8 @@
               "type": "system_alert",
               "title": "天枢环境感知 · 异常光学反光警告",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "方位：青石牌坊外三十米深灰商务车后窗微降三厘米，侦测到两枚长焦微单镜头持续锁定当前餐桌。\n关联链路穿透：外包跟拍公关账户资金流向与【苏文渊】私人助理存在间接交集，意图制造「盛世女总裁深夜私会前下属」绯闻打击董事局声望。"
+              "text": "方位：青石牌坊外三十米深灰商务车后窗微降三厘米，侦测到两枚长焦微单镜头持续锁定当前餐桌。\n关联链路穿透：外包跟拍公关账户资金流向与【苏文渊】私人助理存在间接交集，意图制造「盛世女总裁深夜私会前下属」绯闻打击董事局声望。",
+              "voice": "/assets/voice/tianshu/4a3ce4121e58.mp3"
             },
             {
               "type": "thought",
@@ -4343,13 +4369,15 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/1cad0ea2c914.mp3"
             },
             {
               "type": "system_alert",
               "title": "核心红颜解锁 · 苏清婉私人联络已建立",
               "sprite": "/assets/characters/su_qingwan.png",
-              "text": "已解锁核心红颜【苏清婉】，可随时于「联系」界面发送私信、邀约同行或委派金融产业。\n天枢实业杠杆清算释放人民币 800,000.00 元，苏清婉好感度大幅提升（+25）。"
+              "text": "已解锁核心红颜【苏清婉】，可随时于「联系」界面发送私信、邀约同行或委派金融产业。\n天枢实业杠杆清算释放人民币 800,000.00 元，苏清婉好感度大幅提升（+25）。",
+              "voice": "/assets/voice/tianshu/11a6efec93e4.mp3"
             },
             {
               "type": "narration",
@@ -4464,7 +4492,8 @@
               "type": "system_alert",
               "title": "天枢 · 实业标的初筛",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【标的识别：素白茶集 · 海大核心旗舰店】当前商业产权归属【盛矿实业（钱大富）】，品牌运营方存在扩店资金缺口。该标的符合「实业杠杆试炼」合规口径，若切入铺面或股权，可触发天枢返现清算。"
+              "text": "【标的识别：素白茶集 · 海大核心旗舰店】当前商业产权归属【盛矿实业（钱大富）】，品牌运营方存在扩店资金缺口。该标的符合「实业杠杆试炼」合规口径，若切入铺面或股权，可触发天枢返现清算。",
+              "voice": "/assets/voice/tianshu/4f87487653b2.mp3"
             },
             {
               "type": "narration",
@@ -4600,7 +4629,8 @@
               "title": "天枢全维洞察 · 光谱鉴伪",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【目标鞋履光学扫描完成】右侧鞋舌走线偏差 2.4mm，中底注胶存在低端合模溢边，鞋侧防伪批次号为公开重复码。判定：高仿莆田通货，市场批发成本约 360 元。另检测到目标赵宇轩名下存在两笔高息消费贷逾期。"
+              "text": "【目标鞋履光学扫描完成】右侧鞋舌走线偏差 2.4mm，中底注胶存在低端合模溢边，鞋侧防伪批次号为公开重复码。判定：高仿莆田通货，市场批发成本约 360 元。另检测到目标赵宇轩名下存在两笔高息消费贷逾期。",
+              "voice": "/assets/voice/tianshu/3f1df84fb75d.mp3"
             },
             {
               "type": "dialogue",
@@ -4791,7 +4821,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/9a66b2adf16b.mp3"
             },
             {
               "type": "narration",
@@ -4881,7 +4912,8 @@
               "title": "天枢 · 底层同源纹样预警",
               "sprite": "/assets/characters/lin_wanxing.png",
               "effect": "flash",
-              "text": "【高优先级密级共振！】视觉模块捕捉到「北斗七枢 · 摇光互保」同源星轨银印残纹！该制式与 2016 年陆渊封存之【七枚星轨凭证】数据库吻合度 94.7%。建议宿主保持静默观察，勿惊动外部监测节点。"
+              "text": "【高优先级密级共振！】视觉模块捕捉到「北斗七枢 · 摇光互保」同源星轨银印残纹！该制式与 2016 年陆渊封存之【七枚星轨凭证】数据库吻合度 94.7%。建议宿主保持静默观察，勿惊动外部监测节点。",
+              "voice": "/assets/voice/tianshu/ce3e38d3dce8.mp3"
             },
             {
               "type": "thought",
@@ -4993,7 +5025,8 @@
                       "title": "天枢杠杆清算 · 实业返现到账",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【实体商业优先受让定金核验通过】实业现金流撬动系数达标！天枢离岸清算池释放冻结本金，共计返现入账人民币 900,000 元，天枢积分 +60。"
+                      "text": "【实体商业优先受让定金核验通过】实业现金流撬动系数达标！天枢离岸清算池释放冻结本金，共计返现入账人民币 900,000 元，天枢积分 +60。",
+                      "voice": "/assets/voice/tianshu/831972807a85.mp3"
                     },
                     {
                       "type": "narration",
@@ -5066,7 +5099,8 @@
                       "title": "天枢实业尽调 · 节点奖励清算",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【大学城核心消费标的尽调建档完成】已录入「素白茶集」客流与坪效模型，天枢节点释放专项实业调研结算金人民币 900,000 元，天枢积分 +60。"
+                      "text": "【大学城核心消费标的尽调建档完成】已录入「素白茶集」客流与坪效模型，天枢节点释放专项实业调研结算金人民币 900,000 元，天枢积分 +60。",
+                      "voice": "/assets/voice/tianshu/6726570c822d.mp3"
                     },
                     {
                       "type": "narration",
@@ -5116,7 +5150,8 @@
                   ],
                   "stance": "wit"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/6a426f3750d0.mp3"
             },
             {
               "type": "narration",
@@ -5337,7 +5372,8 @@
               "title": "天枢穿透 · 壳基金欺诈预警",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【深度穿透完成：宏泰创投管理有限公司】注册资本 5000 万，实缴资本仅 10 万元；幕后穿透实控方为【赵氏文创置业】。其所谓 8000 万虚高估值系「高估低实缴 + 专利质押剥离」典型陷阱：一旦签署，若首年营收未达 3000 万，核心专利将零元归属赵氏，同时借学生团队搬迁声明绕过校史文保听证，强拆老音乐楼改建商业综合体。"
+              "text": "【深度穿透完成：宏泰创投管理有限公司】注册资本 5000 万，实缴资本仅 10 万元；幕后穿透实控方为【赵氏文创置业】。其所谓 8000 万虚高估值系「高估低实缴 + 专利质押剥离」典型陷阱：一旦签署，若首年营收未达 3000 万，核心专利将零元归属赵氏，同时借学生团队搬迁声明绕过校史文保听证，强拆老音乐楼改建商业综合体。",
+              "voice": "/assets/voice/tianshu/db8cb2460e67.mp3"
             },
             {
               "type": "thought",
@@ -5537,7 +5573,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/8ab75ce61431.mp3"
             },
             {
               "type": "narration",
@@ -5591,7 +5628,8 @@
               "type": "system_alert",
               "title": "天枢实业杠杆 · 科技与文教标的备案",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【清弦声学天使轮 & 百年琴房保护协议】已纳入天枢实业节点长期资产池。检测到高价值声誉及科技衍生权重提升，本幕结算时将释放对应实业杠杆激励。"
+              "text": "【清弦声学天使轮 & 百年琴房保护协议】已纳入天枢实业节点长期资产池。检测到高价值声誉及科技衍生权重提升，本幕结算时将释放对应实业杠杆激励。",
+              "voice": "/assets/voice/tianshu/fd2ac1f227d0.mp3"
             },
             {
               "type": "narration",
@@ -5798,7 +5836,8 @@
                       "title": "红颜结识 · 实业结算到账",
                       "sprite": "/assets/characters/lin_wanxing.png",
                       "effect": "impact",
-                      "text": "已与【林晚星】建立深度联系（微信好友已解锁）。【清弦声学及老琴房保护计划】实业杠杆清算入账人民币 1,200,000 元，天枢积分 +65。"
+                      "text": "已与【林晚星】建立深度联系（微信好友已解锁）。【清弦声学及老琴房保护计划】实业杠杆清算入账人民币 1,200,000 元，天枢积分 +65。",
+                      "voice": "/assets/voice/tianshu/cbff0fdd4aca.mp3"
                     }
                   ],
                   "stance": "heart",
@@ -5880,13 +5919,15 @@
                       "title": "红颜结识 · 实业结算到账",
                       "sprite": "/assets/characters/lin_wanxing.png",
                       "effect": "impact",
-                      "text": "已与【林晚星】建立深度联系（微信好友已解锁）。【清弦声学及老琴房保护计划】实业杠杆清算入账人民币 1,200,000 元，天枢积分 +65。"
+                      "text": "已与【林晚星】建立深度联系（微信好友已解锁）。【清弦声学及老琴房保护计划】实业杠杆清算入账人民币 1,200,000 元，天枢积分 +65。",
+                      "voice": "/assets/voice/tianshu/cbff0fdd4aca.mp3"
                     }
                   ],
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/8dfd50bca629.mp3"
             },
             {
               "type": "narration",
@@ -6118,7 +6159,8 @@
               "type": "system_alert",
               "title": "天枢 · 全维工商穿刺与微表情扫描",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【资金流穿透完成】盛矿实业核心矿区盈利稳健，非资不抵债；但北方焦煤铁路专线运力保证金及港口滞期费合计 ¥24,000,000 将于 72 小时内（本周四 17:00）到期强制划扣。钱总当前唯一死穴为【短期足额活钱过桥】，对无法即时贴现的 180 天商业承兑汇票存在高度排斥。"
+              "text": "【资金流穿透完成】盛矿实业核心矿区盈利稳健，非资不抵债；但北方焦煤铁路专线运力保证金及港口滞期费合计 ¥24,000,000 将于 72 小时内（本周四 17:00）到期强制划扣。钱总当前唯一死穴为【短期足额活钱过桥】，对无法即时贴现的 180 天商业承兑汇票存在高度排斥。",
+              "voice": "/assets/voice/tianshu/532698de51a0.mp3"
             },
             {
               "type": "dialogue",
@@ -6293,7 +6335,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/050527fcf9f8.mp3"
             },
             {
               "type": "narration",
@@ -6400,7 +6443,8 @@
               "type": "system_alert",
               "title": "天枢 · 实业杠杆判定",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【实业试炼匹配】城南三连旺铺与「素白茶集」供应链属优质实体现金流标的，且成功收拢民间实业热钱人脉。现款投入 ¥1,000,000 定金锁单即可触发【3× 实业杠杆暴击返现】，亦可采用零首付银行不可撤销保函锁盘结算套利。"
+              "text": "【实业试炼匹配】城南三连旺铺与「素白茶集」供应链属优质实体现金流标的，且成功收拢民间实业热钱人脉。现款投入 ¥1,000,000 定金锁单即可触发【3× 实业杠杆暴击返现】，亦可采用零首付银行不可撤销保函锁盘结算套利。",
+              "voice": "/assets/voice/tianshu/336fd61015ff.mp3"
             },
             {
               "type": "system_choice",
@@ -6477,7 +6521,8 @@
                       "type": "system_alert",
                       "title": "天枢 · 3× 实业杠杆暴击结算",
                       "sprite": "/assets/characters/protagonist.png",
-                      "text": "【现款锁单成功】城南三连旺铺与「素白茶集」控股权协议落印，触发 3× 实业杠杆暴击返现：现金 +¥3,000,000，天枢积分 +80。"
+                      "text": "【现款锁单成功】城南三连旺铺与「素白茶集」控股权协议落印，触发 3× 实业杠杆暴击返现：现金 +¥3,000,000，天枢积分 +80。",
+                      "voice": "/assets/voice/tianshu/9e8bad1186ae.mp3"
                     }
                   ],
                   "stance": "edge"
@@ -6544,12 +6589,14 @@
                       "type": "system_alert",
                       "title": "天枢 · 实业并购套利结算",
                       "sprite": "/assets/characters/protagonist.png",
-                      "text": "【零现款锁盘成功】以机构级保函折价拿下城南三连旺铺及「素白茶集」控股权，资产重估套利与系统结算到账：现金 +¥1,500,000，天枢积分 +65。"
+                      "text": "【零现款锁盘成功】以机构级保函折价拿下城南三连旺铺及「素白茶集」控股权，资产重估套利与系统结算到账：现金 +¥1,500,000，天枢积分 +65。",
+                      "voice": "/assets/voice/tianshu/2123ab1a7a70.mp3"
                     }
                   ],
                   "stance": "wit"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/a37c9cc96d01.mp3"
             },
             {
               "type": "narration",
@@ -6869,7 +6916,8 @@
               "type": "system_alert",
               "title": "天枢 · 离线财务图谱解析",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【数据校验通过】已完整提取赵氏六家影子壳公司回扣链路（涉及金额 ¥18,400,000），下游洗钱端点精准锁定【黑曜电竞会所】及【星耀不夜城·演艺夜间专户】。同时于隐藏备份目录发现一份误拷的历史孤档：《2016-11 跨企股权过桥转款凭证（残页）》。"
+              "text": "【数据校验通过】已完整提取赵氏六家影子壳公司回扣链路（涉及金额 ¥18,400,000），下游洗钱端点精准锁定【黑曜电竞会所】及【星耀不夜城·演艺夜间专户】。同时于隐藏备份目录发现一份误拷的历史孤档：《2016-11 跨企股权过桥转款凭证（残页）》。",
+              "voice": "/assets/voice/tianshu/5056b188d3cb.mp3"
             },
             {
               "type": "narration",
@@ -7044,7 +7092,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/cd6adce93c3f.mp3"
             },
             {
               "type": "narration",
@@ -7187,7 +7236,8 @@
               "type": "system_alert",
               "title": "天枢 · 2016 历史卷宗微异常警报",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【检测到高密级旧账篡改痕迹】卷宗编号 #2016-1109-SS（海城黑天鹅周期专项交割底稿）存在后期校验码覆盖。残存可见字段：【标的原属：陆氏实业（清算冻结）】【复核印鉴：苏文渊】【封存备注：天权-07 暂管】。关联度：极高。"
+              "text": "【检测到高密级旧账篡改痕迹】卷宗编号 #2016-1109-SS（海城黑天鹅周期专项交割底稿）存在后期校验码覆盖。残存可见字段：【标的原属：陆氏实业（清算冻结）】【复核印鉴：苏文渊】【封存备注：天权-07 暂管】。关联度：极高。",
+              "voice": "/assets/voice/tianshu/686b7b4c37f9.mp3"
             },
             {
               "type": "narration",
@@ -7307,7 +7357,8 @@
                       "type": "system_alert",
                       "title": "天枢 · 商业合规反制结算",
                       "sprite": "/assets/characters/protagonist.png",
-                      "text": "【情报交付与盛世联防达成】阻断城西影子回扣并锁定 2016 档案防篡改锁，策略奖励结算：现金 +¥1,800,000，天枢积分 +70，苏清婉好感 +15。"
+                      "text": "【情报交付与盛世联防达成】阻断城西影子回扣并锁定 2016 档案防篡改锁，策略奖励结算：现金 +¥1,800,000，天枢积分 +70，苏清婉好感 +15。",
+                      "voice": "/assets/voice/tianshu/47308a61517e.mp3"
                     }
                   ],
                   "stance": "heart",
@@ -7380,13 +7431,15 @@
                       "type": "system_alert",
                       "title": "天枢 · 商业合规反制结算",
                       "sprite": "/assets/characters/protagonist.png",
-                      "text": "【情报交付与盛世联防达成】阻断城西影子回扣并锁定 2016 档案防篡改锁，策略奖励结算：现金 +¥1,800,000，天枢积分 +70，苏清婉好感 +15。"
+                      "text": "【情报交付与盛世联防达成】阻断城西影子回扣并锁定 2016 档案防篡改锁，策略奖励结算：现金 +¥1,800,000，天枢积分 +70，苏清婉好感 +15。",
+                      "voice": "/assets/voice/tianshu/47308a61517e.mp3"
                     }
                   ],
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/b42caa248d69.mp3"
             },
             {
               "type": "narration",
@@ -7666,7 +7719,8 @@
               "type": "system_alert",
               "title": "天枢 · 赛道风险扫描",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【异常信号预警】滨江三号发夹弯（距起点 5.8 km 处）监测到未报备无线电频段压制设备及一台熄灯改装厢货；赵天宇 22:45 曾向灰道车手匿名转账 ¥80,000，存在盲弯设障与强光致盲风险。"
+              "text": "【异常信号预警】滨江三号发夹弯（距起点 5.8 km 处）监测到未报备无线电频段压制设备及一台熄灯改装厢货；赵天宇 22:45 曾向灰道车手匿名转账 ¥80,000，存在盲弯设障与强光致盲风险。",
+              "voice": "/assets/voice/tianshu/5bf8b0a2da99.mp3"
             },
             {
               "type": "narration",
@@ -7848,7 +7902,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/ee1f6a2cc059.mp3"
             },
             {
               "type": "narration",
@@ -7948,7 +8003,8 @@
               "type": "system_alert",
               "title": "天枢 · 强干扰告警",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【警告】本地射频链路遭遇高功率阻塞干扰，光学视觉能见度低于 12%，距三号发夹弯顶点仅余 3.1 秒！常规遥测重连耗时 4.5 秒——建议立即紧急制动规避！"
+              "text": "【警告】本地射频链路遭遇高功率阻塞干扰，光学视觉能见度低于 12%，距三号发夹弯顶点仅余 3.1 秒！常规遥测重连耗时 4.5 秒——建议立即紧急制动规避！",
+              "voice": "/assets/voice/tianshu/0e23365a9187.mp3"
             },
             {
               "type": "thought",
@@ -7965,7 +8021,8 @@
               "type": "system_alert",
               "title": "外部切入 · [SIG::K-07]",
               "sprite": "/assets/characters/protagonist.png",
-              "text": ">>> OVERRIDE ACCEPTED :: [SIG::K-07] 接管滨江市政交通信标 VLAN\n>>> 反相压制非法射频源：已烧毁干扰机功放模块\n>>> 强制重启堤岸爆闪电源 · 弯道轮廓诱导灯切入高对比度热成像投影"
+              "text": ">>> OVERRIDE ACCEPTED :: [SIG::K-07] 接管滨江市政交通信标 VLAN\n>>> 反相压制非法射频源：已烧毁干扰机功放模块\n>>> 强制重启堤岸爆闪电源 · 弯道轮廓诱导灯切入高对比度热成像投影",
+              "voice": "/assets/voice/tianshu/a7acac2c4f0e.mp3"
             },
             {
               "type": "narration",
@@ -8070,7 +8127,8 @@
                       "type": "system_alert",
                       "title": "天枢 · 实业杠杆暴击触发",
                       "sprite": "/assets/characters/protagonist.png",
-                      "text": "【实体资产权属清障核算通过】投入 ¥1,500,000 锁定城南核心文旅电竞资产，触发【3× 实业杠杆暴击返现】！清算池同步释放 ¥4,500,000 到账！"
+                      "text": "【实体资产权属清障核算通过】投入 ¥1,500,000 锁定城南核心文旅电竞资产，触发【3× 实业杠杆暴击返现】！清算池同步释放 ¥4,500,000 到账！",
+                      "voice": "/assets/voice/tianshu/06e8ed2afd6f.mp3"
                     },
                     {
                       "type": "narration",
@@ -8163,7 +8221,8 @@
                   ],
                   "stance": "wit"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/b0e55c70ada0.mp3"
             },
             {
               "type": "narration",
@@ -8493,7 +8552,8 @@
               "type": "system_alert",
               "title": "天枢 · 资本暗网穿透",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【异常股权关联锁定】苏文渊名下离岸信托三日前与赵正雄控制的关联 SPV 签署秘密对赌备忘录：若成功罢免苏清婉并促成外滩地标让渡，赵氏将向其兑付 ¥35,000,000 顾问费并协助核销 2016 城西审计签字底稿。"
+              "text": "【异常股权关联锁定】苏文渊名下离岸信托三日前与赵正雄控制的关联 SPV 签署秘密对赌备忘录：若成功罢免苏清婉并促成外滩地标让渡，赵氏将向其兑付 ¥35,000,000 顾问费并协助核销 2016 城西审计签字底稿。",
+              "voice": "/assets/voice/tianshu/f0dde58cf303.mp3"
             },
             {
               "type": "narration",
@@ -8676,7 +8736,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/71e69b483c41.mp3"
             },
             {
               "type": "narration",
@@ -8797,7 +8858,8 @@
                       "type": "system_alert",
                       "title": "天枢 · 资本护盘杠杆暴击",
                       "sprite": "/assets/characters/protagonist.png",
-                      "text": "【高价值实体基金托底核算通过】支出 ¥2,000,000 加急跨境保函撬动 ¥220,000,000 核心资产主权保卫，触发【3× 实业杠杆暴击返现】！清算池同步释放 ¥6,000,000 到账！"
+                      "text": "【高价值实体基金托底核算通过】支出 ¥2,000,000 加急跨境保函撬动 ¥220,000,000 核心资产主权保卫，触发【3× 实业杠杆暴击返现】！清算池同步释放 ¥6,000,000 到账！",
+                      "voice": "/assets/voice/tianshu/d9c51c3b6511.mp3"
                     },
                     {
                       "type": "dialogue",
@@ -8892,7 +8954,8 @@
                   ],
                   "stance": "wit"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/2120ad4251f9.mp3"
             },
             {
               "type": "narration",
@@ -9252,7 +9315,8 @@
               "title": "天枢终端 · 筹委会异动与访客预警",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "已截获酒会签到系统修改记录：原席位【B-09 陆沉】于 16:22 被标红冻结；同期【赵天宇】向关联名媛圈发送预热讯息，意图在门厅制造舆论羞辱。另监测到一辆京牌加长宾利已驶入本楼地下 VIP 通道，来访者：【林姐（林氏资本合伙人）】。"
+              "text": "已截获酒会签到系统修改记录：原席位【B-09 陆沉】于 16:22 被标红冻结；同期【赵天宇】向关联名媛圈发送预热讯息，意图在门厅制造舆论羞辱。另监测到一辆京牌加长宾利已驶入本楼地下 VIP 通道，来访者：【林姐（林氏资本合伙人）】。",
+              "voice": "/assets/voice/tianshu/ff446a617bee.mp3"
             },
             {
               "type": "dialogue",
@@ -9559,7 +9623,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/2d66191c48d2.mp3"
             },
             {
               "type": "narration",
@@ -9644,7 +9709,8 @@
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "right",
               "innerThought": "两年没穿过这种高定礼服赴宴了……他站在落地窗前的样子，倒真有几分把整座外滩踩在脚下的沉稳。奇怪，明明马上要上战场，看见他反而没那么绷着了。",
-              "text": "陆先生看什么这么出神？礼服不合时宜，还是觉得我带着审计档案进酒会太煞风景？"
+              "text": "陆先生看什么这么出神？礼服不合时宜，还是觉得我带着审计档案进酒会太煞风景？",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -9730,13 +9796,15 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "right",
-              "text": "……陆先生记性倒是好得过分。行，六块钱的阳春面，我记你账上。"
+              "text": "……陆先生记性倒是好得过分。行，六块钱的阳春面，我记你账上。",
+              "expression": "smile"
             },
             {
               "type": "system_alert",
               "title": "天枢推演 · 晚宴战局实时扫描",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "五十八层主宴会厅监测：三家银行授信委员已全部落座；【赵天宇】与【白梦瑶】正驻守正门签到台，预计阻拦方案已就位。另检测到【钱总】携三亿矿业过桥授信函正在登梯，可作为竞标侧翼压舱石。"
+              "text": "五十八层主宴会厅监测：三家银行授信委员已全部落座；【赵天宇】与【白梦瑶】正驻守正门签到台，预计阻拦方案已就位。另检测到【钱总】携三亿矿业过桥授信函正在登梯，可作为竞标侧翼压舱石。",
+              "voice": "/assets/voice/tianshu/d33e9afe96a5.mp3"
             },
             {
               "type": "narration",
@@ -9838,7 +9906,8 @@
                       "title": "天枢清算 · 战略布局撬动结算",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【外滩局前风控协同】达成，盛世前期联投头寸触发阶段性杠杆释放：现金到账 ¥2,800,000，天枢积分 +80。"
+                      "text": "【外滩局前风控协同】达成，盛世前期联投头寸触发阶段性杠杆释放：现金到账 ¥2,800,000，天枢积分 +80。",
+                      "voice": "/assets/voice/tianshu/042750a9b533.mp3"
                     },
                     {
                       "type": "narration",
@@ -9916,7 +9985,8 @@
                       "title": "天枢清算 · 战略布局撬动结算",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【外滩局前风控协同】达成，盛世前期联投头寸触发阶段性杠杆释放：现金到账 ¥2,800,000，天枢积分 +80。"
+                      "text": "【外滩局前风控协同】达成，盛世前期联投头寸触发阶段性杠杆释放：现金到账 ¥2,800,000，天枢积分 +80。",
+                      "voice": "/assets/voice/tianshu/042750a9b533.mp3"
                     },
                     {
                       "type": "narration",
@@ -9929,7 +9999,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/86a739ad85f6.mp3"
             },
             {
               "type": "narration",
@@ -9949,7 +10020,8 @@
               "activeSide": "right",
               "effect": "heartbeat",
               "text": "今晚，我负责清算赵家的旧账；外滩这块地标的未来，归陆先生定价。",
-              "cg": "/assets/story/cg/cg_ep013.jpg"
+              "cg": "/assets/story/cg/cg_ep013.jpg",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -10349,7 +10421,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/3d1acaf98641.mp3"
             },
             {
               "type": "narration",
@@ -10409,7 +10482,8 @@
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "right",
               "text": "说到资金合规与银行风控，赵少既然主动提了，那正好——由我代表盛世资本独立审计委员会，替在座三位行长省一笔大麻烦。",
-              "cg": "/assets/story/cg/cg_ep014.jpg"
+              "cg": "/assets/story/cg/cg_ep014.jpg",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -10452,7 +10526,8 @@
               "leftSprite": "/assets/characters/zhao_tianyu.png",
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "right",
-              "text": "四小时七层资金回流，连财务 U 盾都是同一台电脑插拔的。副总还要在三位行长面前继续解释什么是『正常商业保理』吗？"
+              "text": "四小时七层资金回流，连财务 U 盾都是同一台电脑插拔的。副总还要在三位行长面前继续解释什么是『正常商业保理』吗？",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -10501,7 +10576,8 @@
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "right",
               "innerThought": "站在台上看着台下波澜不惊的他……三年来我在董事局独木难支，今晚却是第一次觉得，背靠着一个同样清醒冷冽的人，竟能把整座外滩的牌桌掀得这样彻底。",
-              "text": "我不是为了谁个人翻账，是为了盛世合规底线，也是为了海城商业规矩。另外，顺便替各位行长解答刚才的疑问——盛世资本今日已正式与陆沉先生签署联合体协议，由我盛世全额背书其资金合规，共同竞标外滩滨江旗舰地标。"
+              "text": "我不是为了谁个人翻账，是为了盛世合规底线，也是为了海城商业规矩。另外，顺便替各位行长解答刚才的疑问——盛世资本今日已正式与陆沉先生签署联合体协议，由我盛世全额背书其资金合规，共同竞标外滩滨江旗舰地标。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -10685,7 +10761,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/d895d24287fe.mp3"
             },
             {
               "type": "barrage",
@@ -10703,7 +10780,8 @@
               "title": "天枢清算 · 第一卷实业定鼎结算",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "impact",
-              "text": "【外滩滨江旗舰地标联合体】成功落锤，赵氏虚假授信链彻底斩断。天枢实业杠杆池释放节点红利：现金到账 ¥4,000,000，天枢积分 +100，【苏清婉】羁绊信任度大幅跃升！"
+              "text": "【外滩滨江旗舰地标联合体】成功落锤，赵氏虚假授信链彻底斩断。天枢实业杠杆池释放节点红利：现金到账 ¥4,000,000，天枢积分 +100，【苏清婉】羁绊信任度大幅跃升！",
+              "voice": "/assets/voice/tianshu/999ffbb3b457.mp3"
             },
             {
               "type": "narration",
@@ -10960,7 +11038,8 @@
               "title": "天枢商情 · 星耀暗渠流量透视",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "已接入【星耀不夜城】公开结算节点与股权穿透图谱：星耀传媒大股东存在 ¥48,000,000 逾期质押债权，36 小时后触发违约处置窗口。当前主目标【沈琉璃】定位：演播塔二层蓝调爵士酒廊。"
+              "text": "已接入【星耀不夜城】公开结算节点与股权穿透图谱：星耀传媒大股东存在 ¥48,000,000 逾期质押债权，36 小时后触发违约处置窗口。当前主目标【沈琉璃】定位：演播塔二层蓝调爵士酒廊。",
+              "voice": "/assets/voice/tianshu/d80b2953c40d.mp3"
             },
             {
               "type": "dialogue",
@@ -11231,7 +11310,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/056f6b6aa6ea.mp3"
             },
             {
               "type": "narration",
@@ -11555,7 +11635,8 @@
                       "title": "天枢商情 · 债权折价锁定红利",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "陈默已锁定星耀逾期质押债权优先受让权，触发实业并购套利结算：现金入账 ¥4,200,000，天枢积分 +85，【沈琉璃】好感初启！"
+                      "text": "陈默已锁定星耀逾期质押债权优先受让权，触发实业并购套利结算：现金入账 ¥4,200,000，天枢积分 +85，【沈琉璃】好感初启！",
+                      "voice": "/assets/voice/tianshu/c63f7d49312a.mp3"
                     },
                     {
                       "type": "narration",
@@ -11632,7 +11713,8 @@
                       "title": "天枢商情 · 债权折价锁定红利",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "陈默已锁定星耀逾期质押债权优先受让权，触发实业并购套利结算：现金入账 ¥4,200,000，天枢积分 +85，【沈琉璃】好感初启！"
+                      "text": "陈默已锁定星耀逾期质押债权优先受让权，触发实业并购套利结算：现金入账 ¥4,200,000，天枢积分 +85，【沈琉璃】好感初启！",
+                      "voice": "/assets/voice/tianshu/c63f7d49312a.mp3"
                     },
                     {
                       "type": "narration",
@@ -11645,7 +11727,8 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/cf26aefe9653.mp3"
             },
             {
               "type": "narration",
@@ -11798,7 +11881,8 @@
               "title": "天枢终端 · 巅峰 PK 实时攻防解析",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "星耀后台已对【沈琉璃】强制执行 75% 权重限流；142 个水军集群同步买榜推送抹黑热搜；赵氏关联马甲号注入黑金总额：¥3,000,000。已锁定关键赛制漏洞：倒计时最后 90 秒开启【2.0× 双倍加成窗口】，敌方【自动防偷塔补刀脚本】存在 0.8 秒结算延迟！"
+              "text": "星耀后台已对【沈琉璃】强制执行 75% 权重限流；142 个水军集群同步买榜推送抹黑热搜；赵氏关联马甲号注入黑金总额：¥3,000,000。已锁定关键赛制漏洞：倒计时最后 90 秒开启【2.0× 双倍加成窗口】，敌方【自动防偷塔补刀脚本】存在 0.8 秒结算延迟！",
+              "voice": "/assets/voice/tianshu/c66f366ab964.mp3"
             },
             {
               "type": "barrage",
@@ -11840,7 +11924,8 @@
               "role": "星耀传媒顶流主播",
               "sprite": "/assets/characters/shen_liuli_gala.png",
               "innerThought": "一号包厢还没亮灯……是不是遇到什么变故了？沈琉璃，就算今晚真的没人来，你也绝不能在四百万人面前掉一滴眼泪，更不能把哥哥拼命查出来的真相贱卖给那群豺狼！",
-              "text": "安慰奖还是留给你背后那群见不得光的马甲号吧。PK 倒计时还没归零，我的舞步，就没到谢幕的时候。"
+              "text": "安慰奖还是留给你背后那群见不得光的马甲号吧。PK 倒计时还没归零，我的舞步，就没到谢幕的时候。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -12079,7 +12164,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/03add1927896.mp3"
             },
             {
               "type": "narration",
@@ -12227,7 +12313,8 @@
                       "title": "天枢暴击 · 3× 实业清算返现触发！",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【星耀传媒控股并购 + 巅峰盛典声望撬动】核验通过！¥3,000,000 现金投放触发 3× 杠杆清算暴击：回款 ¥9,000,000 已直达主账户，天枢积分 +100！【沈琉璃】正式解锁！"
+                      "text": "【星耀传媒控股并购 + 巅峰盛典声望撬动】核验通过！¥3,000,000 现金投放触发 3× 杠杆清算暴击：回款 ¥9,000,000 已直达主账户，天枢积分 +100！【沈琉璃】正式解锁！",
+                      "voice": "/assets/voice/tianshu/040e61998727.mp3"
                     },
                     {
                       "type": "narration",
@@ -12296,7 +12383,8 @@
                       "title": "天枢清算 · 星耀控股接管红利",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【星耀传媒零耗接管 + 非法打赏渠道阻断】达成！天枢释放并购杠杆红利：现金到账 ¥4,500,000，天枢积分 +90！【沈琉璃】正式解锁！"
+                      "text": "【星耀传媒零耗接管 + 非法打赏渠道阻断】达成！天枢释放并购杠杆红利：现金到账 ¥4,500,000，天枢积分 +90！【沈琉璃】正式解锁！",
+                      "voice": "/assets/voice/tianshu/3de98c157bbe.mp3"
                     },
                     {
                       "type": "narration",
@@ -12307,7 +12395,8 @@
                   ],
                   "stance": "wit"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/d750729db245.mp3"
             },
             {
               "type": "barrage",
@@ -12409,7 +12498,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
-              "text": "你真的来了……而且比我想象的，还要不讲道理。"
+              "text": "你真的来了……而且比我想象的，还要不讲道理。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -12478,7 +12568,8 @@
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
               "innerThought": "烧干净了……真的当着全世界的面，替我把这条锁链烧干净了。而且从头到尾，他连一个轻薄的眼神都没给过我……陆沉，你这个混蛋，让我以后怎么再去应付别人啊。",
-              "text": "陆老板……你这一手烧合同的排面，怕是全海城这十年都无人能破了。以后星耀这艘大船，我沈琉璃替你掌好台前的风向。"
+              "text": "陆老板……你这一手烧合同的排面，怕是全海城这十年都无人能破了。以后星耀这艘大船，我沈琉璃替你掌好台前的风向。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -12497,7 +12588,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
-              "text": "扫一下吧，这是我私人微信，通讯录里拢共不到十个人。至于庆功宴……今晚能不能先推掉？"
+              "text": "扫一下吧，这是我私人微信，通讯录里拢共不到十个人。至于庆功宴……今晚能不能先推掉？",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -12531,7 +12623,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
-              "text": "海城第一医院，九楼特需病房。你昨晚问我为什么宁愿忍着恶心、也要留在星耀暗中记账——我想带你去见一个人。见完他，我把藏了三年的那枚 U 盘，亲手交给你。"
+              "text": "海城第一医院，九楼特需病房。你昨晚问我为什么宁愿忍着恶心、也要留在星耀暗中记账——我想带你去见一个人。见完他，我把藏了三年的那枚 U 盘，亲手交给你。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -12985,7 +13078,8 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/1f2a777293b3.mp3"
             },
             {
               "type": "narration",
@@ -13051,7 +13145,8 @@
               "title": "天枢穿透 · 星耀黑金终极流向破译",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "已剥离 4 层壳 MCN 及离岸回佣混淆！近三年经星耀不夜城洗白之非法资金累计达 ¥241,600,000。核心发现：所有终端资金均未停留在银行体系，而是转化为高额翡翠毛料及古玩交割凭证，100% 汇入【海城城南旧街 · 地下玉市原石暗仓】！经手白手套签章指向跨境玉石商：【阿坤】。"
+              "text": "已剥离 4 层壳 MCN 及离岸回佣混淆！近三年经星耀不夜城洗白之非法资金累计达 ¥241,600,000。核心发现：所有终端资金均未停留在银行体系，而是转化为高额翡翠毛料及古玩交割凭证，100% 汇入【海城城南旧街 · 地下玉市原石暗仓】！经手白手套签章指向跨境玉石商：【阿坤】。",
+              "voice": "/assets/voice/tianshu/609af8a8cb26.mp3"
             },
             {
               "type": "dialogue",
@@ -13095,7 +13190,8 @@
               "title": "天枢警戒 · 暗网高危签名比对命中！",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "shake",
-              "text": "在星耀云端同期结算日志中截获第三方入侵痕迹，残留暗网极客签名：【SIG::K-07】。特征指纹与外滩江岸极速夜切频段救场之匿名来电匹配度：99.6%！反向剥离三重跳板代理后，物理基站中继已锁死：【城南青石旧街北段 · 聚珍斋古玩店】！"
+              "text": "在星耀云端同期结算日志中截获第三方入侵痕迹，残留暗网极客签名：【SIG::K-07】。特征指纹与外滩江岸极速夜切频段救场之匿名来电匹配度：99.6%！反向剥离三重跳板代理后，物理基站中继已锁死：【城南青石旧街北段 · 聚珍斋古玩店】！",
+              "voice": "/assets/voice/tianshu/d253dd4fc519.mp3"
             },
             {
               "type": "thought",
@@ -13217,7 +13313,8 @@
                       "title": "天枢清算 · 违规回佣追损结算",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【星耀非法返点池追回】及【城南黑金链路锁定】完成！合规清算入账 ¥4,800,000，天枢积分 +90，【沈琉璃】羁绊深度跃升！"
+                      "text": "【星耀非法返点池追回】及【城南黑金链路锁定】完成！合规清算入账 ¥4,800,000，天枢积分 +90，【沈琉璃】羁绊深度跃升！",
+                      "voice": "/assets/voice/tianshu/74010d140e3d.mp3"
                     },
                     {
                       "type": "narration",
@@ -13300,7 +13397,8 @@
                       "title": "天枢清算 · 违规回佣追损结算",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【星耀非法返点池追回】及【城南黑金链路锁定】完成！合规清算入账 ¥4,800,000，天枢积分 +90，【沈琉璃】羁绊深度跃升！"
+                      "text": "【星耀非法返点池追回】及【城南黑金链路锁定】完成！合规清算入账 ¥4,800,000，天枢积分 +90，【沈琉璃】羁绊深度跃升！",
+                      "voice": "/assets/voice/tianshu/74010d140e3d.mp3"
                     },
                     {
                       "type": "narration",
@@ -13313,7 +13411,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/419d51a6e6dc.mp3"
             },
             {
               "type": "narration",
@@ -13795,7 +13894,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/20bad8fc2a57.mp3"
             },
             {
               "type": "narration",
@@ -13838,7 +13938,8 @@
               "title": "天枢底层最高警报 · 检测到开阳密钥共鸣！",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "shake",
-              "text": "警告！近场频谱检测到正统【2016 北斗七枢 · 开阳加密分支】原始硬件加密狗！底层熵池签名校验吻合度：99.98%！交叉档案索引提示：该加密狗原持有人系 2016 天枢项目组首席密码学家夫妇（已标注：2016 实验室纵火案殉职）。"
+              "text": "警告！近场频谱检测到正统【2016 北斗七枢 · 开阳加密分支】原始硬件加密狗！底层熵池签名校验吻合度：99.98%！交叉档案索引提示：该加密狗原持有人系 2016 天枢项目组首席密码学家夫妇（已标注：2016 实验室纵火案殉职）。",
+              "voice": "/assets/voice/tianshu/c3393a5c26f9.mp3"
             },
             {
               "type": "thought",
@@ -14057,7 +14158,8 @@
                       "title": "天枢协同 · 开阳节点初阶握手成功！",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【天枢一号节点 × 开阳残片密钥】达成初阶同步！休眠十年的加密套利缓冲池自动解冻释放：现金到账 ¥5,200,000，天枢积分 +95，【陆知微】信任度大幅跃升！"
+                      "text": "【天枢一号节点 × 开阳残片密钥】达成初阶同步！休眠十年的加密套利缓冲池自动解冻释放：现金到账 ¥5,200,000，天枢积分 +95，【陆知微】信任度大幅跃升！",
+                      "voice": "/assets/voice/tianshu/1c7c71a821e4.mp3"
                     },
                     {
                       "type": "narration",
@@ -14133,7 +14235,8 @@
                       "title": "天枢协同 · 开阳节点初阶握手成功！",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【天枢一号节点 × 开阳残片密钥】达成初阶同步！休眠十年的加密套利缓冲池自动解冻释放：现金到账 ¥5,200,000，天枢积分 +95，【陆知微】信任度大幅跃升！"
+                      "text": "【天枢一号节点 × 开阳残片密钥】达成初阶同步！休眠十年的加密套利缓冲池自动解冻释放：现金到账 ¥5,200,000，天枢积分 +95，【陆知微】信任度大幅跃升！",
+                      "voice": "/assets/voice/tianshu/1c7c71a821e4.mp3"
                     },
                     {
                       "type": "narration",
@@ -14146,7 +14249,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/096f9ca960fc.mp3"
             },
             {
               "type": "narration",
@@ -14445,7 +14549,8 @@
               "type": "system_alert",
               "title": "天枢 · 全谱光学微痕扫描",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "目标【青花缠枝莲赏瓶】表面釉层检测到高密度微米级酸蚀孔洞（氢氟酸 4.2% 浸泡做旧残留），底足露胎处存在现代化学铁浆补色及荧光增白剂微弱反射。综合鉴定：现代高仿做旧器，成本约 ¥68,000。\n【附加扫描】右侧油泥废料木筐内编号 #07 老皮黑乌砂原石内部探测到高饱和度致密翠绿光带，折射率 1.66，疑似【玻璃种帝王绿】正阳色脉！"
+              "text": "目标【青花缠枝莲赏瓶】表面釉层检测到高密度微米级酸蚀孔洞（氢氟酸 4.2% 浸泡做旧残留），底足露胎处存在现代化学铁浆补色及荧光增白剂微弱反射。综合鉴定：现代高仿做旧器，成本约 ¥68,000。\n【附加扫描】右侧油泥废料木筐内编号 #07 老皮黑乌砂原石内部探测到高饱和度致密翠绿光带，折射率 1.66，疑似【玻璃种帝王绿】正阳色脉！",
+              "voice": "/assets/voice/tianshu/f05a5cbc91f9.mp3"
             },
             {
               "type": "thought",
@@ -14692,7 +14797,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/8914e585e17b.mp3"
             },
             {
               "type": "narration",
@@ -14825,7 +14931,8 @@
                       "title": "天枢 · 高价值实体资产杠杆触发",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "检测到优质稀缺玉石原矿标的（投入 ¥3,000,000），符合实业资产杠杆试炼规则——触发【3× 消费暴击返现】！清算池自动释放 ¥9,000,000 至受托人账户！"
+                      "text": "检测到优质稀缺玉石原矿标的（投入 ¥3,000,000），符合实业资产杠杆试炼规则——触发【3× 消费暴击返现】！清算池自动释放 ¥9,000,000 至受托人账户！",
+                      "voice": "/assets/voice/tianshu/c4f9b3b5af11.mp3"
                     },
                     {
                       "type": "dialogue",
@@ -14928,7 +15035,8 @@
                   ],
                   "stance": "wit"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/e7fb6b44e0f1.mp3"
             },
             {
               "type": "narration",
@@ -15389,7 +15497,8 @@
               "type": "system_alert",
               "title": "天枢 · 全维情绪与声纹微析",
               "sprite": "/assets/characters/su_qingwan.png",
-              "text": "检测到目标【苏清婉】静息心率骤升至 122 bpm，呼吸浅促，声纹高频段出现明显压抑震颤。判定情绪主导：【沉重家族愧疚】与【高强度自尊防卫】，无恶意谎言特征，但目标正主动封锁辩解通道。"
+              "text": "检测到目标【苏清婉】静息心率骤升至 122 bpm，呼吸浅促，声纹高频段出现明显压抑震颤。判定情绪主导：【沉重家族愧疚】与【高强度自尊防卫】，无恶意谎言特征，但目标正主动封锁辩解通道。",
+              "voice": "/assets/voice/tianshu/6be65bed2f00.mp3"
             },
             {
               "type": "dialogue",
@@ -15571,7 +15680,8 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/1051494e912b.mp3"
             },
             {
               "type": "narration",
@@ -15780,13 +15890,15 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/97e3b1a55fa3.mp3"
             },
             {
               "type": "system_alert",
               "title": "私人银行托管清算通知",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "盛世资本优先 LP 专项托管账户解绑完毕。应结季度优先分红 ¥5,800,000.00 已划入受托人主账户。\n【天枢预警】检测到盛世大厦三十二层访客门禁记录及大额解绑通知在 90 秒内被暗中抄送至两个未注册外部终端，高危做空窗口正在成型！"
+              "text": "盛世资本优先 LP 专项托管账户解绑完毕。应结季度优先分红 ¥5,800,000.00 已划入受托人主账户。\n【天枢预警】检测到盛世大厦三十二层访客门禁记录及大额解绑通知在 90 秒内被暗中抄送至两个未注册外部终端，高危做空窗口正在成型！",
+              "voice": "/assets/voice/tianshu/66718e0b5f7d.mp3"
             },
             {
               "type": "narration",
@@ -16074,7 +16186,8 @@
               "type": "system_alert",
               "title": "天枢 · 跨市场做空链条交叉核验",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【情报吻合度 98.4%】赵氏地产已抵押名下 94% 核心资产换取 4.2 亿过桥保证金，全额注入京城【玄岳资本】海城空头池。预测明日 09:15 盛世控股集合竞价将遭遇极端跌停封单，触发 18.40 元强平线的概率高达 91.6%！"
+              "text": "【情报吻合度 98.4%】赵氏地产已抵押名下 94% 核心资产换取 4.2 亿过桥保证金，全额注入京城【玄岳资本】海城空头池。预测明日 09:15 盛世控股集合竞价将遭遇极端跌停封单，触发 18.40 元强平线的概率高达 91.6%！",
+              "voice": "/assets/voice/tianshu/24d346c42ed7.mp3"
             },
             {
               "type": "dialogue",
@@ -16275,7 +16388,8 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/5b94cdcd6016.mp3"
             },
             {
               "type": "narration",
@@ -16568,13 +16682,15 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/3d91fe8798c8.mp3"
             },
             {
               "type": "system_alert",
               "title": "天枢 · 战前清算与资金池就绪",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "战前衍生结构套利结算完成，净入账 ¥6,200,000.00。四线协同节点【舆情 / 穿透 / 游资 / 主控】已全部挂接完毕。\n【异常提醒】监测到目标【苏清婉】个人手机已关闭外部呼叫转移，最后一次定位停留于外滩顶层居所，距离开盘倒计时不足 14 小时。"
+              "text": "战前衍生结构套利结算完成，净入账 ¥6,200,000.00。四线协同节点【舆情 / 穿透 / 游资 / 主控】已全部挂接完毕。\n【异常提醒】监测到目标【苏清婉】个人手机已关闭外部呼叫转移，最后一次定位停留于外滩顶层居所，距离开盘倒计时不足 14 小时。",
+              "voice": "/assets/voice/tianshu/3c776ec16bfe.mp3"
             },
             {
               "type": "narration",
@@ -16902,7 +17018,8 @@
               "name": "苏清婉",
               "role": "盛世资本执行总裁",
               "sprite": "/assets/characters/su_qingwan_home.png",
-              "text": "爸，三年来我没卖过城东和港务一寸地，也没让盛世三千老员工寒过心。明天玄岳和二叔联手压境，只要我一个人退场把三块实业锁进银行托管，他们就撕不碎陆叔叔的根基……"
+              "text": "爸，三年来我没卖过城东和港务一寸地，也没让盛世三千老员工寒过心。明天玄岳和二叔联手压境，只要我一个人退场把三块实业锁进银行托管，他们就撕不碎陆叔叔的根基……",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -16929,7 +17046,8 @@
               "role": "盛世资本执行总裁",
               "sprite": "/assets/characters/su_qingwan_home.png",
               "innerThought": "只要我在零点前主动辞去总裁职务，把个人名下表决权和城东三块实业打包转入第三方银行冻结托管，明天玄岳就算砸穿股价，苏文渊也拆不走陆叔叔留下的根基……爸，我尽力了。至于陆沉，他已经拿回了钱，不会再被我连累了。",
-              "text": "……再等五分钟吧。零点之前把扫瞄件发给法务，明天早上就彻底结束了。"
+              "text": "……再等五分钟吧。零点之前把扫瞄件发给法务，明天早上就彻底结束了。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -16964,7 +17082,8 @@
               "activeSide": "right",
               "effect": "shake",
               "text": "陆沉？！你怎么进来的——放手！这份委托书零点前必须传真给托管行，你别在这时候闹脾气！",
-              "cg": "/assets/story/cg/cg_ep022.jpg"
+              "cg": "/assets/story/cg/cg_ep022.jpg",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -17136,7 +17255,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/6307e12528b4.mp3"
             },
             {
               "type": "narration",
@@ -17162,7 +17282,8 @@
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "right",
               "innerThought": "他的外套湿得冰凉，胸口却烫得让人安心……刚才我真的以为这辈子都要一个人扛到倒下为止了。陆沉，以后无论海城还是京城，我的后背只交给你一个人。",
-              "text": "……衣服都淋透了，也不带伞。昨晚我骂你是仇人之子，你还真傻到冒这么大的雨开车冲过来……"
+              "text": "……衣服都淋透了，也不带伞。昨晚我骂你是仇人之子，你还真傻到冒这么大的雨开车冲过来……",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -17190,7 +17311,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "right",
-              "text": "不滚了。不仅不许滚，明天早盘开始，三十二层交易作战室的最高指挥席，我分你一半。对了——先去把湿大衣脱了，我去给你热杯姜茶，顺便把明天九点十五怎么宰了玄岳和苏文渊的账，一笔一笔算清楚！"
+              "text": "不滚了。不仅不许滚，明天早盘开始，三十二层交易作战室的最高指挥席，我分你一半。对了——先去把湿大衣脱了，我去给你热杯姜茶，顺便把明天九点十五怎么宰了玄岳和苏文渊的账，一笔一笔算清楚！",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -17213,7 +17335,8 @@
               "title": "天枢 · 「天权」旧契认证完成",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【北斗七枢 · 天权托管节点校验通过】已核验《十年明购暗保托管密约》双印真迹！盛世资本确认为 2016 天权守夜盟友。\n触发【同盟应急授信协议】：天枢离岸清算池已提前解锁专项逼空机动资金 ¥6,800,000.00，并同步开放盛世控股实时大单透视雷达！"
+              "text": "【北斗七枢 · 天权托管节点校验通过】已核验《十年明购暗保托管密约》双印真迹！盛世资本确认为 2016 天权守夜盟友。\n触发【同盟应急授信协议】：天枢离岸清算池已提前解锁专项逼空机动资金 ¥6,800,000.00，并同步开放盛世控股实时大单透视雷达！",
+              "voice": "/assets/voice/tianshu/4fe1961cf4a6.mp3"
             },
             {
               "type": "dialogue",
@@ -17272,7 +17395,8 @@
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "right",
               "innerThought": "听着他条理分明地排开四条战线，我这三年来头一回觉得，原来站在悬崖边上也不必怕——因为身边站着一个比所有豺狼都更狠、更清醒的男人。",
-              "text": "舆情、穿透、热钱、主控四路闭环……陆沉，你早就把这套反杀阵型铺好了？哪怕在还没拿到周老那封信之前，你其实就已经决定明早下场替我接刀了，对不对？"
+              "text": "舆情、穿透、热钱、主控四路闭环……陆沉，你早就把这套反杀阵型铺好了？哪怕在还没拿到周老那封信之前，你其实就已经决定明早下场替我接刀了，对不对？",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -17433,7 +17557,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/9c748febb06c.mp3"
             },
             {
               "type": "narration",
@@ -17658,7 +17783,8 @@
               "type": "system_alert",
               "title": "天枢 · 实时盘口资金流雷达",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "当前跌停板封单总计 ¥4.38 亿：其中 ¥2.95 亿为【玄岳离岸空头】及【赵氏关联马甲】程序化压盘单，¥1.43 亿为受伪造审计截图惊吓的散户与中小私募跟风盘。\n【战术推演】需先斩碎舆情假证剥离跟风盘，再于 180 秒内锁定玄岳离岸强平触发线，实施合围反杀！"
+              "text": "当前跌停板封单总计 ¥4.38 亿：其中 ¥2.95 亿为【玄岳离岸空头】及【赵氏关联马甲】程序化压盘单，¥1.43 亿为受伪造审计截图惊吓的散户与中小私募跟风盘。\n【战术推演】需先斩碎舆情假证剥离跟风盘，再于 180 秒内锁定玄岳离岸强平触发线，实施合围反杀！",
+              "voice": "/assets/voice/tianshu/fe244823ba93.mp3"
             },
             {
               "type": "dialogue",
@@ -17856,7 +17982,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/d6bb0695b9f9.mp3"
             },
             {
               "type": "narration",
@@ -17893,7 +18020,8 @@
               "type": "system_alert",
               "title": "天枢 · 逼空斩杀线锁定",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "已接收【陆知微】七层穿透拓扑坐标！\n【目标死穴】玄岳资本四倍空头总成本 19.35 元；程序化追保触发点 20.60 元；涨停锁死绝杀位 21.78 元。当前玄岳剩余可用借券弹药已不足 18%，赵正雄过桥保证金即将耗尽！"
+              "text": "已接收【陆知微】七层穿透拓扑坐标！\n【目标死穴】玄岳资本四倍空头总成本 19.35 元；程序化追保触发点 20.60 元；涨停锁死绝杀位 21.78 元。当前玄岳剩余可用借券弹药已不足 18%，赵正雄过桥保证金即将耗尽！",
+              "voice": "/assets/voice/tianshu/4b61ea3ee2cd.mp3"
             },
             {
               "type": "narration",
@@ -18113,7 +18241,8 @@
                       "title": "天枢 · 护盘核心实业杠杆暴击！",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "检测到宿主投入 ¥5,000,000 领衔击穿境外恶意做空防线、守护【天权实业核心标的】！符合高阶实业护盘杠杆试炼——触发【3× 消费暴击返现】！离岸清算池即时释放 ¥15,000,000 入账！"
+                      "text": "检测到宿主投入 ¥5,000,000 领衔击穿境外恶意做空防线、守护【天权实业核心标的】！符合高阶实业护盘杠杆试炼——触发【3× 消费暴击返现】！离岸清算池即时释放 ¥15,000,000 入账！",
+                      "voice": "/assets/voice/tianshu/72f4d469218c.mp3"
                     },
                     {
                       "type": "narration",
@@ -18190,7 +18319,8 @@
                       "title": "天枢 · 空头强平价差精准清算",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "目标【玄岳资本】已全面触发程序化爆仓强平！宿主预设的离岸期权与跨市波动率收割单全部成交，零本金净斩收益 ¥8,000,000.00！"
+                      "text": "目标【玄岳资本】已全面触发程序化爆仓强平！宿主预设的离岸期权与跨市波动率收割单全部成交，零本金净斩收益 ¥8,000,000.00！",
+                      "voice": "/assets/voice/tianshu/68c2005a2d0a.mp3"
                     },
                     {
                       "type": "dialogue",
@@ -18215,7 +18345,8 @@
                   ],
                   "stance": "wit"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/3b0c3475f942.mp3"
             },
             {
               "type": "barrage",
@@ -18677,7 +18808,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/3e3ae1fe8e20.mp3"
             },
             {
               "type": "narration",
@@ -18970,14 +19102,16 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/7abeabff544d.mp3"
             },
             {
               "type": "system_alert",
               "title": "天枢 · 陆家湾决战总清算到账",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "impact",
-              "text": "【赵氏地产司法重整项目】主导收益及联合承接分成 ¥9,000,000.00 已全额清算入账！\n【战略里程碑达成】海城本土灰道与恶质资本势力（赵氏父子 / 苏文渊 / 阿坤灰网）已彻底瓦解；【天权 · 盛世同盟】信任度升至最高级别，海城节点防御矩阵初步成型！"
+              "text": "【赵氏地产司法重整项目】主导收益及联合承接分成 ¥9,000,000.00 已全额清算入账！\n【战略里程碑达成】海城本土灰道与恶质资本势力（赵氏父子 / 苏文渊 / 阿坤灰网）已彻底瓦解；【天权 · 盛世同盟】信任度升至最高级别，海城节点防御矩阵初步成型！",
+              "voice": "/assets/voice/tianshu/424fd682f9d6.mp3"
             },
             {
               "type": "narration",
@@ -19411,7 +19545,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/067da693491f.mp3"
             },
             {
               "type": "narration",
@@ -19646,7 +19781,8 @@
               "title": "天枢星轨库 · 物理信物特征比对成功",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【北斗七枢 · 摇光互保印】匹配度 99.4%！纹章归属：京城林氏金融世家（大房嫡脉）× 陆氏天枢总账联合信用互保信物。原始锻造年份：2005 年，仅存双生印各一枚。"
+              "text": "【北斗七枢 · 摇光互保印】匹配度 99.4%！纹章归属：京城林氏金融世家（大房嫡脉）× 陆氏天枢总账联合信用互保信物。原始锻造年份：2005 年，仅存双生印各一枚。",
+              "voice": "/assets/voice/tianshu/06a5d659e912.mp3"
             },
             {
               "type": "narration",
@@ -19804,7 +19940,8 @@
                       "title": "天枢清算 · 摇光信物护航奖励",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【北斗七枢关联线索推进：摇光】已锁定核心节点守护人。天枢离岸清算池释放战略调度回款 8,500,000 元，天枢积分 +110。"
+                      "text": "【北斗七枢关联线索推进：摇光】已锁定核心节点守护人。天枢离岸清算池释放战略调度回款 8,500,000 元，天枢积分 +110。",
+                      "voice": "/assets/voice/tianshu/c19381772526.mp3"
                     },
                     {
                       "type": "thought",
@@ -19881,7 +20018,8 @@
                       "title": "天枢清算 · 摇光反制战略回款",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【北斗七枢反制推演通过】已建立摇光节点双轨防御网。离岸清算池释放反制准备金 8,500,000 元，天枢积分 +110。"
+                      "text": "【北斗七枢反制推演通过】已建立摇光节点双轨防御网。离岸清算池释放反制准备金 8,500,000 元，天枢积分 +110。",
+                      "voice": "/assets/voice/tianshu/89e781f3a4d2.mp3"
                     },
                     {
                       "type": "thought",
@@ -19892,7 +20030,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/dcf198620659.mp3"
             },
             {
               "type": "narration",
@@ -20040,7 +20179,8 @@
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "right",
               "innerThought": "妈妈还在病房里抱着平板等看直播……十二年的清晨与深夜，我不能在这里认输。哪怕借一台老旧的立式琴，哪怕琴键发涩，我也绝不退场。",
-              "text": "院长，不要宣布取消。就算后台那台老立式琴音色不够亮，我也想弹完。我答应过妈妈，也答应过一个人，今晚八点，灯亮了就要把《月光》弹出来。"
+              "text": "院长，不要宣布取消。就算后台那台老立式琴音色不够亮，我也想弹完。我答应过妈妈，也答应过一个人，今晚八点，灯亮了就要把《月光》弹出来。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -20218,7 +20358,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/4b072e7324c6.mp3"
             },
             {
               "type": "narration",
@@ -20325,7 +20466,8 @@
                       "title": "天枢实业杠杆 · 3× 暴击清算触发！",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【高阶文化资产与摇光节点永久托举核验通过】支出 6,000,000 元，触发【3× 实业杠杆暴击返现】！人民币 18,000,000.00 元已实时入账，天枢积分 +125。"
+                      "text": "【高阶文化资产与摇光节点永久托举核验通过】支出 6,000,000 元，触发【3× 实业杠杆暴击返现】！人民币 18,000,000.00 元已实时入账，天枢积分 +125。",
+                      "voice": "/assets/voice/tianshu/aa4a98ea03db.mp3"
                     },
                     {
                       "type": "dialogue",
@@ -20405,7 +20547,8 @@
                       "title": "天枢清算 · 文化信托托管回款",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【摇光节点隐性护航完成】天枢文化资产池激活长期信用溢价，释放清算红利 9,500,000 元，天枢积分 +120。"
+                      "text": "【摇光节点隐性护航完成】天枢文化资产池激活长期信用溢价，释放清算红利 9,500,000 元，天枢积分 +120。",
+                      "voice": "/assets/voice/tianshu/bbfa0e39db77.mp3"
                     },
                     {
                       "type": "dialogue",
@@ -20431,7 +20574,8 @@
                   ],
                   "stance": "wit"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/1c073549e769.mp3"
             },
             {
               "type": "narration",
@@ -20513,7 +20657,8 @@
               "activeSide": "right",
               "effect": "heartbeat",
               "innerThought": "原来被人稳稳托住，不需要委屈求全、也不需要向暗处低头，是这样滚烫的感觉……阿沉，这一整场掌声里，我只想看你一个人的眼睛。",
-              "text": "（对着台下微微湿润地鞠躬，口型无声望向第一排）……谢谢你，阿沉。"
+              "text": "（对着台下微微湿润地鞠躬，口型无声望向第一排）……谢谢你，阿沉。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -20573,7 +20718,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "right",
-              "text": "阿沉！刚才妈妈在视频里笑得直抹眼泪，院长说那架施坦威以后就留在学院了……我都不知道该怎么谢你才好，明明说好不麻烦你的，结果还是被你救了整整一晚。"
+              "text": "阿沉！刚才妈妈在视频里笑得直抹眼泪，院长说那架施坦威以后就留在学院了……我都不知道该怎么谢你才好，明明说好不麻烦你的，结果还是被你救了整整一晚。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -20628,7 +20774,8 @@
               "title": "北斗七枢 · 第一枚实体星轨铜符接入！",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【物理信物核验通过：天权星轨铜符（实业与土地供应链主权凭证）】主终端同步率跃升！当前已收归实体凭证：【1 / 7】。警告：近地频段侦测到另一枚高阶北斗星轨器物正在快速逼近海城空域！"
+              "text": "【物理信物核验通过：天权星轨铜符（实业与土地供应链主权凭证）】主终端同步率跃升！当前已收归实体凭证：【1 / 7】。警告：近地频段侦测到另一枚高阶北斗星轨器物正在快速逼近海城空域！",
+              "voice": "/assets/voice/tianshu/79c3da5c78cf.mp3"
             },
             {
               "type": "dialogue",
@@ -20787,7 +20934,8 @@
               "rightSprite": "/assets/characters/su_qingwan_home.png",
               "activeSide": "right",
               "innerThought": "连轴转完陆家湾清盘，他昨晚又跑去海大熬到深夜，今晚总该安安静静喝一杯吧？借口送重组签字件过来，应该不显得太刻意……好在家里没别人。",
-              "text": "赵氏资产交割的终版备忘录，法务刚压完印。顺路从酒窖带了瓶 1996 年的玛歌古堡波尔多——陆家湾那一战的庆功酒，你总不能一个人干喝白水。"
+              "text": "赵氏资产交割的终版备忘录，法务刚压完印。顺路从酒窖带了瓶 1996 年的玛歌古堡波尔多——陆家湾那一战的庆功酒，你总不能一个人干喝白水。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -20830,7 +20978,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_home.png",
               "activeSide": "right",
-              "text": "阿沉！我刚烤好的红茶曲奇还是热的，说好要带给你当庆功谢礼的，就想着早点送过来，免得放凉了不脆……咦？"
+              "text": "阿沉！我刚烤好的红茶曲奇还是热的，说好要带给你当庆功谢礼的，就想着早点送过来，免得放凉了不脆……咦？",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -20847,7 +20996,8 @@
               "leftSprite": "/assets/characters/su_qingwan_home.png",
               "rightSprite": "/assets/characters/lin_wanxing_home.png",
               "activeSide": "left",
-              "text": "林小姐？昨晚独奏会第三乐章直播我看了，气势惊人。这么晚还专程送点心过来，有心了。"
+              "text": "林小姐？昨晚独奏会第三乐章直播我看了，气势惊人。这么晚还专程送点心过来，有心了。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -20858,7 +21008,8 @@
               "rightSprite": "/assets/characters/lin_wanxing_home.png",
               "activeSide": "right",
               "innerThought": "苏总怎么穿着这么柔和的真丝衣服在这里……岛台上还摆着两只刚醒好的红酒杯！冷静，林晚星，你是来正大光明送谢礼的，笑要大方，不能先慌了阵脚！",
-              "text": "苏总晚上好，谢谢您看我的直播！我、我其实除了送曲奇，还有一件很要紧的事想当面问问阿沉……应该没打扰到您二位谈公事吧？"
+              "text": "苏总晚上好，谢谢您看我的直播！我、我其实除了送曲奇，还有一件很要紧的事想当面问问阿沉……应该没打扰到您二位谈公事吧？",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -20888,7 +21039,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_home.png",
               "activeSide": "right",
-              "text": "哥哥！星耀那边庆功酒局太闷，我偷溜去老码头给你抢了两只最肥的私房香辣——哎呀？"
+              "text": "哥哥！星耀那边庆功酒局太闷，我偷溜去老码头给你抢了两只最肥的私房香辣——哎呀？",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -20908,7 +21060,8 @@
               "activeSide": "right",
               "innerThought": "好家伙，冰山总裁和海大白月光全堵在一个屋檐下了！姐姐我提着香辣蟹撞进修罗场，这时候退半步都算认输——气势必须压满，还得顺便试试某人的临场应变！",
               "text": "哟，看来小女子今晚来得不是太早，而是太巧了呀？苏总自带波尔多，林妹妹自带饭后甜点，加上我这盒热腾腾的香辣蟹——陆大少，您这外滩一号今晚是打算开海城红颜满汉全席呢？",
-              "cg": "/assets/story/cg/cg_ep027.jpg"
+              "cg": "/assets/story/cg/cg_ep027.jpg",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -20919,7 +21072,8 @@
               "rightSprite": "/assets/characters/shen_liuli_home.png",
               "activeSide": "left",
               "text": "沈小姐好兴致。只是 1996 年的玛歌古堡单宁细腻，配重油香辣蟹，未免有些暴殄天物。",
-              "cg": "/assets/story/cg/cg_ep027.jpg"
+              "cg": "/assets/story/cg/cg_ep027.jpg",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -20930,7 +21084,8 @@
               "rightSprite": "/assets/characters/shen_liuli_home.png",
               "activeSide": "right",
               "text": "哎呀苏总，陆大少刚打完大仗，男人嘛，光喝冷冰冰的老红酒哪够解乏，总得来点热辣够劲的才过瘾——你说对不对呀，哥哥？",
-              "cg": "/assets/story/cg/cg_ep027.jpg"
+              "cg": "/assets/story/cg/cg_ep027.jpg",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -21090,7 +21245,8 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/8867eba6baeb.mp3"
             },
             {
               "type": "narration",
@@ -21132,7 +21288,8 @@
               "rightSprite": "/assets/characters/lu_zhiwei_home.png",
               "activeSide": "right",
               "innerThought": "救命……这是什么海城顶配修罗场？！盛世冰山女总裁、海大白月光校花、星耀顶流御姐齐刷刷坐一排，我穿着大卫衣端着冰美式像个修宽带的冲进来，画风是不是太离谱了点？！",
-              "text": "（猛吸一口冰美式，面无表情扭头看陆沉）……行啊大老板，外滩一号开海城年度红颜峰会呢？怎么，三缺一专门等我来给你们投屏做会议纪要？"
+              "text": "（猛吸一口冰美式，面无表情扭头看陆沉）……行啊大老板，外滩一号开海城年度红颜峰会呢？怎么，三缺一专门等我来给你们投屏做会议纪要？",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -21142,7 +21299,8 @@
               "leftSprite": "/assets/characters/shen_liuli_home.png",
               "rightSprite": "/assets/characters/lu_zhiwei_home.png",
               "activeSide": "left",
-              "text": "哈哈哈哈！知微妹妹这张嘴真是全海城最解腻的！快过来坐，哥哥这儿红酒、曲奇、香辣蟹全齐了，就缺你那杯冰美式提神呢～"
+              "text": "哈哈哈哈！知微妹妹这张嘴真是全海城最解腻的！快过来坐，哥哥这儿红酒、曲奇、香辣蟹全齐了，就缺你那杯冰美式提神呢～",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -21152,7 +21310,8 @@
               "leftSprite": "/assets/characters/lin_wanxing_home.png",
               "rightSprite": "/assets/characters/lu_zhiwei_home.png",
               "activeSide": "left",
-              "text": "知微姐，你头发上还沾着雨气，快先坐下擦擦吧。曲奇还有热的，喝冰美式配两块垫垫胃，不然胃会不舒服的。"
+              "text": "知微姐，你头发上还沾着雨气，快先坐下擦擦吧。曲奇还有热的，喝冰美式配两块垫垫胃，不然胃会不舒服的。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -21162,7 +21321,8 @@
               "leftSprite": "/assets/characters/lin_wanxing_home.png",
               "rightSprite": "/assets/characters/lu_zhiwei_home.png",
               "activeSide": "right",
-              "text": "还是晚星妹妹贴心！不像某些大老板，刚发了大财就在外滩偷偷集邮——不对，我先声明啊，我真是来修防火墙的，顺路蹭两块曲奇，不参与你们三个眼神拉丝！"
+              "text": "还是晚星妹妹贴心！不像某些大老板，刚发了大财就在外滩偷偷集邮——不对，我先声明啊，我真是来修防火墙的，顺路蹭两块曲奇，不参与你们三个眼神拉丝！",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -21242,7 +21402,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_home.png",
               "activeSide": "right",
-              "text": "我从来不认识什么京城林家……可昨晚独奏会直播里，我脖子上的旧银锁刚好被特写镜头扫到，今天就有人找去了妈妈病房。阿沉，你是不是已经查到什么了？"
+              "text": "我从来不认识什么京城林家……可昨晚独奏会直播里，我脖子上的旧银锁刚好被特写镜头扫到，今天就有人找去了妈妈病房。阿沉，你是不是已经查到什么了？",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -21311,7 +21472,8 @@
               "title": "天枢全域态势交汇 · 顶级对手建档",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【四线异常归源完成】外资银行抽贷、京城林氏探病、公海星耀号邀约、暗网频段侦测均由同一中枢下令：【顾明泽（京城顾氏继承人）】。威胁等级：S 级（京港门阀层级）。"
+              "text": "【四线异常归源完成】外资银行抽贷、京城林氏探病、公海星耀号邀约、暗网频段侦测均由同一中枢下令：【顾明泽（京城顾氏继承人）】。威胁等级：S 级（京港门阀层级）。",
+              "voice": "/assets/voice/tianshu/f98ad6a99274.mp3"
             },
             {
               "type": "dialogue",
@@ -21331,7 +21493,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_home.png",
               "activeSide": "right",
-              "text": "好大的排场，这是把海城当成京城后花园来清场呢？陆沉，林姐昨晚不是说他约你明早去云顶半山喝茶？你一个人上山，我不放心。"
+              "text": "好大的排场，这是把海城当成京城后花园来清场呢？陆沉，林姐昨晚不是说他约你明早去云顶半山喝茶？你一个人上山，我不放心。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -21421,7 +21584,8 @@
                       "title": "天枢战时统筹 · 联盟清算回款",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【海城核心盟友四线闭环建成】离岸风控池释放战略周转金 10,000,000 元，天枢积分 +120，苏清婉好感 +15。"
+                      "text": "【海城核心盟友四线闭环建成】离岸风控池释放战略周转金 10,000,000 元，天枢积分 +120，苏清婉好感 +15。",
+                      "voice": "/assets/voice/tianshu/74e4dccb37b4.mp3"
                     }
                   ],
                   "stance": "heart"
@@ -21495,7 +21659,8 @@
                       "title": "天枢战时统筹 · 联盟清算回款",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【摇光节点安全防线升级】离岸风控池释放战略周转金 10,000,000 元，天枢积分 +120，林晚星好感 +15。"
+                      "text": "【摇光节点安全防线升级】离岸风控池释放战略周转金 10,000,000 元，天枢积分 +120，林晚星好感 +15。",
+                      "voice": "/assets/voice/tianshu/f25ddbdba1dc.mp3"
                     }
                   ],
                   "stance": "heart"
@@ -21569,7 +21734,8 @@
                       "title": "天枢战时统筹 · 联盟清算回款",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【玉衡公海情报线协同开启】离岸风控池释放战略周转金 10,000,000 元，天枢积分 +120，沈琉璃好感 +15。"
+                      "text": "【玉衡公海情报线协同开启】离岸风控池释放战略周转金 10,000,000 元，天枢积分 +120，沈琉璃好感 +15。",
+                      "voice": "/assets/voice/tianshu/842054c65e24.mp3"
                     }
                   ],
                   "stance": "heart"
@@ -21643,12 +21809,14 @@
                       "title": "天枢战时统筹 · 联盟清算回款",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【开阳中枢加密联防上线】离岸风控池释放战略周转金 10,000,000 元，天枢积分 +120，陆知微好感 +15。"
+                      "text": "【开阳中枢加密联防上线】离岸风控池释放战略周转金 10,000,000 元，天枢积分 +120，陆知微好感 +15。",
+                      "voice": "/assets/voice/tianshu/768df00cd5b4.mp3"
                     }
                   ],
                   "stance": "heart"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/794782d546d2.mp3"
             },
             {
               "type": "narration",
@@ -22001,7 +22169,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/c71a6cf2487a.mp3"
             },
             {
               "type": "narration",
@@ -22058,7 +22227,8 @@
               "title": "高危警报 · 同源北斗星轨器物近距共振！",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "impact",
-              "text": "【北斗七枢实体器物侦测：天玑星轨罗盘（政商与法规通道主权凭证）】几何结构与天枢主终端同源度 100%！警告：目标持有七枢底层加密握手协议，已捕获宿主近场信物波动！"
+              "text": "【北斗七枢实体器物侦测：天玑星轨罗盘（政商与法规通道主权凭证）】几何结构与天枢主终端同源度 100%！警告：目标持有七枢底层加密握手协议，已捕获宿主近场信物波动！",
+              "voice": "/assets/voice/tianshu/bd1b4592c0f9.mp3"
             },
             {
               "type": "thought",
@@ -22204,7 +22374,8 @@
                       "title": "天枢主权核验 · 七枢正面对峙清算",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【北斗七枢交锋记录写入】已采集「天玑罗盘」高频特征样本。离岸总账释放主权防御拨款 11,000,000 元，天枢积分 +125。"
+                      "text": "【北斗七枢交锋记录写入】已采集「天玑罗盘」高频特征样本。离岸总账释放主权防御拨款 11,000,000 元，天枢积分 +125。",
+                      "voice": "/assets/voice/tianshu/b83c6f1fe233.mp3"
                     }
                   ],
                   "stance": "wit",
@@ -22266,13 +22437,15 @@
                       "title": "天枢主权核验 · 公海战局立案清算",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【星耀号公海对弈立案】已记录「天玑罗盘」共振频段。天枢清算池释放战备保证金 11,000,000 元，天枢积分 +125。"
+                      "text": "【星耀号公海对弈立案】已记录「天玑罗盘」共振频段。天枢清算池释放战备保证金 11,000,000 元，天枢积分 +125。",
+                      "voice": "/assets/voice/tianshu/6684840026f3.mp3"
                     }
                   ],
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/ed914a221a98.mp3"
             },
             {
               "type": "narration",
@@ -22347,7 +22520,8 @@
               "type": "system_alert",
               "title": "双符共振 · 沉睡坐标自动解封",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【北斗七枢离线密钥索引触发】检测到「天权」与「天玑」近场交锋，已解除【城南老街 · 2016 青铜账簿暗库】十年静默锁定。请持实体铜符前往核验开启。"
+              "text": "【北斗七枢离线密钥索引触发】检测到「天权」与「天玑」近场交锋，已解除【城南老街 · 2016 青铜账簿暗库】十年静默锁定。请持实体铜符前往核验开启。",
+              "voice": "/assets/voice/tianshu/c38fcbe458b3.mp3"
             },
             {
               "type": "dialogue",
@@ -22634,7 +22808,8 @@
               "title": "2016「青铜账簿」物理封锁解除",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【北斗七枢 · 2016 黑天鹅风暴原始档案载入】已解锁：1、离岸空头猎杀陆氏实业完整资金路由（指向「天璇零号叛徒」）；2、「开阳密码实验室」纵火案加密遗档（密封级别：绝密）。"
+              "text": "【北斗七枢 · 2016 黑天鹅风暴原始档案载入】已解锁：1、离岸空头猎杀陆氏实业完整资金路由（指向「天璇零号叛徒」）；2、「开阳密码实验室」纵火案加密遗档（密封级别：绝密）。",
+              "voice": "/assets/voice/tianshu/fc847ab83ad1.mp3"
             },
             {
               "type": "narration",
@@ -22816,7 +22991,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/230475ad9525.mp3"
             },
             {
               "type": "narration",
@@ -23021,7 +23197,8 @@
                       "title": "天枢 × 开阳底层权限同步 · 信托清算",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【开阳密码传人信任度突破临界点】天枢底层防御矩阵升级，离岸加密清算池释放联合作战拨款 12,000,000 元，天枢积分 +130，陆知微好感 +30。"
+                      "text": "【开阳密码传人信任度突破临界点】天枢底层防御矩阵升级，离岸加密清算池释放联合作战拨款 12,000,000 元，天枢积分 +130，陆知微好感 +30。",
+                      "voice": "/assets/voice/tianshu/21b1f3009b1f.mp3"
                     },
                     {
                       "type": "narration",
@@ -23098,7 +23275,8 @@
                       "title": "天枢 × 开阳底层权限同步 · 信托清算",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【开阳核心传人灵魂共鸣达成】加密守护通道全开，离岸清算池释放战略拨款 12,000,000 元，天枢积分 +130，陆知微好感 +30。"
+                      "text": "【开阳核心传人灵魂共鸣达成】加密守护通道全开，离岸清算池释放战略拨款 12,000,000 元，天枢积分 +130，陆知微好感 +30。",
+                      "voice": "/assets/voice/tianshu/2f9f228dc602.mp3"
                     },
                     {
                       "type": "narration",
@@ -23111,7 +23289,8 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/33d17308e005.mp3"
             },
             {
               "type": "narration",
@@ -23350,7 +23529,8 @@
               "title": "天枢暗账穿透 · 离岸买凶汇款源锁定",
               "sprite": "/assets/characters/shen_liuli.png",
               "effect": "impact",
-              "text": "【青铜账簿 × 星耀 U 盘交叉核验完成】三年前沈姓财经记者车祸买凶款（2,400,000 元），最终授权签发源锁定为：【公海「星耀号」VIP 私人暗拍 · 07 号包厢】，关联跨境白手套阿坤与 2016 离岸空头网络！"
+              "text": "【青铜账簿 × 星耀 U 盘交叉核验完成】三年前沈姓财经记者车祸买凶款（2,400,000 元），最终授权签发源锁定为：【公海「星耀号」VIP 私人暗拍 · 07 号包厢】，关联跨境白手套阿坤与 2016 离岸空头网络！",
+              "voice": "/assets/voice/tianshu/79265f2a1966.mp3"
             },
             {
               "type": "narration",
@@ -23626,7 +23806,8 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/510d486c3431.mp3"
             },
             {
               "type": "narration",
@@ -23889,7 +24070,8 @@
               "rightSprite": "/assets/characters/shen_liuli_home.png",
               "activeSide": "right",
               "effect": "flash",
-              "text": "（破涕为笑，美眸瞬间绽出惊艳绝伦的亮光）好好好，知微妹妹饶命！隐名最大股东、四十二尺快艇压轴登舰、外加短波中继硬穿断网……陆沉，顾明泽要是看见咱们俩直接踩着游轮最高产权书踢开他大门，那张总是笑眯眯的假面具怕是要当场碎一地吧！"
+              "text": "（破涕为笑，美眸瞬间绽出惊艳绝伦的亮光）好好好，知微妹妹饶命！隐名最大股东、四十二尺快艇压轴登舰、外加短波中继硬穿断网……陆沉，顾明泽要是看见咱们俩直接踩着游轮最高产权书踢开他大门，那张总是笑眯眯的假面具怕是要当场碎一地吧！",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -23967,7 +24149,8 @@
                       "title": "天枢清算 · 星耀号隐名控股战略回款",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【玉衡节点深度羁绊达成 & 公海战局控盘落子】天枢离岸池释放高阶行动资金 12,500,000 元，天枢积分 +130，沈琉璃好感 +30。"
+                      "text": "【玉衡节点深度羁绊达成 & 公海战局控盘落子】天枢离岸池释放高阶行动资金 12,500,000 元，天枢积分 +130，沈琉璃好感 +30。",
+                      "voice": "/assets/voice/tianshu/1b7413377556.mp3"
                     },
                     {
                       "type": "narration",
@@ -24039,7 +24222,8 @@
                       "title": "天枢清算 · 星耀号公海决战拨款",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【玉衡红颜深层守护协议激活】离岸风控池释放战略行动金 12,500,000 元，天枢积分 +130，沈琉璃好感 +30。"
+                      "text": "【玉衡红颜深层守护协议激活】离岸风控池释放战略行动金 12,500,000 元，天枢积分 +130，沈琉璃好感 +30。",
+                      "voice": "/assets/voice/tianshu/fedfe4cb908e.mp3"
                     },
                     {
                       "type": "narration",
@@ -24052,7 +24236,8 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/50127c58e931.mp3"
             },
             {
               "type": "narration",
@@ -24069,7 +24254,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/shen_liuli_home.png",
               "activeSide": "right",
-              "text": "哥哥，刚才星耀号礼宾台果然发来短信，说你的主宾登船码因为「系统复核」被暂时冻结了——顾明泽这是打算明晚把咱们拦在深水港码头外看笑话呢。"
+              "text": "哥哥，刚才星耀号礼宾台果然发来短信，说你的主宾登船码因为「系统复核」被暂时冻结了——顾明泽这是打算明晚把咱们拦在深水港码头外看笑话呢。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -24132,7 +24318,8 @@
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
               "innerThought": "昨晚他压着我手腕说「要闯公海我走前面」时，心跳到现在还没完全落回去……可船上一旦出十二海里就不归海城管，我绝不能让他替我白挨刀子。",
-              "text": "哥哥，第一次汽笛已经吹响了。待会儿进了贵宾厅，你只管跟顾明泽周旋，管账房和底舱那条暗道我早就背熟了图纸——"
+              "text": "哥哥，第一次汽笛已经吹响了。待会儿进了贵宾厅，你只管跟顾明泽周旋，管账房和底舱那条暗道我早就背熟了图纸——",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -24379,7 +24566,8 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/0c3188fa2c06.mp3"
             },
             {
               "type": "narration",
@@ -24408,7 +24596,8 @@
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
               "text": "（扶着被海风吹散的酒红长发，仰头望向十层楼高的船尾灯火，笑得畅快淋漓）这辈子走过那么多红毯，还是跟着陆老板乘快艇劈浪砸场子最过瘾！",
-              "cg": "/assets/story/cg/cg_ep031.jpg"
+              "cg": "/assets/story/cg/cg_ep031.jpg",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -24608,7 +24797,8 @@
               "title": "天枢全维预警 · 电磁与离岸异动",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【高危双线预警】扫描九层烟囱甲板发现未报备军规级宽频干扰阵列，预计于 00:00 触发公海卫星断连；同步捕捉到【苏黎世—新加坡】离岸期货席位正在潜伏建仓做空海城航运与铜期货——顾明泽计划在断网窗口内实施【牌桌 + 离岸期货】双线猎杀！"
+              "text": "【高危双线预警】扫描九层烟囱甲板发现未报备军规级宽频干扰阵列，预计于 00:00 触发公海卫星断连；同步捕捉到【苏黎世—新加坡】离岸期货席位正在潜伏建仓做空海城航运与铜期货——顾明泽计划在断网窗口内实施【牌桌 + 离岸期货】双线猎杀！",
+              "voice": "/assets/voice/tianshu/21506033f324.mp3"
             },
             {
               "type": "thought",
@@ -24805,7 +24995,8 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/97763ba5f14c.mp3"
             },
             {
               "type": "narration",
@@ -24950,7 +25141,8 @@
               "title": "天枢本地离线引擎 · 全谱洞察激活",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【离线算力接管】卫星链路虽受压制，本地光学与微表情模块运行正常。侦测到荷官左手指腹含【荧光微记触感剂】并存在底牌滑移习惯；同时侦测到【40 米波段加密短波】正尝试穿透干扰层与宿主袖扣中继握手！"
+              "text": "【离线算力接管】卫星链路虽受压制，本地光学与微表情模块运行正常。侦测到荷官左手指腹含【荧光微记触感剂】并存在底牌滑移习惯；同时侦测到【40 米波段加密短波】正尝试穿透干扰层与宿主袖扣中继握手！",
+              "voice": "/assets/voice/tianshu/3f79037a77f5.mp3"
             },
             {
               "type": "thought",
@@ -25090,7 +25282,8 @@
               "rightSprite": "/assets/characters/chen_mo.png",
               "activeSide": "left",
               "effect": "heartbeat",
-              "text": "（指尖微颤却笑得冷艳）三年前往城南汇出那笔买凶撞我哥的黑钱，经手签名果然是你。陈叔，带好这个活口——我们去顶层，给顾少送一份大礼。"
+              "text": "（指尖微颤却笑得冷艳）三年前往城南汇出那笔买凶撞我哥的黑钱，经手签名果然是你。陈叔，带好这个活口——我们去顶层，给顾少送一份大礼。",
+              "expression": "cold"
             },
             {
               "type": "narration",
@@ -25279,7 +25472,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/9bcac36f3ce2.mp3"
             },
             {
               "type": "narration",
@@ -25305,7 +25499,8 @@
               "title": "天枢全谱透视 · 暗牌与牌靴穿透完成",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【光学微纹扫描】顾明泽暗牌确认为【梅花 7】（总点数 17 点，且牌背左上角留有荧光暗记）；荷官企图通过底牌换发将一张【梅花 4】塞给你，但牌靴真正顶牌是一张干干净净的【黑桃 10】——若强迫其依规顶发，你将以【21 点绝杀】！"
+              "text": "【光学微纹扫描】顾明泽暗牌确认为【梅花 7】（总点数 17 点，且牌背左上角留有荧光暗记）；荷官企图通过底牌换发将一张【梅花 4】塞给你，但牌靴真正顶牌是一张干干净净的【黑桃 10】——若强迫其依规顶发，你将以【21 点绝杀】！",
+              "voice": "/assets/voice/tianshu/3c6a5d70d375.mp3"
             },
             {
               "type": "thought",
@@ -25363,7 +25558,8 @@
                       "title": "天枢清算触发 · 3× 杠杆暴击返现",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "impact",
-                      "text": "【高价值战略博弈结算通过】一千万真金加倍触发【3× 暴击返现】，共计 ¥30,000,000 已自动汇入主清算账户；公海牌局及暗拍权证全胜锁定！"
+                      "text": "【高价值战略博弈结算通过】一千万真金加倍触发【3× 暴击返现】，共计 ¥30,000,000 已自动汇入主清算账户；公海牌局及暗拍权证全胜锁定！",
+                      "voice": "/assets/voice/tianshu/656096a67b17.mp3"
                     },
                     {
                       "type": "dialogue",
@@ -25448,7 +25644,8 @@
                   ],
                   "stance": "wit"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/27fef656235b.mp3"
             },
             {
               "type": "narration",
@@ -25479,7 +25676,8 @@
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
               "text": "顾少，不止牌桌和期货哦——你藏在底舱那只洗钱账房的黑匣子，我顺路替裴小姐和海城经侦一并收好了。三年前撞伤我哥那笔离岸汇款的原始指令，明天就能见光。",
-              "cg": "/assets/story/cg/cg_ep032.jpg"
+              "cg": "/assets/story/cg/cg_ep032.jpg",
+              "expression": "cold"
             },
             {
               "type": "barrage",
@@ -25515,7 +25713,8 @@
               "rightSprite": "/assets/characters/shen_liuli_gala.png",
               "activeSide": "right",
               "innerThought": "忍了整整三年的委屈，这一刻居然只想靠在他怀里痛快哭一场……可我还得替他盯紧顾明泽，那个疯子眼里还没有认输的光。",
-              "text": "（眼眶微微泛红，却扬起最明艳的笑）有哥哥撑腰，这世上哪有拿不回来的公道。"
+              "text": "（眼眶微微泛红，却扬起最明艳的笑）有哥哥撑腰，这世上哪有拿不回来的公道。",
+              "expression": "moved"
             },
             {
               "type": "narration",
@@ -25664,7 +25863,8 @@
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "right",
               "innerThought": "他刚从公海搏命回来，袖口还湿着……我不能把京城林家和顾家的刀子全引到他身上。可妈妈的靶向药明天中午就断了，他们要我交银锁、签联姻，我怎么能低这个头……",
-              "text": "阿沉……你怎么找上来了？外面雨大，快进屋吧，我没事，只是吹吹江风清醒一下。"
+              "text": "阿沉……你怎么找上来了？外面雨大，快进屋吧，我没事，只是吹吹江风清醒一下。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -25678,7 +25878,8 @@
               "speaker": "lin_wanxing",
               "name": "林晚星",
               "role": "海大音乐系才女",
-              "activeSide": "right"
+              "activeSide": "right",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -25744,7 +25945,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "right",
-              "text": "她说我不过是当年报错出京城的乡下养女，说我脖子上的银锁是偷拿林家的……她说只要我明天当众签字嫁给顾家、把银锁还回去，就给妈妈续十年的进口药。"
+              "text": "她说我不过是当年报错出京城的乡下养女，说我脖子上的银锁是偷拿林家的……她说只要我明天当众签字嫁给顾家、把银锁还回去，就给妈妈续十年的进口药。",
+              "expression": "moved"
             },
             {
               "type": "dialogue",
@@ -25772,7 +25974,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "right",
-              "text": "阿沉，我没答应。哪怕卖掉琴、跪着求遍海城每一家医院，我也绝不签那张卖身联姻书……我只是怕，我一个人真的斗不过京城那么大的家族，也怕连累你刚打下来的基业。"
+              "text": "阿沉，我没答应。哪怕卖掉琴、跪着求遍海城每一家医院，我也绝不签那张卖身联姻书……我只是怕，我一个人真的斗不过京城那么大的家族，也怕连累你刚打下来的基业。",
+              "expression": "moved"
             },
             {
               "type": "thought",
@@ -25949,7 +26152,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/fb9d6fdc9806.mp3"
             },
             {
               "type": "narration",
@@ -26159,7 +26363,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "right",
-              "text": "林思语，你偷走我二十年的锦衣玉食，我没计较；但你敢拿我城南养母的性命威胁我，把亲情和尊严踩进泥里——这一记响声，是我亲手替妈妈、替我自己还给你的！"
+              "text": "林思语，你偷走我二十年的锦衣玉食，我没计较；但你敢拿我城南养母的性命威胁我，把亲情和尊严踩进泥里——这一记响声，是我亲手替妈妈、替我自己还给你的！",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -26169,7 +26374,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "right",
-              "text": "这枚摇光银锁的内簧印记，只有大房嫡脉口诀才能开启。从今天起，京城林氏大房的信用互保权，你二房没资格碰，顾明泽更没资格拿去做联姻筹码！"
+              "text": "这枚摇光银锁的内簧印记，只有大房嫡脉口诀才能开启。从今天起，京城林氏大房的信用互保权，你二房没资格碰，顾明泽更没资格拿去做联姻筹码！",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -26259,7 +26465,8 @@
                       "title": "天枢星轨归位 · 第二枚凭证确认",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "flash",
-                      "text": "【摇光星轨银锁】生物与主权印记核验通过！当前北斗七枢收集进度：【2 / 7（天权 + 摇光）】。林氏大房信用互保首笔联合授信红利 ¥16,000,000 已自动结算入账，天枢第三层协议出现微弱共振信号！"
+                      "text": "【摇光星轨银锁】生物与主权印记核验通过！当前北斗七枢收集进度：【2 / 7（天权 + 摇光）】。林氏大房信用互保首笔联合授信红利 ¥16,000,000 已自动结算入账，天枢第三层协议出现微弱共振信号！",
+                      "voice": "/assets/voice/tianshu/8fe8e79437e9.mp3"
                     },
                     {
                       "type": "dialogue",
@@ -26349,7 +26556,8 @@
                       "title": "天枢星轨归位 · 第二枚凭证确认",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "flash",
-                      "text": "【摇光星轨银锁】主权对接完成（2 / 7）！京城林氏大房反欺诈追偿及信用互保启动红利 ¥16,000,000 已自动入账；天枢第三层协议核心共振度跃升至 92%！"
+                      "text": "【摇光星轨银锁】主权对接完成（2 / 7）！京城林氏大房反欺诈追偿及信用互保启动红利 ¥16,000,000 已自动入账；天枢第三层协议核心共振度跃升至 92%！",
+                      "voice": "/assets/voice/tianshu/a4960abf752a.mp3"
                     },
                     {
                       "type": "narration",
@@ -26362,7 +26570,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/815eb7fba404.mp3"
             },
             {
               "type": "narration",
@@ -26444,7 +26653,8 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "right",
-              "text": "（听见语音里的协同部署，眼底闪烁着从未有过的光亮，轻轻靠向陆沉）明晚云顶半山，我也穿最体面的礼服陪你一起去。这是我们大家的海城，绝不能让给顾明泽。"
+              "text": "（听见语音里的协同部署，眼底闪烁着从未有过的光亮，轻轻靠向陆沉）明晚云顶半山，我也穿最体面的礼服陪你一起去。这是我们大家的海城，绝不能让给顾明泽。",
+              "expression": "smile"
             },
             {
               "type": "narration",
@@ -26565,7 +26775,8 @@
               "leftSprite": "/assets/characters/lin_wanxing_gala.png",
               "rightSprite": "/assets/npc/lin_jie.webp",
               "activeSide": "left",
-              "text": "阿沉，爷爷今早正式把京城林氏大房「摇光信用互保撤保函」传真过来了！顾明泽拿二房旧章抵押出去的那十二亿京城额度，只要他在台上一验资，立刻就会失效。"
+              "text": "阿沉，爷爷今早正式把京城林氏大房「摇光信用互保撤保函」传真过来了！顾明泽拿二房旧章抵押出去的那十二亿京城额度，只要他在台上一验资，立刻就会失效。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -26654,7 +26865,8 @@
               "leftSprite": "/assets/characters/su_qingwan_gala.png",
               "rightSprite": "/assets/characters/lin_wanxing_gala.png",
               "activeSide": "left",
-              "text": "（举杯微笑，声线清越从容）诸位，今夜过后的海城，不再看任何人脸色。敬海城，也敬站在主位上的那个人。"
+              "text": "（举杯微笑，声线清越从容）诸位，今夜过后的海城，不再看任何人脸色。敬海城，也敬站在主位上的那个人。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -26734,14 +26946,16 @@
               "leftSprite": "/assets/characters/protagonist.png",
               "rightSprite": "/assets/characters/su_qingwan_gala.png",
               "activeSide": "right",
-              "text": "（偏首低语，眸光清冷）他在虚张声势。他的三十六亿过桥池里，有十二亿靠京城林氏旧保函撑杠杆、十四亿走港岛离岸转贷、十亿靠海城本地信托夹层——只要总额超过三十亿触发全额实时穿透验资，三条通道必须同时亮灯划款。"
+              "text": "（偏首低语，眸光清冷）他在虚张声势。他的三十六亿过桥池里，有十二亿靠京城林氏旧保函撑杠杆、十四亿走港岛离岸转贷、十亿靠海城本地信托夹层——只要总额超过三十亿触发全额实时穿透验资，三条通道必须同时亮灯划款。",
+              "expression": "cold"
             },
             {
               "type": "system_alert",
               "title": "天枢全局透视 · 顾氏过桥资金链锁定",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【实时金融拓扑】顾明泽当前可用自有现金仅余 ¥3.2 亿，其余 ¥32.8 亿全系三层高息过桥拆借，违约红线位于【32 亿实时冻结阈值】。一旦三方通道同步截断，不仅竞标即刻判负，其京城母体将面临即时交叉违约罚息！"
+              "text": "【实时金融拓扑】顾明泽当前可用自有现金仅余 ¥3.2 亿，其余 ¥32.8 亿全系三层高息过桥拆借，违约红线位于【32 亿实时冻结阈值】。一旦三方通道同步截断，不仅竞标即刻判负，其京城母体将面临即时交叉违约罚息！",
+              "voice": "/assets/voice/tianshu/a1141a27ac2b.mp3"
             },
             {
               "type": "thought",
@@ -26897,7 +27111,8 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/a5868e74ec1f.mp3"
             },
             {
               "type": "narration",
@@ -26924,7 +27139,8 @@
               "rightSprite": "/assets/npc/lin_jie.webp",
               "activeSide": "left",
               "text": "顾少，京城林氏大房的摇光互保印昨夜已经易主。林家二房偷盖的旧保函，总行刚刚正式作废了——这十二亿，您借不走。",
-              "cg": "/assets/story/cg/cg_ep034.jpg"
+              "cg": "/assets/story/cg/cg_ep034.jpg",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -26956,7 +27172,8 @@
               "leftSprite": "/assets/characters/shen_liuli_gala.png",
               "rightSprite": "/assets/characters/lu_zhiwei_gala.png",
               "activeSide": "right",
-              "text": "不好意思啊顾大少，昨晚星耀号底舱截下来的那只黑匣子，合规摘要刚刚同步传给了港岛清算委——你的离岸转贷账户已经被贴上高危封条，一毛钱都汇不出维港。"
+              "text": "不好意思啊顾大少，昨晚星耀号底舱截下来的那只黑匣子，合规摘要刚刚同步传给了港岛清算委——你的离岸转贷账户已经被贴上高危封条，一毛钱都汇不出维港。",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -26966,7 +27183,8 @@
               "leftSprite": "/assets/characters/shen_liuli_gala.png",
               "rightSprite": "/assets/characters/lu_zhiwei_gala.png",
               "activeSide": "left",
-              "text": "全网直播间三百多万观众正在同步围观顾少您的信用破产现场哦～要不给镜头笑一个？"
+              "text": "全网直播间三百多万观众正在同步围观顾少您的信用破产现场哦～要不给镜头笑一个？",
+              "expression": "smile"
             },
             {
               "type": "dialogue",
@@ -26992,7 +27210,8 @@
               "leftSprite": "/assets/characters/su_qingwan_gala.png",
               "rightSprite": "/assets/npc/qian.webp",
               "activeSide": "left",
-              "text": "不必再喊你的信托总监了，顾明泽。两小时前，盛世资本联合钱总已经全额受让了那十亿夹层债权——你刚才在公海和外滩两度失信，恰好触发了借款合同里的「重大声誉违约加速到期条款」。这十亿，我们当场收回。"
+              "text": "不必再喊你的信托总监了，顾明泽。两小时前，盛世资本联合钱总已经全额受让了那十亿夹层债权——你刚才在公海和外滩两度失信，恰好触发了借款合同里的「重大声誉违约加速到期条款」。这十亿，我们当场收回。",
+              "expression": "cold"
             },
             {
               "type": "dialogue",
@@ -27076,7 +27295,8 @@
                       "title": "天枢实业杠杆试炼 · 终局 3× 暴击返现",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "flash",
-                      "text": "【海城战略级实业基建撬动确认】投入 ¥15,000,000 启动金触发离岸冻结池【3× 实业暴击返现】，共计 ¥45,000,000 现金回流主账户！宿主【海城节点主权信任度】跃升至 100%！"
+                      "text": "【海城战略级实业基建撬动确认】投入 ¥15,000,000 启动金触发离岸冻结池【3× 实业暴击返现】，共计 ¥45,000,000 现金回流主账户！宿主【海城节点主权信任度】跃升至 100%！",
+                      "voice": "/assets/voice/tianshu/19ec36ad7d49.mp3"
                     },
                     {
                       "type": "dialogue",
@@ -27149,7 +27369,8 @@
                       "title": "天枢实业结算 · 联合体架构红利到账",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "flash",
-                      "text": "【零杠杆封盘成功】海城深水港联合体牵头人架构管理红利 ¥20,000,000 已自动结算入账！宿主【海城节点主权信任度】跃升至 100%！"
+                      "text": "【零杠杆封盘成功】海城深水港联合体牵头人架构管理红利 ¥20,000,000 已自动结算入账！宿主【海城节点主权信任度】跃升至 100%！",
+                      "voice": "/assets/voice/tianshu/1a6c615984a8.mp3"
                     },
                     {
                       "type": "dialogue",
@@ -27177,7 +27398,8 @@
                   ],
                   "stance": "wit"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/d4d3c4511a94.mp3"
             },
             {
               "type": "barrage",
@@ -27368,7 +27590,8 @@
               "type": "system_alert",
               "title": "天枢底层校验 · 进度 92%",
               "sprite": "/assets/characters/protagonist.png",
-              "text": "【实体星轨核验通过】天权铜符（实业供应链）✔｜摇光银锁（世家互保）✔｜血脉主终端 ✔。解密进度锁定于 92%，触发最终安全锁——【请插入「00 号守夜人」物理主钥】。"
+              "text": "【实体星轨核验通过】天权铜符（实业供应链）✔｜摇光银锁（世家互保）✔｜血脉主终端 ✔。解密进度锁定于 92%，触发最终安全锁——【请插入「00 号守夜人」物理主钥】。",
+              "voice": "/assets/voice/tianshu/cfbdb8a43407.mp3"
             },
             {
               "type": "dialogue",
@@ -27616,14 +27839,16 @@
                   "stance": "edge",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/5a420c91a60e.mp3"
             },
             {
               "type": "system_alert",
               "title": "天枢协议 · 第三层「控盘」正式解封",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "shake",
-              "text": "【三钥同契 · 权限升级】天枢终端由第二层【破局】正式晋升至第三层【控盘】！已解锁【跨市股权穿透图谱】、【离岸清算流向追踪】与【北斗七枢核心密档】。同步释放尘封音频分区——录自【2016 年 10 月 27 日 23:54:12】，署名：陆渊。"
+              "text": "【三钥同契 · 权限升级】天枢终端由第二层【破局】正式晋升至第三层【控盘】！已解锁【跨市股权穿透图谱】、【离岸清算流向追踪】与【北斗七枢核心密档】。同步释放尘封音频分区——录自【2016 年 10 月 27 日 23:54:12】，署名：陆渊。",
+              "voice": "/assets/voice/tianshu/22822523d1af.mp3"
             },
             {
               "type": "narration",
@@ -27863,7 +28088,8 @@
                       "title": "天枢第三层「控盘」 · 跨境战略储备拨付",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "flash",
-                      "text": "【双枢同契共鸣确认（天枢 × 开阳）】北上京华暨离岸溯源专项运营储备 ¥22,000,000 已核准入账！全球股权穿透雷达进入常驻待命状态。"
+                      "text": "【双枢同契共鸣确认（天枢 × 开阳）】北上京华暨离岸溯源专项运营储备 ¥22,000,000 已核准入账！全球股权穿透雷达进入常驻待命状态。",
+                      "voice": "/assets/voice/tianshu/66ce3513c4c2.mp3"
                     },
                     {
                       "type": "dialogue",
@@ -27943,7 +28169,8 @@
                       "title": "天枢第三层「控盘」 · 跨境穿透首战告捷",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "flash",
-                      "text": "【穿透图谱生成】已锁定京城「京华旧盟」三家离岸壳公司与港岛维港暗拍会的重叠清算节点！天枢第三层专项行动储备 ¥22,000,000 已划拨至主账户。"
+                      "text": "【穿透图谱生成】已锁定京城「京华旧盟」三家离岸壳公司与港岛维港暗拍会的重叠清算节点！天枢第三层专项行动储备 ¥22,000,000 已划拨至主账户。",
+                      "voice": "/assets/voice/tianshu/064920310e70.mp3"
                     },
                     {
                       "type": "narration",
@@ -27976,7 +28203,8 @@
                   "stance": "wit",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/769c26223880.mp3"
             },
             {
               "type": "narration",
@@ -28367,7 +28595,8 @@
                       "title": "天枢心性校准 · 最高同步率达成",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "flash",
-                      "text": "【宿主初衷核验】「实业杠杆试炼 · 海城篇」心性同步率达到【100.0%】。天枢首席受托人资格正式永久固化！"
+                      "text": "【宿主初衷核验】「实业杠杆试炼 · 海城篇」心性同步率达到【100.0%】。天枢首席受托人资格正式永久固化！",
+                      "voice": "/assets/voice/tianshu/c22029ee3935.mp3"
                     },
                     {
                       "type": "dialogue",
@@ -28402,7 +28631,8 @@
                   "stance": "heart",
                   "stanceTilt": true
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/f58c0a3c1d34.mp3"
             },
             {
               "type": "narration",
@@ -28722,7 +28952,8 @@
                       "title": "天枢羁绊共鸣 · 盛世北上协同基金到位",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "flash",
-                      "text": "【清婉 · 共守江海】盛世资本与天枢联合北上行动先期收益分红 ¥25,000,000 已自动结算入账！"
+                      "text": "【清婉 · 共守江海】盛世资本与天枢联合北上行动先期收益分红 ¥25,000,000 已自动结算入账！",
+                      "voice": "/assets/voice/tianshu/cb17788914cb.mp3"
                     },
                     {
                       "type": "narration",
@@ -28807,7 +29038,8 @@
                       "title": "天枢羁绊共鸣 · 摇光大房北上授信到位",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "flash",
-                      "text": "【晚星 · 星河长明】京城林氏大房摇光互保先期战略合作红利 ¥25,000,000 已自动结算入账！"
+                      "text": "【晚星 · 星河长明】京城林氏大房摇光互保先期战略合作红利 ¥25,000,000 已自动结算入账！",
+                      "voice": "/assets/voice/tianshu/9937bf11a26f.mp3"
                     },
                     {
                       "type": "narration",
@@ -28892,7 +29124,8 @@
                       "title": "天枢羁绊共鸣 · 星耀玉衡全国分红到位",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "flash",
-                      "text": "【琉璃 · 炽焰同途】星耀传媒跨境扩张首轮股权红利 ¥25,000,000 已自动结算入账！"
+                      "text": "【琉璃 · 炽焰同途】星耀传媒跨境扩张首轮股权红利 ¥25,000,000 已自动结算入账！",
+                      "voice": "/assets/voice/tianshu/88c2c0eba62e.mp3"
                     },
                     {
                       "type": "narration",
@@ -28970,7 +29203,8 @@
                       "title": "天枢羁绊共鸣 · 天枢开阳联合预算到位",
                       "sprite": "/assets/characters/protagonist.png",
                       "effect": "flash",
-                      "text": "【知微 · 双枢北上】天枢第三层与开阳情报节点联合专项经费 ¥25,000,000 已自动结算入账！"
+                      "text": "【知微 · 双枢北上】天枢第三层与开阳情报节点联合专项经费 ¥25,000,000 已自动结算入账！",
+                      "voice": "/assets/voice/tianshu/ed1f2b44a9cd.mp3"
                     },
                     {
                       "type": "narration",
@@ -28987,7 +29221,8 @@
                   ],
                   "stance": "heart"
                 }
-              ]
+              ],
+              "voice": "/assets/voice/tianshu/d51810c575e9.mp3"
             },
             {
               "type": "narration",
@@ -29112,7 +29347,8 @@
               "title": "海城篇 · 圆满收官｜天枢全球棋局开启",
               "sprite": "/assets/characters/protagonist.png",
               "effect": "flash",
-              "text": "【第一阶段 · 海城三十六幕全线通关】已收录星轨凭证：【天权铜符】、【摇光银锁】；已解封权限：【天枢第三层 · 控盘】。跨城坐标锁定：【京城 · 卷四《京华旧盟》】、【港岛 · 卷五《维港暗拍》】——敬请期待！"
+              "text": "【第一阶段 · 海城三十六幕全线通关】已收录星轨凭证：【天权铜符】、【摇光银锁】；已解封权限：【天枢第三层 · 控盘】。跨城坐标锁定：【京城 · 卷四《京华旧盟》】、【港岛 · 卷五《维港暗拍》】——敬请期待！",
+              "voice": "/assets/voice/tianshu/87c046b60612.mp3"
             },
             {
               "type": "narration",

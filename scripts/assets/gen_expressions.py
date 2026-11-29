@@ -22,6 +22,22 @@ DESC = {
 }
 
 
+def padded_ref(raw_dir, sprite):
+    """Seedream draws on a 2:3 canvas: centre narrower sprites on a transparent 2:3 canvas so nothing gets stretched"""
+    from PIL import Image
+    base = Image.open(CHAR / f'{sprite}.png').convert('RGBA')
+    w, h = base.size
+    if abs(w / h - 2 / 3) < 0.01:
+        return CHAR / f'{sprite}.png'
+    ref = pathlib.Path(raw_dir) / f'{sprite}__ref.png'
+    if not ref.exists():
+        W, H = max(w, round(h * 2 / 3)), max(h, round(w * 3 / 2))
+        canvas = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        canvas.paste(base, ((W - w) // 2, H - h))
+        canvas.save(ref)
+    return ref
+
+
 def gen(raw_dir, sprite, expr):
     out = pathlib.Path(raw_dir) / f'{sprite}_{expr}.png'
     if out.exists():
@@ -31,15 +47,17 @@ def gen(raw_dir, sprite, expr):
         f'framing, art style and colors. Only change the facial expression to {DESC[expr]}. Plain pure white background, '
         f'full figure exactly as in the reference, no text.'
     )
-    r = subprocess.run([sys.executable, str(ROOT / 'scripts/assets/gen_image_ref.py'), str(out), '2:3', prompt, str(CHAR / f'{sprite}.png')], capture_output=True, text=True)
+    r = subprocess.run([sys.executable, str(ROOT / 'scripts/assets/gen_image_ref.py'), str(out), '2:3', prompt, str(padded_ref(raw_dir, sprite))], capture_output=True, text=True)
     return str(out), (r.stdout + r.stderr).strip()[-160:]
 
 
-def cut(raw, sprite, expr):
+def cut(raw, sprite, expr):  # back to the sprite's own size and position (undo padded_ref)
     from PIL import Image
     from rembg import remove, new_session
     base = Image.open(CHAR / f'{sprite}.png')
-    im = Image.open(raw).convert('RGB').resize(base.size, Image.LANCZOS)
+    w, h = base.size
+    W, H = max(w, round(h * 2 / 3)), max(h, round(w * 3 / 2))
+    im = Image.open(raw).convert('RGB').resize((W, H), Image.LANCZOS).crop(((W - w) // 2, H - h, (W - w) // 2 + w, H))
     c = remove(im, session=new_session('isnet-general-use'))
     c.putalpha(c.getchannel('A').point(lambda v: 0 if v < 10 else v))
     c.save(CHAR / f'{sprite}_{expr}.png', optimize=True)

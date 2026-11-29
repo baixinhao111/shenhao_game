@@ -1,7 +1,7 @@
 // Lightweight PWA Service Worker for 《天枢神豪》
 // Network-first for HTML, stale-while-revalidate for static images/fonts/bundles, API never cached.
 // Bump CACHE_NAME when the caching rules change; old caches are dropped on activate.
-const CACHE_NAME = 'tianshu-shell-v11'; // v10: story stances, callbacks, playable beats, CG + expressions
+const CACHE_NAME = 'tianshu-shell-v12'; // v10: story stances, callbacks, playable beats, CG + expressions
 const MAX_ENTRIES = 400; // hashed bundles pile up release after release; keep the cache bounded
 
 self.addEventListener('install', (event) => {

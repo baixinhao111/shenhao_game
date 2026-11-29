@@ -217,10 +217,12 @@ function restartScheduler(mood: BgmMood) {
   stepTimer = setInterval(tickMusic, intervalMs);
 }
 
+let ducked = false;
+
 function updateGains() {
   if (!ctx || !musicGain || !ambGain) return;
   const now = ctx.currentTime;
-  const mTarget = bgmEnabled ? 0.24 : 0.0001;
+  const mTarget = bgmEnabled ? (ducked ? 0.08 : 0.24) : 0.0001;
   const aTarget = bgmEnabled && ambienceEnabled ? (activeMood === 'tension' || activeMood === 'lounge' ? 0.065 : 0.03) : 0.0001;
   musicGain.gain.cancelScheduledValues(now);
   musicGain.gain.setTargetAtTime(mTarget, now, 0.35);
@@ -274,6 +276,13 @@ export function setBgmMood(mood: BgmMood): void {
   stepIdx = 0;
   restartScheduler(mood);
   tickMusic();
+}
+
+/** lower the music while a voice line plays (天枢 system voice), restore after */
+export function setBgmDuck(on: boolean): void {
+  if (ducked === on) return;
+  ducked = on;
+  updateGains();
 }
 
 export function isBgmEnabled(): boolean {

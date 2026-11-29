@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import React, { useEffect, useState } from 'react';
 import {
   ArrowLeft,
+  AudioLines,
   Download,
   KeyRound,
   LogOut,
@@ -19,6 +20,7 @@ import { GameIcon, OrnateCorners, type GameIconName } from '../components/GameIc
 import { PlayerEmblem } from '../components/TopBar';
 import { apiRequest } from '../lib/api';
 import { isAmbienceEnabled, isBgmEnabled, toggleAmbience, toggleBgm } from '../lib/bgm';
+import { isVoiceEnabled, toggleVoice } from '../lib/voice';
 import { formatMoney } from '../lib/format';
 import { isSoundMuted, playSystemPing, playTap, toggleSoundMute } from '../lib/sound';
 import { useGameStore, type ProfileSubTab } from '../store/useGameStore';
@@ -40,6 +42,7 @@ export const SystemView: React.FC = () => {
   const [muted, setMuted] = useState(isSoundMuted());
   const [bgmOn, setBgmOn] = useState(isBgmEnabled());
   const [ambOn, setAmbOn] = useState(isAmbienceEnabled());
+  const [voiceOn, setVoiceOn] = useState(isVoiceEnabled());
   const [showSettings, setShowSettings] = useState(false);
   const [oldPwd, setOldPwd] = useState('');
   const [newPwd, setNewPwd] = useState('');
@@ -265,7 +268,7 @@ export const SystemView: React.FC = () => {
 
             <div className="space-y-2">
               <div className="text-[11px] tracking-[0.2em] text-[#8C90A0]">声音氛围</div>
-              <div className="grid grid-cols-3 gap-2">
+              <div className="grid grid-cols-2 gap-2">
                 <button
                   onClick={() => {
                     playTap();
@@ -295,6 +298,21 @@ export const SystemView: React.FC = () => {
                   <Wind className="w-4 h-4 mx-auto mb-1" />
                   <div className="text-[11px] font-bold">雨声江风</div>
                   <div className="text-[10px] opacity-80">{ambOn ? '开启' : '关闭'}</div>
+                </button>
+                <button
+                  onClick={() => {
+                    playTap();
+                    setVoiceOn(toggleVoice());
+                  }}
+                  className={`rounded-[8px] px-2 py-2 border text-center transition ${
+                    voiceOn
+                      ? 'bg-[#08222E]/90 border-[#63E6F2]/55 text-[#B9F6FB]'
+                      : 'bg-[#080D1D]/80 border-white/10 text-[#8A8EA0]'
+                  }`}
+                >
+                  <AudioLines className="w-4 h-4 mx-auto mb-1" />
+                  <div className="text-[11px] font-bold">天枢语音</div>
+                  <div className="text-[10px] opacity-80">{voiceOn ? '开启' : '关闭'}</div>
                 </button>
                 <button
                   onClick={() => setMuted(toggleSoundMute())}

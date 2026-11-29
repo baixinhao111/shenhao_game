@@ -124,6 +124,8 @@ export interface VNNode {
   cg?: string;
   /** expression variant of the speaker's sprite, e.g. 'smile' → su_qingwan_smile.png */
   expression?: string;
+  /** pre-rendered voice line (天枢 system voice: /assets/voice/tianshu/*.mp3) */
+  voice?: string;
   /** music mood override for this stretch of the scene */
   mood?: 'lounge' | 'romance' | 'tension';
 }

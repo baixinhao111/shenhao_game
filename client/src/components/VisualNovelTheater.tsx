@@ -26,6 +26,7 @@ import {
   playTap,
 } from '../lib/sound';
 import { setBgmMood, type BgmMood } from '../lib/bgm';
+import { playVoice, prefetchVoice, stopVoice } from '../lib/voice';
 import { useGameStore, type VNChoiceOption, type VNNode } from '../store/useGameStore';
 import { AnimatedNumber } from './AnimatedNumber';
 import { Atmosphere, EdgeLabel, Watermark } from './Atmosphere';
@@ -193,20 +194,27 @@ interface StageSprites {
   dimSingle?: boolean;
 }
 
-/** expression variants that exist on disk: /assets/characters/<id>_<expression>.png */
+/** expression variants that exist on disk, keyed by sprite file: /assets/characters/<sprite>_<expression>.png
+ *  (outfit sprites such as su_qingwan_gala have their own set, so a gala scene keeps the gown when the face changes) */
 const FACES = ['smile', 'cold', 'moved'];
 const EXPRESSIONS: Record<string, string[]> = {
-  protagonist: FACES, su_qingwan: FACES, lin_wanxing: FACES, shen_liuli: FACES,
-  lu_zhiwei: FACES, chen_mo: FACES, bai_mengyao: FACES,
+  protagonist: FACES, protagonist_early: FACES,
+  su_qingwan: FACES, su_qingwan_gala: FACES, su_qingwan_home: ['cold'], // home smile/moved: not generated yet
+  lin_wanxing: FACES, lin_wanxing_gala: ['smile', 'moved'], lin_wanxing_home: FACES, // gala cold: not generated yet
+  shen_liuli: FACES, shen_liuli_gala: FACES, shen_liuli_home: FACES,
+  lu_zhiwei: FACES, lu_zhiwei_gala: FACES, lu_zhiwei_home: FACES,
+  chen_mo: FACES, bai_mengyao: FACES,
   zhao_tianyu: ['smug', 'angry', 'panic'],
 };
 
-/** swap the speaker's base sprite for the line's expression variant (outfit sprites are left alone) */
+/** swap the speaker's sprite (base or outfit) for the line's expression variant */
 function withExpression(src: string | undefined, node: VNNode): string | undefined {
   if (!src || !node.expression || !node.speaker) return src;
-  if (!EXPRESSIONS[node.speaker]?.includes(node.expression)) return src;
-  const base = `/assets/characters/${node.speaker}.png`;
-  return src === base ? `/assets/characters/${node.speaker}_${node.expression}.png` : src;
+  const m = src.match(/^\/assets\/characters\/([a-z_]+)\.png$/);
+  const stem = m?.[1];
+  if (!stem || (stem !== node.speaker && !stem.startsWith(`${node.speaker}_`))) return src;
+  if (!EXPRESSIONS[stem]?.includes(node.expression)) return src;
+  return `/assets/characters/${stem}_${node.expression}.png`;
 }
 
 /** expression variants share their base sprite's key, so switching faces doesn't re-run the enter animation */
@@ -488,8 +496,10 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
       prefetchImage(n.leftSprite);
       prefetchImage(n.rightSprite);
       prefetchImage(n.cg);
-      if (n.expression && n.speaker && EXPRESSIONS[n.speaker]?.includes(n.expression)) {
-        prefetchImage(`/assets/characters/${n.speaker}_${n.expression}.png`);
+      if (i > nodeIdx) prefetchVoice(n.voice);
+      if (n.expression) {
+        const st = resolveStageSprites(queue, i);
+        [st.left, st.right, st.single].forEach((s) => prefetchImage(s));
       }
       if (n.speaker && SPEAKER_FALLBACK_SPRITE[n.speaker]) {
         prefetchImage(SPEAKER_FALLBACK_SPRITE[n.speaker]);
@@ -531,6 +541,15 @@ export const VisualNovelTheater: React.FC<VisualNovelTheaterProps> = ({
     }, 22);
     return () => clearInterval(timer);
   }, [nodeIdx, fullText, showOpeningCard, settlement, fastForward]);
+
+  // 天枢 speaks its alerts and choice prompts (after the ping); leaving the node cuts the line
+  const voiceUrl = !showOpeningCard && !settlement ? currentNode?.voice : undefined;
+  const voiceDelay = currentNode?.type === 'system_alert' ? 420 : 160;
+  useEffect(() => {
+    if (!voiceUrl) return;
+    playVoice(voiceUrl, voiceDelay);
+    return () => stopVoice();
+  }, [voiceUrl, nodeIdx, voiceDelay]);
 
   useEffect(() => {
     if (showOpeningCard || settlement || !currentNode) return;

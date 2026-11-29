@@ -19,6 +19,9 @@ SETS = {
     'shen_liuli': ['smile', 'cold', 'moved'], 'lu_zhiwei': ['smile', 'cold', 'moved'], 'chen_mo': ['smile', 'cold', 'moved'],
     'bai_mengyao': ['smile', 'cold', 'moved'], 'zhao_tianyu': ['smug', 'angry', 'panic'],
 }
+# outfit sprites with their own expression set (same faces as the base sprite)
+OUTFITS = {'protagonist_early', 'su_qingwan_gala', 'su_qingwan_home', 'lin_wanxing_gala', 'lin_wanxing_home',
+           'shen_liuli_gala', 'shen_liuli_home', 'lu_zhiwei_gala', 'lu_zhiwei_home'}
 MEANING = 'smile=warm/teasing/pleased, cold=stern/guarded/contemptuous/angry, moved=touched/sad/tearful/vulnerable; for zhao_tianyu: smug=arrogant sneer, angry=furious, panic=frightened/losing'
 
 
@@ -34,7 +37,7 @@ def candidates(ep):
     out = []
     for i, n in enumerate(ep['nodes']):
         sp = n.get('speaker')
-        if n.get('type') == 'dialogue' and sp in SETS and speaker_sprite(n) == f'{sp}.png' and not n.get('expression'):
+        if n.get('type') == 'dialogue' and sp in SETS and speaker_sprite(n)[:-4] in ({sp} | {o for o in OUTFITS if o.startswith(sp + '_')}) and not n.get('expression'):
             out.append((i, sp, (n.get('text') or '')[:90]))
     return out
 
